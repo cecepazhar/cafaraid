@@ -1,3 +1,24 @@
 # Genericity domain terms baseline
 # resolves-in: F2
 frontend/src/lib/i18n/locales/id.ts:72
+# CAFaraid domain files. The framework crates must stay generic, but this repository is the product, and
+# inheritance cannot be described without the family. Listed file by file so framework files stay guarded.
+crates/faraid-core/examples/kasus_acak.rs
+crates/faraid-core/src/lib.rs
+crates/faraid-core/src/saring.rs
+crates/faraid-core/src/tanya.rs
+crates/faraid-core/tests/aturan.rs
+crates/faraid-core/tests/bantu/mod.rs
+crates/faraid-core/tests/pertanyaan.rs
+crates/faraid-core/tests/properti.rs
+crates/faraid-wasm/examples/jejak.rs
+data/kasus-uji.json
+packages/faraid-ui/src/lib/HasilTampil.svelte
+packages/faraid-ui/src/lib/Layar.svelte
+packages/faraid-ui/src/lib/Periksa.svelte
+packages/faraid-ui/src/lib/PesanTanpaHasil.svelte
+packages/faraid-ui/src/lib/PohonKeluarga.svelte
+packages/faraid-ui/src/lib/TabelBanding.svelte
+packages/faraid-ui/src/lib/Wizard.svelte
+packages/faraid-ui/src/lib/jenis.ts
+web/tes/wizard.spec.ts

@@ -1,6 +1,0 @@
-$ node tools/gerbang-2/bandingkan.mjs cadangan target/faraid/jejak/draf/jejak.exe target/faraid/jejak
-lulus: cadangan native dibuka WASM, isi sama persis
-lulus: cadangan WASM dibuka native, isi sama persis
-lulus: berkas yang diubah ditolak
-lulus: kata sandi salah ditolak
-exit 0

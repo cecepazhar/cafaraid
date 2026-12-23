@@ -54,3 +54,6 @@ web/.svelte-kit/
 .claude/worktrees/
 frontend/.test_done
 web/test-results/
+
+# Command output kept on the build machine only (repository_hygiene guard)
+docs/bukti/

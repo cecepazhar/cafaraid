@@ -1,3 +1,0 @@
-$ bash -c set -o pipefail; 'target/faraid'/kasus_acak 50000 50000 | 'python' tools/pembanding/bandingkan.py
-keluarga 50000, perbandingan 250000, beda 0, status {'TidakDidukung': 64733, 'Final': 162619, 'HartaTidakCukup': 17580, 'InputSalah': 4600, 'Sementara': 468}
-exit 0

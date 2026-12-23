@@ -36,6 +36,8 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-27 | Kunci enkripsi web dibuat di browser dan tidak bisa diekspor. Tidak ada kata sandi | Kata sandi menambah layar sebelum pertanyaan pertama (UX-1). Akibatnya, siapa pun yang memakai browser yang sama bisa membuka kasus |
 | KP-28 | Build web tanpa `FARAID_ATURAN=draf` selalu menyembunyikan angka draf | Bila pengaturan terlupa, hasilnya aman |
 | KP-29 | Hitungan UX-2 memuat semua layar sebelum Output, termasuk Periksa dan Proses: tepat 18 | Tafsiran paling ketat dari "sampai ke Output" |
+| KP-30 | Bukti di `docs/bukti/` disimpan di komputer build dan tidak dilacak Git | Guard `repository_hygiene` dan `AGENTS.md` melarang catatan internal di repo publik. Bukti bisa dibuat ulang dengan `tools/gerbang-*.sh` |
+| KP-31 | Berkas khusus waris didaftarkan satu per satu di `guards/ratchet/genericity_baseline.txt` | Guard itu menjaga kerangka tetap generik. Repo ini adalah produknya, dan kata "keluarga" adalah istilah intinya. Berkas kerangka tetap dijaga |
 
 ## Bawaan
 

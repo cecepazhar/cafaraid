@@ -1,4 +1,0 @@
-$ cargo clippy -p faraid-core --all-targets -- -D warnings
-    Checking faraid-core v0.2.0 (C:\Product\cafaraid\crates\faraid-core)
-    Finished `dev` profile [unoptimized] target(s) in 5.90s
-exit 0

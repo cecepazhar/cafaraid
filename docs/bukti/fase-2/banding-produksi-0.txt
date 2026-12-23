@@ -1,3 +1,0 @@
-$ bash -c set -o pipefail; 'target/faraid/jejak/produksi/jejak' banding 0 5000 | node tools/gerbang-2/bandingkan.mjs banding produksi
-produksi: kasus 5207, jawaban 67691, beda 0
-exit 0
