@@ -1,0 +1,6 @@
+$ cargo clippy -p faraid-berkas -p faraid-wasm --all-targets -- -D warnings
+    Checking faraid-core v0.2.0 (C:\Product\cafaraid\crates\faraid-core)
+    Checking faraid-berkas v0.1.0 (C:\Product\cafaraid\crates\faraid-berkas)
+    Checking faraid-wasm v0.1.0 (C:\Product\cafaraid\crates\faraid-wasm)
+    Finished `dev` profile [unoptimized] target(s) in 5.99s
+exit 0

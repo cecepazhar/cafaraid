@@ -1,0 +1,3 @@
+$ bash -c set -o pipefail; 'target/faraid/jejak/draf/jejak' banding 0 5000 | node tools/gerbang-2/bandingkan.mjs banding draf
+draf: kasus 5207, jawaban 67691, beda 0
+exit 0

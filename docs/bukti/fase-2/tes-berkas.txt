@@ -1,0 +1,40 @@
+$ cargo test --release -p faraid-berkas -p faraid-wasm
+   Compiling faraid-core v0.2.0 (C:\Product\cafaraid\crates\faraid-core)
+   Compiling faraid-berkas v0.1.0 (C:\Product\cafaraid\crates\faraid-berkas)
+   Compiling faraid-wasm v0.1.0 (C:\Product\cafaraid\crates\faraid-wasm)
+    Finished `release` profile [optimized] target(s) in 1m 09s
+     Running unittests src\lib.rs (target/faraid\release\deps\faraid_berkas-220c6288405447d0.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\berkas.rs (target/faraid\release\deps\berkas-9f8e37a306aab161.exe)
+
+running 4 tests
+test sandi_salah_dan_sandi_pendek ... ok
+test berkas_terpotong_dan_berkas_asing ... ok
+test bolak_balik_dan_isi_tidak_terbaca ... ok
+test setiap_bagian_yang_diubah_ditolak ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.36s
+
+     Running unittests src\lib.rs (target/faraid\release\deps\faraid_wasm-bef59560dca38840.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests faraid_berkas
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests faraid_wasm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit 0
