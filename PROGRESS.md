@@ -6,9 +6,9 @@ Status produk: **Pra-rilis, menunggu reviewer.** Semua aturan masih `draf`.
 |---|---|---|
 | 0 Fondasi | **Lulus** | 238 tes workspace lulus, 0 gagal, clippy dan guard bersih, frontend check 0 error, 49 tes, build jadi. Bukti: `docs/bukti/fase-0/`. CI di GitHub BELUM DIVERIFIKASI |
 | 1 Engine | **Lulus** | `tools/gerbang-1.sh` mencetak `GERBANG 1 LULUS`: 207 kasus uji, 68 aturan, 1.000.000 kasus acak, 200.000 keluarga per profil lawan Python tanpa beda, B5/B6/B7 terbukti, clippy bersih. Bukti: `docs/bukti/fase-1/` |
-| 2 WASM dan cadangan | Kode ditulis | WASM `produksi` dan `draf` berhasil dibangun. Tes cadangan dan kesamaan native dengan WASM BELUM DIVERIFIKASI: belum dijalankan |
-| 3 Komponen antarmuka | Hampir | 39 tes lulus (`docs/bukti/fase-3/vitest.txt`), svelte-check 0 error. Kasus contoh berjalan Input, Proses, Output di halaman uji `pnpm dev` port 4310. Tampilan 360 px tanpa geser samping. Axe dan jalur penuh dengan keyboard BELUM DIVERIFIKASI |
-| 4 Web dan desktop | Desktop berjalan | `caf-app` debug terbangun dan dibuka di Windows, `/kasus` memakai wizard dengan engine native dan database terenkripsi. 3 tes penyimpanan dan 5 tes registri command lulus. Web belum dibuat. Playwright, build rilis Windows, dan Android BELUM DIVERIFIKASI |
+| 2 WASM dan cadangan | **Lulus** | `tools/gerbang-2.sh` mencetak `GERBANG 2 LULUS`: 10.207 kasus x 2 mode, 265.382 jawaban native dan WASM sama per byte, cadangan saling terbuka. Bukti: `docs/bukti/fase-2/` |
+| 3 Komponen antarmuka | **Lulus** | 39 tes, svelte-check 0 error, axe tanpa pelanggaran serius di 22 layar x 2 tema, selesai hanya dengan keyboard. Bukti: `docs/bukti/fase-3/`, `docs/bukti/fase-4/web-playwright.txt` |
+| 4 Web dan desktop | Web lulus, desktop sebagian | Web: UX-1 sampai UX-6, luring, rekaman jaringan tanpa data kasus, IndexedDB terenkripsi, cadangan web dan native saling terbuka, build produksi tanpa angka draf, 60 tangkapan layar diperiksa (`docs/bukti/fase-4/`). Desktop: versi debug berjalan. Installer Windows sedang dibangun. Android BELUM DIVERIFIKASI (HB-02) |
 | 5 Fitur berbayar | Belum | |
 | 6 AI Gateway | Belum | |
 | 7 Fitur AI | Belum | |
@@ -18,10 +18,9 @@ Keputusan: [`docs/KEPUTUSAN.md`](docs/KEPUTUSAN.md). Hambatan: [`docs/HAMBATAN.m
 
 ## Langkah berikutnya
 
-1. Gerbang 2: JSON native sama persis dengan WASM (semua kasus uji dan 10.000 kasus acak), cadangan saling terbuka.
-2. Sisa fase 3: axe dan penyelesaian hanya dengan keyboard.
-3. Fase 4: versi web (IndexedDB terenkripsi, luring), Playwright UX-1 sampai UX-6, build rilis Windows.
-4. Fase 5 sampai 8.
+1. Installer Windows: periksa hasil `tauri build`, pasang, dan coba satu kasus sampai hasil.
+2. Fase 5: fitur berbayar, laporan PDF, catatan musyawarah.
+3. Fase 6 sampai 8.
 
 ## Menjalankan aplikasi desktop
 

@@ -33,6 +33,9 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-24 | Batas kasus gratis hanya menahan kasus baru. Mengubah, menghapus, mencadangkan, dan memulihkan tetap bebas | Data milik pengguna tidak boleh tersandera |
 | KP-25 | Bahasa awal selalu Indonesia, apa pun bahasa Windows | `default_locale = "id"` di `app.toml`; bawaan kerangka mengikuti sistem operasi |
 | KP-26 | Semua tombol AI bawaan kerangka disembunyikan | Fitur AI (fase 7) belum ada |
+| KP-27 | Kunci enkripsi web dibuat di browser dan tidak bisa diekspor. Tidak ada kata sandi | Kata sandi menambah layar sebelum pertanyaan pertama (UX-1). Akibatnya, siapa pun yang memakai browser yang sama bisa membuka kasus |
+| KP-28 | Build web tanpa `FARAID_ATURAN=draf` selalu menyembunyikan angka draf | Bila pengaturan terlupa, hasilnya aman |
+| KP-29 | Hitungan UX-2 memuat semua layar sebelum Output, termasuk Periksa dan Proses: tepat 18 | Tafsiran paling ketat dari "sampai ke Output" |
 
 ## Bawaan
 

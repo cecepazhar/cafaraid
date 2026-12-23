@@ -1,0 +1,19 @@
+
+Running 1 test using 1 worker
+
+1. Input
+2. Proses
+3. Output
+Proses perhitungan
+Kasus ini belum bisa dihitung dengan KHI
+
+Kami tidak menebak. Penyebabnya:
+
+Aturan KHI belum direview pakar, jadi hasilnya belum ditampilkan. (BELUM-DIREVIEW)
+Siapa yang bisa ditanya?
+Pengadilan Agama setempat, penyuluh di KUA, atau dosen ilmu faraid. Bawa data keluarga dan daftar harta yang sudah Anda isi.
+Ubah data
+  ok 1 tes\produksi.spec.ts:5:1 › build produksi tidak menampilkan angka dari aturan yang belum disetujui (3.9s)
+
+  1 passed (28.9s)
+exit 0

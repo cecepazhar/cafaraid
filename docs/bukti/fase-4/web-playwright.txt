@@ -1,0 +1,30 @@
+
+Running 19 tests using 3 workers
+
+  ok  1 tes\data.spec.ts:38:1 › isi IndexedDB terenkripsi dan kuncinya tidak bisa diekspor (9.1s)
+jaringan: 80 permintaan, 30 setelah pengisian dimulai
+  -   4 tes\produksi.spec.ts:5:1 › build produksi tidak menampilkan angka dari aturan yang belum disetujui
+  ok  2 tes\data.spec.ts:9:1 › tidak ada data kasus yang meninggalkan browser, dan situs jalan tanpa internet (9.5s)
+  ok  3 tes\data.spec.ts:55:1 › cadangan web dibuka mesin native, dan cadangan native dipulihkan di web (11.6s)
+  ok  5 tes\tangkapan.spec.ts:9:5 › tangkapan 360 light (8.1s)
+  ok  6 tes\tangkapan.spec.ts:9:5 › tangkapan 360 dark (8.5s)
+  ok  7 tes\tangkapan.spec.ts:9:5 › tangkapan 768 light (8.1s)
+  ok  8 tes\tangkapan.spec.ts:9:5 › tangkapan 768 dark (7.5s)
+  ok  9 tes\tangkapan.spec.ts:9:5 › tangkapan 1280 light (7.4s)
+  ok 11 tes\wizard.spec.ts:5:1 › UX-1: pertanyaan pertama tampil setelah satu ketukan (1.3s)
+  ok 10 tes\tangkapan.spec.ts:9:5 › tangkapan 1280 dark (8.5s)
+UX-2: 18 layar: A1 A2 A3 B1 B2 B3 B4 B6 B8 C1 C2 C3 C4 D1 D2 D3 periksa proses
+  ok 12 tes\wizard.spec.ts:12:1 › UX-2: kasus contoh sampai ke Output maksimal 18 layar, dengan angka yang benar (7.9s)
+  ok 14 tes\wizard.spec.ts:45:1 › UX-4: tidak ada geser horizontal di 360 px (6.7s)
+  ok 13 tes\wizard.spec.ts:25:1 › UX-3: muat ulang di setiap langkah tidak menghilangkan isian (21.4s)
+  ok 17 tes\wizard.spec.ts:84:1 › UX-6: seluruh wizard selesai dengan keyboard (4.6s)
+  ok 18 tes\wizard.spec.ts:122:1 › kasus bukan Muslim dan kasus yang tidak didukung tidak menampilkan angka (1.4s)
+  ok 19 tes\wizard.spec.ts:135:1 › ganti nama, salin, hapus dengan konfirmasi, dan batas gratis (3.3s)
+axe light: 22 layar, 0 pelanggaran serius
+  ok 15 tes\wizard.spec.ts:61:3 › UX-5: axe tanpa pelanggaran serius, tema light (34.5s)
+axe dark: 22 layar, 0 pelanggaran serius
+  ok 16 tes\wizard.spec.ts:61:3 › UX-5: axe tanpa pelanggaran serius, tema dark (32.6s)
+
+  1 skipped
+  18 passed (1.5m)
+exit 0
