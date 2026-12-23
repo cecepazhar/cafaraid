@@ -1,0 +1,11 @@
+export { default as Wizard } from './Wizard.svelte';
+export { default as InputRupiah } from './InputRupiah.svelte';
+export { default as PenghitungOrang } from './PenghitungOrang.svelte';
+export { default as AirTerjunHarta } from './AirTerjunHarta.svelte';
+export { default as KartuBagian } from './KartuBagian.svelte';
+export { default as TabelBanding } from './TabelBanding.svelte';
+export { default as PilihanTunggal } from './PilihanTunggal.svelte';
+export * from './jenis';
+export * from './jawaban';
+export * from './mesin';
+export * from './rupiah';

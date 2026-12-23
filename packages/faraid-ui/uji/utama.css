@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+@import '@cecepazhar/caui/caui.css';
+@source '../src';
+body { margin: 0; background: var(--ca-surface-base); font-family: system-ui, sans-serif; }
