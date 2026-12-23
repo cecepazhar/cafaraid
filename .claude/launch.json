@@ -22,6 +22,17 @@
         "packages/faraid-ui"
       ],
       "port": 4310
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview",
+        "--prefix",
+        "web"
+      ],
+      "port": 4320
     }
   ]
 }
