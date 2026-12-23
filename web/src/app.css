@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import '@cecepazhar/caui/caui.css';
+@source '../../packages/faraid-ui/src';
+
+body {
+  margin: 0;
+  background: var(--ca-surface-base);
+  color: var(--ca-text-primary);
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}

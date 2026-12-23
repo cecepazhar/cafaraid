@@ -66,6 +66,8 @@ jobs:
           git checkout "$CAUI_COMMIT"
           pnpm install --frozen-lockfile
           pnpm run package
+      - run: pnpm install --frozen-lockfile
+        working-directory: cafaraid/packages/faraid-ui
       - run: npm ci
         working-directory: cafaraid/frontend
       - run: npm run check
@@ -74,3 +76,49 @@ jobs:
         working-directory: cafaraid/frontend
       - run: npm run test
         working-directory: cafaraid/frontend
+
+  web:
+    name: WebAssembly, wizard and web
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: cafaraid
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.98.1"
+          targets: wasm32-unknown-unknown
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: cafaraid -> target/faraid
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-bindgen@0.2.128
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Package CAUI next to the product repository
+        run: |
+          git clone https://github.com/cecepazhar/caui.git
+          cd caui
+          git checkout "$CAUI_COMMIT"
+          pnpm install --frozen-lockfile
+          pnpm run package
+      - name: Native and WebAssembly give identical answers
+        run: BUKTI=/tmp/fase-2 bash tools/gerbang-2.sh || { tail -n 30 /tmp/fase-2/*.txt; exit 1; }
+        working-directory: cafaraid
+      - run: pnpm install --frozen-lockfile && pnpm run check && pnpm run test
+        working-directory: cafaraid/packages/faraid-ui
+      - run: pnpm install --frozen-lockfile && pnpm run check && pnpm exec playwright install --with-deps chromium
+        working-directory: cafaraid/web
+      - name: Production build shows no draft number
+        run: pnpm run build && UJI_PRODUKSI=1 pnpm exec playwright test produksi
+        working-directory: cafaraid/web
+      - run: pnpm run build && pnpm exec playwright test
+        working-directory: cafaraid/web
+        env:
+          FARAID_ATURAN: draf
