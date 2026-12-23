@@ -5,7 +5,7 @@
   import PenghitungOrang from './PenghitungOrang.svelte';
   import PilihanTunggal from './PilihanTunggal.svelte';
   import {
-    NAMA_KODE, URUTAN_KODE, aturJenis, aturJumlah, aturKeluar, hapusSebab, jumlah, jumlahKeluar, kosongkanKeadaan, sebutan
+    NAMA_KODE, URUTAN_KODE, aturJenis, aturJumlah, aturKeluar, hapusSebab, jumlah, jumlahKeluar, kosongkanKeadaan, sebutan, tandai
   } from './jawaban';
   import type { JenisPerbuatan, Kasus, Kode, RingkasanHarta, Sebab, Tanya } from './jenis';
   import { rupiah } from './rupiah';
@@ -200,7 +200,7 @@
           <PilihanTunggal judul="Apakah sudah ada putusan hakim yang tetap?" pilihan={[{ nilai: true, label: 'Sudah' }, { nilai: false, label: 'Belum' }]} nilai={putusan} onpilih={(n) => { putusan = n; aturPidana(); }} />
         </div>
       {/if}
-      {@render centang('Tidak ada', tidakAda, (v) => { if (v) { bukaAgama = false; bukaPidana = false; tulis(() => kosongkanKeadaan(kasus)); } tidakAda = v; })}
+      {@render centang('Tidak ada', tidakAda, (v) => { if (v) { bukaAgama = false; bukaPidana = false; tulis(() => { kosongkanKeadaan(kasus); tandai(kasus, 'B8', false); }); } else tulis(() => (kasus.dijawab = kasus.dijawab.filter((q) => q !== 'B8'))); tidakAda = v; })}
     </fieldset>
   {:else if tanya.id === 'C1'}
     <p class="fr-samar">Isi perkiraan nilainya. Harta bersama pasangan ditanyakan di layar berikutnya.</p>

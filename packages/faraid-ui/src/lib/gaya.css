@@ -59,8 +59,22 @@
 .fr-pohon .fr-generasi { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
 .fr-simpul { border: 1px solid var(--ca-border-strong); border-radius: .6rem; padding: .3rem .6rem; font-size: .8125rem; background: var(--ca-surface); text-align: center; }
 .fr-simpul.fr-pusat { border: 2px solid var(--ca-brand); font-weight: 650; }
-.fr-draf { border: 2px dashed var(--ca-warning); border-radius: .75rem; padding: .6rem .9rem; font-weight: 600; margin-bottom: 1rem; }
+.fr .fr-draf { border: 2px dashed var(--ca-warning); border-radius: .75rem; padding: .6rem .9rem; font-weight: 600; margin-bottom: 1rem; }
 .fr-lencana { display: inline-block; border: 1px solid var(--ca-border-strong); border-radius: 999px; padding: .1rem .6rem; font-size: .8125rem; font-weight: 600; }
 .fr-tersembunyi { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .fr-ubah { flex: none; border: 1px solid var(--ca-border-strong); border-radius: .6rem; background: transparent; color: var(--ca-text-primary); padding-inline: .8rem; }
-.fr li + li.fr-baris { border-top: 1px solid var(--ca-border); padding-block: .5rem; }
+.fr li.fr-baris { padding-block: .5rem; }
+.fr li + li.fr-baris { border-top: 1px solid var(--ca-border); }
+.fr-dialog { margin: auto; width: min(28rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; border: 1px solid var(--ca-border-strong); border-radius: 1rem; padding: 1.25rem; background: var(--ca-surface); color: var(--ca-text-primary); }
+.fr-dialog::backdrop { background: rgb(0 0 0 / .6); }
+.fr-dialog .fr-kepala { justify-content: space-between; flex-wrap: nowrap; }
+/* Native radios, checkboxes, date pickers and scroll bars follow the theme. */
+.dark .fr { color-scheme: dark; }
+@media (max-width: 30rem) {
+  .fr .fr-langkah { gap: 0; justify-content: space-between; flex-wrap: nowrap; }
+  .fr .fr-langkah button { padding-inline: .45rem; font-size: .75rem; }
+  .fr .fr-aksi { gap: .5rem; flex-wrap: nowrap; }
+  .fr .fr-aksi .fr-tombol { padding-inline: .7rem; font-size: .875rem; white-space: nowrap; }
+  .fr .fr-aksi > :not(.fr-utama) { flex: none; }
+  .fr .fr-aksi > .fr-utama { flex: 1 1 0; }
+}

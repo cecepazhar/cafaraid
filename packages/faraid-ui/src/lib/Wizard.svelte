@@ -13,12 +13,14 @@
   import { judul } from './judul';
   import { pesanGalat, type Layanan, type MesinFaraid, type Penyimpanan } from './mesin';
 
-  let { mesin, simpanan, layanan = {}, bukaId = null }: {
+  let { mesin, simpanan, layanan = {}, bukaId = null, peringatanSimpanan = '' }: {
     mesin: MesinFaraid;
     simpanan: Penyimpanan;
     layanan?: Layanan;
     /** Opens this case directly, for example after "Isi dari cerita". */
     bukaId?: string | null;
+    /** Shown where cases are kept or finished, when the host storage can be lost easily. */
+    peringatanSimpanan?: string;
   } = $props();
 
   type Tampilan = 'memuat' | 'sambutan' | 'lanjutkan' | 'daftar' | 'wizard';
@@ -230,6 +232,9 @@
     <p class="fr-draf">DRAF: aturan belum direview pakar. Jangan dipakai untuk membagi harta sungguhan.</p>
   {/if}
   {#if galat}<p class="fr-galat" role="alert">{galat}</p>{/if}
+  {#if peringatanSimpanan && (tampilan === 'sambutan' || tampilan === 'lanjutkan' || tampilan === 'daftar' || (tampilan === 'wizard' && kursor === 'hasil'))}
+    <p class="fr-panel fr-kecil" data-peringatan style="margin-bottom:1rem">{peringatanSimpanan}</p>
+  {/if}
 
   {#if tampilan === 'memuat'}
     <p role="status">Membuka data di perangkat ini…</p>

@@ -30,6 +30,8 @@ export function judul(q: IdTanya, k: Kasus): string {
 
 const orang = (k: Kasus, kode: Kode[]) =>
   kode.filter((x) => jumlah(k, x) > 0).map((x) => `${NAMA_KODE[x]}: ${jumlah(k, x)}`).join(', ') || 'Tidak ada';
+const tanggal = (t: string) =>
+  new Date(`${t}T00:00:00Z`).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const uang = (n: number) => (n > 0 ? rupiah(n) : 'Tidak ada');
 const total = (a: number[]) => a.reduce((x, y) => x + y, 0);
 
@@ -40,7 +42,7 @@ export function ringkas(q: IdTanya, k: Kasus): string {
   switch (q) {
     case 'A1': return `${k.pewaris.jenis === 'perempuan' ? 'Perempuan' : 'Laki-laki'}${k.pewaris.nama.trim() ? `, ${k.pewaris.nama.trim()}` : ''}`;
     case 'A2': return k.pewaris.muslim ? 'Ya' : 'Tidak';
-    case 'A3': return k.pewaris.tanggal_wafat ?? 'Belum tahu';
+    case 'A3': return k.pewaris.tanggal_wafat ? tanggal(k.pewaris.tanggal_wafat) : 'Belum tahu';
     case 'B1': return orang(k, ['H', 'W']);
     case 'B2': return orang(k, ['F', 'M']);
     case 'B3': return orang(k, ['S', 'D']);

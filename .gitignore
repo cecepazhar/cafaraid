@@ -53,3 +53,4 @@ web/.svelte-kit/
 /target/
 .claude/worktrees/
 frontend/.test_done
+web/test-results/
