@@ -45,6 +45,14 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-36 | Belum ada tombol beli. Harga tampil hanya bila diisi lewat `VITE_HARGA_KELUARGA` dan `VITE_HARGA_PROFESIONAL` | Alur pembayaran belum tersedia. Tombol tanpa fungsi dilarang |
 | KP-37 | Versi web tidak menampilkan fitur berbayar | Masuk akun dan pemeriksaan lisensi baru ada di desktop |
 | KP-38 | Alamat GCC bawaan dikosongkan. Dibaca dari konfigurasi build | Alamat lama adalah milik kerangka dan tidak pernah diuji untuk produk ini |
+| KP-39 | Pemeriksaan jawaban AI berjalan dua kali: di gateway sebelum kredit dipotong, dan di aplikasi sebelum ditampilkan | Bila pengembalian kredit bergantung pada laporan aplikasi, siapa pun bisa meminta kredit kembali. Kedua sisi memakai berkas uji yang sama (`vektor.json`) |
+| KP-40 | Gateway memegang prompt sendiri dan hanya menerima satu pesan data | Kredit tidak bisa dipakai sebagai akses model mentah |
+| KP-41 | Jawaban AI yang menyebut angka, persen, atau ID aturan di luar data orang itu ditolak seluruhnya | Lebih baik tidak ada penjelasan daripada penjelasan yang salah |
+| KP-42 | Isian dari cerita hanya mengisi formulir lebih dulu. Setiap pertanyaan tetap dilewati, dan yang tidak disebut ditulis "Belum diketahui" | Tidak ada data masuk hitungan tanpa dikonfirmasi pengguna |
+| KP-43 | Kata berhuruf besar yang tidak dikenal, nominal, nomor, dan alamat surel disamarkan otomatis. Pengguna bisa menambah nama | Penyaring kerangka tidak mengenali nama orang. Menyamarkan terlalu banyak lebih aman |
+| KP-44 | Kunci AI milik pengguna disimpan di database SQLCipher, bukan keyring sistem | Kerangka tidak punya akses keyring. Kunci terhapus sendiri bila alamat penyedia diganti |
+| KP-45 | Versi web belum punya fitur AI | Gateway butuh token akun, dan masuk akun baru ada di desktop |
+| KP-46 | Biaya AI ditanyakan ke gateway dengan teks pengganti yang sama panjang | Tidak ada isi yang keluar sebelum pengguna setuju |
 
 ## Bawaan
 

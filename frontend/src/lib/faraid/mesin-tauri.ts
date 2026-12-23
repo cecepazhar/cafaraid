@@ -54,6 +54,36 @@ export const layananDokumen = (bukaPaket: () => void): NonNullable<Layanan['doku
   bukaPaket
 });
 
+export type SumberAi = 'gateway' | 'byok' | 'lokal';
+export interface PengaturanAi {
+  sumber: SumberAi | null;
+  dewasa: boolean;
+  byok: { alamat: string; model: string };
+  lokal: { alamat: string; model: string };
+}
+export interface StatusAi {
+  pengaturan: PengaturanAi;
+  gateway_ada: boolean;
+  kunci_ada: boolean;
+  kurang: string | null;
+}
+export const statusAi = (): Promise<StatusAi> => panggil(b.invoke_bantuanAiStatus());
+/** `kunci`: null keeps the stored key, an empty text removes it. */
+export const aturAi = (p: PengaturanAi, kunci: string | null): Promise<StatusAi> => panggil(b.invoke_bantuanAiAtur(p, kunci));
+
+export const layananAi = (bukaPengaturan: () => void): NonNullable<Layanan['ai']> => ({
+  status: async () => {
+    const s = await statusAi();
+    return { dewasa: s.pengaturan.dewasa, kurang: s.kurang };
+  },
+  nyatakanDewasa: async () => void (await aturAi({ ...(await statusAi()).pengaturan, dewasa: true }, null)),
+  bukaPengaturan,
+  siapkanJelaskan: (k) => panggil(b.invoke_bantuanAiSiapkanJelaskan(k)),
+  jelaskan: (k, teks, kunci) => panggil(b.invoke_bantuanAiJelaskan(k, teks, kunci)),
+  siapkanCerita: (cerita, nama) => panggil(b.invoke_bantuanAiSiapkanCerita(cerita, nama)),
+  cerita: (teks, kunci) => panggil(b.invoke_bantuanAiCerita(teks, kunci))
+});
+
 export interface Lembaga {
   nama: string;
   logo: number[] | null;

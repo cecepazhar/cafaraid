@@ -118,6 +118,12 @@
     "allow-dokumen-catatan",
     "allow-lembaga-baca",
     "allow-lembaga-simpan",
+    "allow-bantuan-ai-status",
+    "allow-bantuan-ai-atur",
+    "allow-bantuan-ai-siapkan-jelaskan",
+    "allow-bantuan-ai-jelaskan",
+    "allow-bantuan-ai-siapkan-cerita",
+    "allow-bantuan-ai-cerita",
     "dialog:default",
     "process:default",
     "fs:default"

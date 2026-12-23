@@ -9,6 +9,7 @@ members = [
     "crates/faraid-core",
     "crates/faraid-berkas",
     "crates/faraid-laporan",
+    "crates/faraid-ai",
     "crates/faraid-wasm",
 ]
 

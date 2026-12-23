@@ -144,3 +144,117 @@ it('catatan musyawarah hanya dicetak bila jumlahnya cocok, dan tersimpan bersama
   await waitFor(() => expect(u.dipanggil).toEqual([`laporan ${id}`, `catatan ${id}`]));
   expect(isi.get(id)!.kesepakatan!.baris.map((b) => b.rupiah).slice(0, 2)).toEqual([satu + kurang + 1000, dua - 1000]);
 });
+
+const TEMUAN = [
+  { kunci: 'istri', label: 'Istri', jalur: 'ahli.W', nilai: 1, kutipan: 'seorang istri bernama [Nama 1]' },
+  { kunci: 'anak_laki', label: 'Anak laki-laki', jalur: 'ahli.S', nilai: 2, kutipan: 'dua anak laki-laki' }
+];
+function aiUji(awal: { dewasa?: boolean; kurang?: string | null } = {}) {
+  const log: string[] = [];
+  const kunci: string[] = [];
+  const keadaan = { dewasa: awal.dewasa ?? false, kurang: awal.kurang ?? null };
+  let gagal = '';
+  const siap = (teks: string) => ({ teks, kepada: 'server uji', kredit_tertinggi: 34, saldo: 100, nama: [['[Nama 1]', 'Kartika']] as [string, string][] });
+  const kirim = <T>(teks: string, k: string, isi: T) => {
+    log.push(`kirim ${teks}`);
+    kunci.push(k);
+    if (gagal) throw new Error(gagal);
+    return isi;
+  };
+  return {
+    log,
+    kunci,
+    gagalkan: (g: string) => void (gagal = g),
+    ai: {
+      status: async () => ({ ...keadaan }),
+      nyatakanDewasa: async () => void (keadaan.dewasa = true),
+      bukaPengaturan: () => void log.push('pengaturan'),
+      siapkanJelaskan: async () => siap('DATA HASIL'),
+      jelaskan: async (_: unknown, teks: string, k: string) =>
+        kirim(teks, k, { ringkasan: 'Ringkasan uji.', penerima: [{ label: 'Istri', pecahan: '1/8', penjelasan: 'Karena ada anak.', aturan: ['T-02'] }] }),
+      siapkanCerita: async (c: string) => siap(`CERITA ${c}`),
+      cerita: async (teks: string, k: string) => kirim(teks, k, { isian: TEMUAN, belum_diketahui: ['Ayah', 'Ibu'] })
+    }
+  };
+}
+function dialogUji() {
+  HTMLDialogElement.prototype.showModal ??= function (this: HTMLDialogElement) { this.open = true; };
+  HTMLDialogElement.prototype.close ??= function (this: HTMLDialogElement) { this.open = false; };
+}
+
+it('cerita: teks persis ditampilkan, umur dinyatakan, dan hanya isian yang dicentang yang masuk', async () => {
+  dialogUji();
+  const isi = new Map<string, KasusTersimpan>();
+  const u = aiUji();
+  render(Wizard, { mesin, simpanan: simpananMemori(isi), layanan: { ai: u.ai } });
+  await klik('Isi dari cerita (AI)');
+  await layar('cerita');
+  await fireEvent.input(screen.getByLabelText(/Siapa yang wafat, dan/), { target: { value: 'kisah' } });
+  await klik('Lihat yang akan dikirim');
+  await screen.findByText('CERITA kisah');
+  await screen.findByText('34 kredit');
+  const setuju = screen.getByRole('button', { name: /Setuju dan kirim/ }) as HTMLButtonElement;
+  expect(setuju.disabled).toBe(true);
+  expect(u.log).toEqual([]);
+  await fireEvent.click(screen.getByLabelText('Saya berusia 18 tahun ke atas.'));
+
+  // A retry after a failure keeps the same key, so it cannot be charged twice.
+  u.gagalkan('Server tidak menjawab.');
+  await klik('Setuju dan kirim');
+  await screen.findByText('Server tidak menjawab.');
+  u.gagalkan('');
+  await klik('Setuju dan kirim');
+  await screen.findByText('Periksa satu per satu');
+  expect(u.log).toEqual(['kirim CERITA kisah', 'kirim CERITA kisah']);
+  expect(new Set(u.kunci).size).toBe(1);
+
+  expect(document.body.textContent).toContain('seorang istri bernama Kartika');
+  expect(isi.size).toBe(0);
+  const centang = screen.getAllByRole('checkbox') as HTMLInputElement[];
+  expect(centang.map((c) => c.checked)).toEqual([false, false]);
+  await fireEvent.click(centang[1]!);
+  await klik('Pakai 1 isian');
+  await layar('A1');
+  await waitFor(() => expect(isi.size).toBe(1));
+  const k = [...isi.values()][0]!.kasus;
+  expect(k.ahli).toEqual({ S: 2 });
+  // Nothing counts as answered: the wizard still asks every question.
+  expect(k.dijawab).toEqual([]);
+});
+
+it('penjelasan AI tidak mengubah hasil, dan batal berarti tidak ada yang dikirim', async () => {
+  dialogUji();
+  const isi = new Map<string, KasusTersimpan>();
+  const u = aiUji({ dewasa: true });
+  render(Wizard, { mesin, simpanan: simpananMemori(isi), layanan: { ai: u.ai } });
+  await klik('Lihat contoh');
+  await layar('periksa');
+  await klik('Hitung pembagian');
+  await layar('proses');
+  await klik('Lihat hasil');
+  await layar('hasil');
+  await klik('Jelaskan dengan AI');
+  await screen.findByText('DATA HASIL');
+  await klik('Batal');
+  expect(u.log).toEqual([]);
+  const sebelum = JSON.stringify([...isi.values()][0]!.kasus);
+  await klik('Jelaskan dengan AI');
+  await klik('Setuju dan kirim');
+  await screen.findByText('Ringkasan uji.');
+  expect(document.body.textContent).toContain('Dibuat oleh AI, bisa keliru');
+  expect(JSON.stringify([...isi.values()][0]!.kasus)).toBe(sebelum);
+});
+
+it('tanpa layanan AI tombolnya tidak ada, dan pengaturan yang kurang dijelaskan', async () => {
+  const { unmount } = render(Wizard, { mesin, simpanan: simpananMemori() });
+  await screen.findByText('Mulai');
+  expect(screen.queryByText(/\(AI\)/)).toBeNull();
+  unmount();
+  const u = aiUji({ kurang: 'Pilih sumber AI di Pengaturan.' });
+  render(Wizard, { mesin, simpanan: simpananMemori(), layanan: { ai: u.ai } });
+  await klik('Isi dari cerita (AI)');
+  await klik('Lihat yang akan dikirim');
+  await screen.findByText('Pilih sumber AI di Pengaturan.');
+  await klik('Buka Pengaturan');
+  expect(u.log).toEqual(['pengaturan']);
+});

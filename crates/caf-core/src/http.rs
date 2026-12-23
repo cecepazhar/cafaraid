@@ -148,6 +148,15 @@ impl HttpClient {
     }
 
     pub fn execute(&self, req: HttpRequest) -> Result<HttpResponse, CafError> {
+        let resp = self.send(req)?;
+        if resp.status >= 400 {
+            return Err(CafError::Http(HttpError::HttpStatus));
+        }
+        Ok(resp)
+    }
+
+    /// Like `execute`, but hands error statuses back too, for servers that explain them in the body.
+    pub fn send(&self, req: HttpRequest) -> Result<HttpResponse, CafError> {
         let start = Instant::now();
         let mut current_url = req.url.clone();
         let timeout_secs = req.timeout_secs.unwrap_or(DEFAULT_REQUEST_TIMEOUT_SECS);
@@ -165,6 +174,7 @@ impl HttpClient {
         let agent = ureq::Agent::config_builder()
             .timeout_global(Some(Duration::from_secs(timeout_secs)))
             .max_redirects(0)
+            .http_status_as_error(false)
             .build()
             .new_agent();
 
@@ -281,10 +291,6 @@ impl HttpClient {
             }
 
             let duration_ms = start.elapsed().as_millis() as u64;
-
-            if status >= 400 {
-                return Err(CafError::Http(HttpError::HttpStatus));
-            }
 
             return Ok(HttpResponse {
                 status,

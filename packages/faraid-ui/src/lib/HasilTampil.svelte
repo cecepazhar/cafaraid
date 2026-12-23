@@ -1,6 +1,7 @@
 <script lang="ts">
   import { Alert, Button } from '@cecepazhar/caui';
   import Dokumen from './Dokumen.svelte';
+  import JelaskanAi from './JelaskanAi.svelte';
   import KartuBagian from './KartuBagian.svelte';
   import PesanTanpaHasil from './PesanTanpaHasil.svelte';
   import TabelBanding from './TabelBanding.svelte';
@@ -95,6 +96,9 @@
     </details>
   </div>
 {/if}
+{#if p && layanan.ai}
+  {#key hasil}<JelaskanAi kasus={tersimpan.kasus} ai={layanan.ai} />{/key}
+{/if}
 {#if p && layanan.dokumen}
   <Dokumen {tersimpan} pembagian={p} final={hasil.status === 'Final'} dokumen={layanan.dokumen} {onsimpan} />
 {/if}
@@ -102,5 +106,4 @@
 <div class="fr-aksi">
   <Button size="lg" class="fr-tombol fr-utama" onclick={ondaftar}>Simpan</Button>
   <Button size="lg" variant="outline" class="fr-tombol" onclick={onubah}>Ubah data</Button>
-  {#if p && layanan.jelaskan}<Button size="lg" variant="outline" class="fr-tombol" onclick={() => layanan.jelaskan?.(tersimpan)}>Jelaskan dengan AI</Button>{/if}
 </div>

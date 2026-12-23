@@ -193,6 +193,31 @@ export interface BarisSepakat {
 export interface Kesepakatan {
   baris: BarisSepakat[];
 }
+/** Exactly what will be sent to a model, shown before the user agrees. */
+export interface SiapAi {
+  teks: string;
+  kepada: string;
+  kredit_tertinggi: number | null;
+  saldo: number | null;
+  /** Mask labels with the original names. Never leaves the device. */
+  nama: [string, string][];
+}
+export interface Penjelasan {
+  ringkasan: string;
+  penerima: { label: string; pecahan: string; penjelasan: string; aturan: string[] }[];
+}
+export interface TemuanCerita {
+  kunci: string;
+  label: string;
+  /** Where the value goes, for example "ahli.W". */
+  jalur: string;
+  nilai: number | string | boolean;
+  kutipan: string;
+}
+export interface TerisiCerita {
+  isian: TemuanCerita[];
+  belum_diketahui: string[];
+}
 export type Paket = 'gratis' | 'keluarga' | 'profesional';
 
 /** One stored case. `kursor` is a question ID, `periksa`, `proses`, or `hasil`. */

@@ -11,7 +11,7 @@ Status produk: **Pra-rilis, menunggu reviewer.** Semua aturan masih `draf`.
 | 4 Web dan desktop | Web lulus, desktop sebagian | Web: UX-1 sampai UX-6, luring, rekaman jaringan tanpa data kasus, IndexedDB terenkripsi, cadangan web dan native saling terbuka, build produksi tanpa angka draf, 60 tangkapan layar diperiksa (`docs/bukti/fase-4/`). Desktop: versi debug berjalan. Installer Windows jadi (4,7 MB, belum ditandatangani, belum dipasang). Android BELUM DIVERIFIKASI (HB-02) |
 | 5 Fitur berbayar | **Lulus** | `tools/gerbang-5.sh` mencetak `GERBANG 5 LULUS`: gratis, berbayar, kedaluwarsa, dan luring diuji lawan `gcc-mock`, halaman PDF diperiksa sebagai gambar. Pembelian belum ada (KP-36). Bukti: `docs/bukti/fase-5/` |
 | 6 AI Gateway | **Lulus dengan catatan** | GW-1 sampai GW-7 lulus lawan PostgreSQL asli, bukan kontainer (HB-01). Repo lokal `../ca-ai-gateway`, bukti di `bukti/tes.txt`. Gemini asli dan Docker BELUM DIVERIFIKASI |
-| 7 Fitur AI | Belum | |
+| 7 Fitur AI | **Lulus dengan model tiruan** | `tools/gerbang-7.sh` mencetak `GERBANG 7 LULUS`, termasuk alur aplikasi ke gateway asli dan PostgreSQL. Mutu model AI asli BELUM DIVERIFIKASI karena tidak ada kunci API. Bukti: `docs/bukti/fase-7/` |
 | 8 Audit akhir | Belum | |
 
 Folder `docs/bukti/` hanya ada di komputer build (KP-30).
@@ -20,7 +20,7 @@ Keputusan: [`docs/KEPUTUSAN.md`](docs/KEPUTUSAN.md). Hambatan: [`docs/HAMBATAN.m
 
 ## Langkah berikutnya
 
-1. Fase 7: fitur AI.
+1. Coba versi desktop sampai hasil, termasuk paket dan AI.
 2. Fase 8: audit akhir dari clone baru.
 
 ## Menjalankan aplikasi desktop

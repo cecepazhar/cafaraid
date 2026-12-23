@@ -176,6 +176,18 @@ pub fn run_with_start(start: std::time::Instant) {
             commands::dokumen_catatan,
             commands::lembaga_baca,
             commands::lembaga_simpan,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_status,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_atur,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_siapkan_jelaskan,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_jelaskan,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_siapkan_cerita,
+            #[cfg(feature = "mod-pro")]
+            commands::bantuan_ai_cerita,
             commands::list_notes,
             commands::save_note,
             commands::delete_note,

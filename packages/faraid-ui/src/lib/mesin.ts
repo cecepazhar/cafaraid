@@ -1,5 +1,5 @@
 import type {
-  ButirRencana, Hasil, IdTanya, Kasus, KasusTersimpan, Paket, Perbandingan, Profil, RingkasanHarta, Tanya
+  ButirRencana, Hasil, IdTanya, Kasus, KasusTersimpan, Paket, Penjelasan, Perbandingan, Profil, RingkasanHarta, SiapAi, Tanya, TerisiCerita
 } from './jenis';
 
 /** The engine. Both adapters return exactly what the Rust engine produced. */
@@ -38,8 +38,18 @@ export interface Layanan {
     /** Opens the plan screen. */
     bukaPaket(): void;
   };
-  jelaskan?: (kasus: KasusTersimpan) => Promise<void> | void;
-  ceritakan?: () => Promise<void> | void;
+  /** AI help. Nothing is sent before the user has seen the exact text and agreed. */
+  ai?: {
+    /** `kurang` says what is still missing, in a sentence for the user. */
+    status(): Promise<{ dewasa: boolean; kurang: string | null }>;
+    nyatakanDewasa(): Promise<void>;
+    bukaPengaturan(): void;
+    siapkanJelaskan(kasus: Kasus): Promise<SiapAi>;
+    /** `kunci` stays the same when the user retries, so one request is never paid twice. */
+    jelaskan(kasus: Kasus, teks: string, kunci: string): Promise<Penjelasan>;
+    siapkanCerita(cerita: string, nama: string[]): Promise<SiapAi>;
+    cerita(teks: string, kunci: string): Promise<TerisiCerita>;
+  };
 }
 
 /** Hands a file made on this device to the user. */

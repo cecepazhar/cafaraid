@@ -298,6 +298,49 @@ pub const COMMAND_POLICIES: &[CommandPolicy] = &[
         returns_list: false,
         module: None,
     },
+    // AI help
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_status",
+        policy: Policy::Session,
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_atur",
+        policy: Policy::Requires("kasus:update"),
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_siapkan_jelaskan",
+        policy: Policy::Requires("kasus:view"),
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_jelaskan",
+        policy: Policy::Requires("kasus:view"),
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_siapkan_cerita",
+        policy: Policy::Requires("kasus:update"),
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "bantuan_ai_cerita",
+        policy: Policy::Requires("kasus:update"),
+        returns_list: false,
+        module: None,
+    },
     // Notes
     CommandPolicy {
         name: "list_notes",

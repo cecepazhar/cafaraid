@@ -1,8 +1,10 @@
 //! Thin Tauri command bindings for CAFaraid.
 
-#[cfg(feature = "mod-ai")]
 use caf_core::ai;
 use caf_core::api::policy::guarded;
+#[cfg(feature = "mod-ai")]
+#[cfg(feature = "mod-pro")]
+use caf_core::bantuan_ai;
 #[cfg(feature = "mod-crash")]
 use caf_core::crash;
 #[cfg(feature = "mod-feedback")]
@@ -951,6 +953,73 @@ pub async fn lembaga_baca() -> Result<Option<faraid_laporan::Lembaga>, CafError>
 pub async fn lembaga_simpan(lembaga: Option<faraid_laporan::Lembaga>) -> Result<(), CafError> {
     run_guarded("lembaga_simpan", move || {
         caf_core::dokumen::simpan_lembaga(lembaga.as_ref())
+    })
+    .await
+}
+
+// AI help. What may be sent and which answers are accepted is decided in caf-core and faraid-ai.
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_status() -> Result<bantuan_ai::StatusAi, CafError> {
+    run_guarded("bantuan_ai_status", bantuan_ai::status).await
+}
+
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_atur(
+    pengaturan: bantuan_ai::Pengaturan,
+    kunci: Option<String>,
+) -> Result<bantuan_ai::StatusAi, CafError> {
+    run_guarded("bantuan_ai_atur", move || {
+        bantuan_ai::atur(pengaturan, kunci)
+    })
+    .await
+}
+
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_siapkan_jelaskan(
+    kasus: faraid_core::Kasus,
+) -> Result<bantuan_ai::Siap, CafError> {
+    run_guarded("bantuan_ai_siapkan_jelaskan", move || {
+        bantuan_ai::siapkan_jelaskan(&kasus)
+    })
+    .await
+}
+
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_jelaskan(
+    kasus: faraid_core::Kasus,
+    teks: String,
+    kunci: String,
+) -> Result<faraid_ai::jelaskan::Penjelasan, CafError> {
+    run_guarded("bantuan_ai_jelaskan", move || {
+        bantuan_ai::jelaskan(&kasus, &teks, &kunci)
+    })
+    .await
+}
+
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_siapkan_cerita(
+    cerita: String,
+    nama: Vec<String>,
+) -> Result<bantuan_ai::Siap, CafError> {
+    run_guarded("bantuan_ai_siapkan_cerita", move || {
+        bantuan_ai::siapkan_cerita(&cerita, &nama)
+    })
+    .await
+}
+
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn bantuan_ai_cerita(
+    teks: String,
+    kunci: String,
+) -> Result<faraid_ai::cerita::Terisi, CafError> {
+    run_guarded("bantuan_ai_cerita", move || {
+        bantuan_ai::cerita(&teks, &kunci)
     })
     .await
 }

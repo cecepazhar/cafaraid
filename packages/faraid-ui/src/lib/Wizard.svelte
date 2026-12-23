@@ -2,6 +2,7 @@
   import './gaya.css';
   import { onMount, tick } from 'svelte';
   import { Button } from '@cecepazhar/caui';
+  import CeritaAi from './CeritaAi.svelte';
   import DaftarKasus from './DaftarKasus.svelte';
   import HasilTampil from './HasilTampil.svelte';
   import Layar from './Layar.svelte';
@@ -9,7 +10,7 @@
   import PohonKeluarga from './PohonKeluarga.svelte';
   import Proses from './Proses.svelte';
   import { isiContoh, kasusTersimpanBaru, kosongkan, namaKasus, tandai } from './jawaban';
-  import type { ButirRencana, Hasil, IdTanya, KasusTersimpan, Pembagian, Perbandingan, Profil, RingkasanHarta, Tanya } from './jenis';
+  import type { ButirRencana, Hasil, IdTanya, KasusTersimpan, Pembagian, Perbandingan, Profil, RingkasanHarta, Tanya, TemuanCerita } from './jenis';
   import { judul } from './judul';
   import { pesanGalat, type Layanan, type MesinFaraid, type Penyimpanan } from './mesin';
 
@@ -23,7 +24,7 @@
     peringatanSimpanan?: string;
   } = $props();
 
-  type Tampilan = 'memuat' | 'sambutan' | 'lanjutkan' | 'daftar' | 'wizard';
+  type Tampilan = 'memuat' | 'sambutan' | 'lanjutkan' | 'daftar' | 'cerita' | 'wizard';
   let tampilan = $state<Tampilan>('memuat');
   let draf = $state(false);
   let daftar = $state<KasusTersimpan[]>([]);
@@ -202,6 +203,26 @@
     }
   }
 
+  function ceritakan() {
+    galat = '';
+    tampilan = 'cerita';
+    void fokusJudul();
+  }
+
+  /** Only values the user confirmed arrive here. The wizard still asks every question, prefilled. */
+  async function dariCerita(isian: TemuanCerita[]) {
+    try {
+      const kasus = await mesin.kasusBaru();
+      for (const t of isian) {
+        const [bagian, kunci] = t.jalur.split('.') as [string, string];
+        (kasus as unknown as Record<string, Record<string, unknown>>)[bagian]![kunci] = t.nilai;
+      }
+      await buka(kasusTersimpanBaru(kasus, 'A1'));
+    } catch (e) {
+      galat = pesanGalat(e);
+    }
+  }
+
   function gantiProfil(p: Profil) {
     if (!aktif) return;
     aktif.kasus.profil = p;
@@ -251,11 +272,11 @@
     <div class="fr-tumpuk" style="max-width:32rem;margin:10vh auto 0" data-layar="sambutan">
       <h1 tabindex="-1">Hitung pembagian warisan</h1>
       <p>Kami pandu langkah demi langkah. Sekitar 5 menit.</p>
-      <p>Data tersimpan di perangkat ini, tidak dikirim ke mana pun.</p>
+      <p>Data tersimpan di perangkat ini, tidak dikirim ke mana pun{layanan.ai ? ', kecuali Anda menyetujui bantuan AI' : ''}.</p>
       <div class="fr-baris">
         <Button size="lg" class="fr-tombol" onclick={() => mulai()}>Mulai</Button>
         <Button size="lg" variant="outline" class="fr-tombol" onclick={() => mulai(true)}>Lihat contoh</Button>
-        {#if layanan.ceritakan}<Button size="lg" variant="outline" class="fr-tombol" onclick={() => layanan.ceritakan?.()}>Isi dari cerita (AI)</Button>{/if}
+        {#if layanan.ai}<Button size="lg" variant="outline" class="fr-tombol" onclick={ceritakan}>Isi dari cerita (AI)</Button>{/if}
       </div>
     </div>
   {:else if tampilan === 'lanjutkan'}
@@ -269,7 +290,9 @@
       </div>
     </div>
   {:else if tampilan === 'daftar'}
-    <DaftarKasus {daftar} {simpanan} onbaru={() => mulai()} onbuka={buka} onberubah={muatDaftar} onceritakan={layanan.ceritakan ? () => void layanan.ceritakan?.() : undefined} />
+    <DaftarKasus {daftar} {simpanan} onbaru={() => mulai()} onbuka={buka} onberubah={muatDaftar} onceritakan={layanan.ai ? ceritakan : undefined} />
+  {:else if tampilan === 'cerita' && layanan.ai}
+    <CeritaAi ai={layanan.ai} onbatal={keluar} onpakai={dariCerita} />
   {:else if aktif}
     <ol class="fr-fase" aria-label="Tahap">
       {#each ['Input', 'Proses', 'Output'] as f, i (f)}

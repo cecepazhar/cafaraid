@@ -32,3 +32,7 @@ frontend/src/lib/faraid/mesin-tauri.ts
 frontend/src/lib/components/PaketSaya.svelte
 packages/faraid-ui/src/lib/Dokumen.svelte
 packages/faraid-ui/tes/wizard.test.ts
+crates/caf-core/examples/nilai_ai.rs
+crates/faraid-ai/src/samaran.rs
+crates/faraid-ai/tests/ai.rs
+packages/faraid-ui/src/lib/CeritaAi.svelte

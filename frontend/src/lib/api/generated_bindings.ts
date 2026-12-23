@@ -506,3 +506,27 @@ export async function invoke_lembagaSimpan(lembaga: any | null): Promise<any> {
   return invoke('lembaga_simpan', { lembaga: lembaga });
 }
 
+export async function invoke_bantuanAiStatus(): Promise<any> {
+  return invoke('bantuan_ai_status');
+}
+
+export async function invoke_bantuanAiAtur(pengaturan: any, kunci: string | null): Promise<any> {
+  return invoke('bantuan_ai_atur', { pengaturan: pengaturan, kunci: kunci });
+}
+
+export async function invoke_bantuanAiSiapkanJelaskan(kasus: any): Promise<any> {
+  return invoke('bantuan_ai_siapkan_jelaskan', { kasus: kasus });
+}
+
+export async function invoke_bantuanAiJelaskan(kasus: any, teks: string, kunci: string): Promise<any> {
+  return invoke('bantuan_ai_jelaskan', { kasus: kasus, teks: teks, kunci: kunci });
+}
+
+export async function invoke_bantuanAiSiapkanCerita(cerita: string, nama: string[]): Promise<any> {
+  return invoke('bantuan_ai_siapkan_cerita', { cerita: cerita, nama: nama });
+}
+
+export async function invoke_bantuanAiCerita(teks: string, kunci: string): Promise<any> {
+  return invoke('bantuan_ai_cerita', { teks: teks, kunci: kunci });
+}
+

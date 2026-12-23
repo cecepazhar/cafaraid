@@ -32,6 +32,8 @@ pub mod audit;
 pub mod backoff;
 pub mod backup;
 #[cfg(feature = "mod-pro")]
+pub mod bantuan_ai;
+#[cfg(feature = "mod-pro")]
 pub mod billing;
 #[cfg(feature = "mod-crash")]
 pub mod crash;

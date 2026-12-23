@@ -62,6 +62,18 @@ const COMMANDS: &[&str] = &[
     "dokumen_catatan",
     "lembaga_baca",
     "lembaga_simpan",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_status",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_atur",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_siapkan_jelaskan",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_jelaskan",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_siapkan_cerita",
+    #[cfg(feature = "mod-pro")]
+    "bantuan_ai_cerita",
     "list_notes",
     "save_note",
     "delete_note",
