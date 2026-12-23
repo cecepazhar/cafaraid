@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-kasus-daftar"
+description = "Enables the kasus_daftar command without any pre-configured scope."
+commands.allow = ["kasus_daftar"]
+
+[[permission]]
+identifier = "deny-kasus-daftar"
+description = "Denies the kasus_daftar command without any pre-configured scope."
+commands.deny = ["kasus_daftar"]

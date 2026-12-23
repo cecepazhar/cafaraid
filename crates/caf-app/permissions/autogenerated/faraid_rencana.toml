@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-faraid-rencana"
+description = "Enables the faraid_rencana command without any pre-configured scope."
+commands.allow = ["faraid_rencana"]
+
+[[permission]]
+identifier = "deny-faraid-rencana"
+description = "Denies the faraid_rencana command without any pre-configured scope."
+commands.deny = ["faraid_rencana"]

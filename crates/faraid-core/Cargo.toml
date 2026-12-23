@@ -1,0 +1,17 @@
+[package]
+name = "faraid-core"
+version = "0.2.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Islamic inheritance engine for five rule profiles. Exact fractions, no I/O, no floats."
+repository.workspace = true
+
+[features]
+default = []
+# Test builds only: show numbers that come from rules no reviewer has approved yet.
+aturan-draf = []
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

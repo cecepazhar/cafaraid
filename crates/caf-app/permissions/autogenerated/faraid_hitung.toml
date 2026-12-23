@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-faraid-hitung"
+description = "Enables the faraid_hitung command without any pre-configured scope."
+commands.allow = ["faraid_hitung"]
+
+[[permission]]
+identifier = "deny-faraid-hitung"
+description = "Denies the faraid_hitung command without any pre-configured scope."
+commands.deny = ["faraid_hitung"]

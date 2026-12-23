@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-faraid-pertanyaan-berikutnya"
+description = "Enables the faraid_pertanyaan_berikutnya command without any pre-configured scope."
+commands.allow = ["faraid_pertanyaan_berikutnya"]
+
+[[permission]]
+identifier = "deny-faraid-pertanyaan-berikutnya"
+description = "Denies the faraid_pertanyaan_berikutnya command without any pre-configured scope."
+commands.deny = ["faraid_pertanyaan_berikutnya"]

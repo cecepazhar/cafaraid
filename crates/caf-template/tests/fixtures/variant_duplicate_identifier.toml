@@ -1,0 +1,10 @@
+[variant]
+key = "dup-id"
+extends = "app.toml"
+
+[variant.app]
+name = "CAFaraid Dup"
+identifier = "com.fathforce.cafaraid"
+accent = "indigo"
+platforms = ["linux"]
+icon = "assets/logo.svg"

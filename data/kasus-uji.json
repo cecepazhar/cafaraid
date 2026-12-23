@@ -1,0 +1,3341 @@
+{
+ "versi": "0.2.0-draf",
+ "peringatan": "Belum direview pakar. Jangan mengubah nilai agar tes lolos.",
+ "catatan": "bagian_kelompok adalah total kelompok, bukan per orang. Kode yang tidak muncul berarti terhalang atau nol.",
+ "kode": {
+  "H": "suami",
+  "W": "istri",
+  "S": "anak laki-laki",
+  "D": "anak perempuan",
+  "SS": "cucu laki-laki dari anak laki-laki",
+  "SD": "cucu perempuan dari anak laki-laki",
+  "F": "ayah",
+  "M": "ibu",
+  "GF": "kakek dari ayah",
+  "GMm": "nenek dari ibu",
+  "GMp": "nenek dari ayah",
+  "FB": "saudara kandung",
+  "FS": "saudari kandung",
+  "CB": "saudara seayah",
+  "CS": "saudari seayah",
+  "U": "saudara atau saudari seibu",
+  "NB": "anak laki-laki saudara kandung",
+  "NA": "anak laki-laki saudara seayah",
+  "PB": "paman kandung",
+  "PA": "paman seayah",
+  "QB": "anak laki-laki paman kandung",
+  "QA": "anak laki-laki paman seayah"
+ },
+ "pembagian": [
+  {
+   "id": "U-01-khi",
+   "keluarga": "Suami, ibu, ayah",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "F": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-01-syafii",
+   "keluarga": "Suami, ibu, ayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "F": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-01-hanafi",
+   "keluarga": "Suami, ibu, ayah",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "F": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-01-maliki",
+   "keluarga": "Suami, ibu, ayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "F": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-01-hanbali",
+   "keluarga": "Suami, ibu, ayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "F": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-02-khi",
+   "keluarga": "Istri, ibu, ayah",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "1/4",
+    "F": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-02-syafii",
+   "keluarga": "Istri, ibu, ayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "1/4",
+    "F": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-02-hanafi",
+   "keluarga": "Istri, ibu, ayah",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "1/4",
+    "F": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-02-maliki",
+   "keluarga": "Istri, ibu, ayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "1/4",
+    "F": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-02-hanbali",
+   "keluarga": "Istri, ibu, ayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "1/4",
+    "F": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-03-khi",
+   "keluarga": "Suami, ibu, ayah, 2 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/5",
+    "M": "2/15",
+    "F": "2/15",
+    "D": "8/15"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-03-syafii",
+   "keluarga": "Suami, ibu, ayah, 2 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/5",
+    "M": "2/15",
+    "F": "2/15",
+    "D": "8/15"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-03-hanafi",
+   "keluarga": "Suami, ibu, ayah, 2 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/5",
+    "M": "2/15",
+    "F": "2/15",
+    "D": "8/15"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-03-maliki",
+   "keluarga": "Suami, ibu, ayah, 2 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/5",
+    "M": "2/15",
+    "F": "2/15",
+    "D": "8/15"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-03-hanbali",
+   "keluarga": "Suami, ibu, ayah, 2 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/5",
+    "M": "2/15",
+    "F": "2/15",
+    "D": "8/15"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-04-khi",
+   "keluarga": "Istri, ibu, ayah, 2 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/9",
+    "M": "4/27",
+    "F": "4/27",
+    "D": "16/27"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-04-syafii",
+   "keluarga": "Istri, ibu, ayah, 2 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/9",
+    "M": "4/27",
+    "F": "4/27",
+    "D": "16/27"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-04-hanafi",
+   "keluarga": "Istri, ibu, ayah, 2 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/9",
+    "M": "4/27",
+    "F": "4/27",
+    "D": "16/27"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-04-maliki",
+   "keluarga": "Istri, ibu, ayah, 2 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/9",
+    "M": "4/27",
+    "F": "4/27",
+    "D": "16/27"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-04-hanbali",
+   "keluarga": "Istri, ibu, ayah, 2 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1,
+    "F": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/9",
+    "M": "4/27",
+    "F": "4/27",
+    "D": "16/27"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-05-khi",
+   "keluarga": "Suami, 2 saudari kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/7",
+    "FS": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-05-syafii",
+   "keluarga": "Suami, 2 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/7",
+    "FS": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-05-hanafi",
+   "keluarga": "Suami, 2 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/7",
+    "FS": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-05-maliki",
+   "keluarga": "Suami, 2 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/7",
+    "FS": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-05-hanbali",
+   "keluarga": "Suami, 2 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/7",
+    "FS": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-06-khi",
+   "keluarga": "Suami, ibu, 2 saudari kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-06-syafii",
+   "keluarga": "Suami, ibu, 2 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-06-hanafi",
+   "keluarga": "Suami, ibu, 2 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-06-maliki",
+   "keluarga": "Suami, ibu, 2 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-06-hanbali",
+   "keluarga": "Suami, ibu, 2 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "FS": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-07-khi",
+   "keluarga": "Ibu, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-07-syafii",
+   "keluarga": "Ibu, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-07-hanafi",
+   "keluarga": "Ibu, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-07-maliki",
+   "keluarga": "Ibu, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-07-hanbali",
+   "keluarga": "Ibu, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-08-khi",
+   "keluarga": "Istri, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/5",
+    "D": "4/5"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-08-syafii",
+   "keluarga": "Istri, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "D": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-08-hanafi",
+   "keluarga": "Istri, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "D": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-08-maliki",
+   "keluarga": "Istri, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "D": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-08-hanbali",
+   "keluarga": "Istri, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "D": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-09-khi",
+   "keluarga": "Istri, 1 anak laki-laki, 2 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "S": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/16",
+    "D": "7/16"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-09-syafii",
+   "keluarga": "Istri, 1 anak laki-laki, 2 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "S": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/16",
+    "D": "7/16"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-09-hanafi",
+   "keluarga": "Istri, 1 anak laki-laki, 2 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "S": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/16",
+    "D": "7/16"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-09-maliki",
+   "keluarga": "Istri, 1 anak laki-laki, 2 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "S": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/16",
+    "D": "7/16"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-09-hanbali",
+   "keluarga": "Istri, 1 anak laki-laki, 2 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "S": 1,
+    "D": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/16",
+    "D": "7/16"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-10-khi",
+   "keluarga": "Ayah, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "F": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/2",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-10-syafii",
+   "keluarga": "Ayah, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "F": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/2",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-10-hanafi",
+   "keluarga": "Ayah, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "F": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/2",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-10-maliki",
+   "keluarga": "Ayah, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "F": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/2",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-10-hanbali",
+   "keluarga": "Ayah, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "F": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/2",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-11-khi",
+   "keluarga": "1 anak perempuan, 1 saudara kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "D": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-11-syafii",
+   "keluarga": "1 anak perempuan, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-11-hanafi",
+   "keluarga": "1 anak perempuan, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-11-maliki",
+   "keluarga": "1 anak perempuan, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-11-hanbali",
+   "keluarga": "1 anak perempuan, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-12-khi",
+   "keluarga": "Ibu, ayah, 2 saudara kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "M": 1,
+    "F": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "F": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-12-syafii",
+   "keluarga": "Ibu, ayah, 2 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "M": 1,
+    "F": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "F": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-12-hanafi",
+   "keluarga": "Ibu, ayah, 2 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "M": 1,
+    "F": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "F": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-12-maliki",
+   "keluarga": "Ibu, ayah, 2 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "M": 1,
+    "F": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "F": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-12-hanbali",
+   "keluarga": "Ibu, ayah, 2 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "M": 1,
+    "F": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "F": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-13-khi",
+   "keluarga": "Ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "U": "1/3",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-13-syafii",
+   "keluarga": "Ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "U": "1/3",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-13-hanafi",
+   "keluarga": "Ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "U": "1/3",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-13-maliki",
+   "keluarga": "Ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "U": "1/3",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-13-hanbali",
+   "keluarga": "Ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "U": "1/3",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-14-syafii",
+   "keluarga": "1 saudari kandung, 1 saudari seayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "3/4",
+    "CS": "1/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-14-hanafi",
+   "keluarga": "1 saudari kandung, 1 saudari seayah",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "3/4",
+    "CS": "1/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-14-maliki",
+   "keluarga": "1 saudari kandung, 1 saudari seayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "3/4",
+    "CS": "1/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-14-hanbali",
+   "keluarga": "1 saudari kandung, 1 saudari seayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "3/4",
+    "CS": "1/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-15-syafii",
+   "keluarga": "1 anak perempuan, 1 cucu perempuan, 1 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 1,
+    "SD": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "SD": "1/6",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-15-hanafi",
+   "keluarga": "1 anak perempuan, 1 cucu perempuan, 1 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 1,
+    "SD": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "SD": "1/6",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-15-maliki",
+   "keluarga": "1 anak perempuan, 1 cucu perempuan, 1 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 1,
+    "SD": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "SD": "1/6",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-15-hanbali",
+   "keluarga": "1 anak perempuan, 1 cucu perempuan, 1 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 1,
+    "SD": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "SD": "1/6",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-16-syafii",
+   "keluarga": "Suami, ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "U": "2/9",
+    "FB": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-16-maliki",
+   "keluarga": "Suami, ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "U": "2/9",
+    "FB": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-16-hanafi",
+   "keluarga": "Suami, ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "U": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-16-hanbali",
+   "keluarga": "Suami, ibu, 2 saudara seibu, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 2,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/6",
+    "U": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-17-hanafi",
+   "keluarga": "Kakek, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-17-syafii",
+   "keluarga": "Kakek, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-17-maliki",
+   "keluarga": "Kakek, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-17-hanbali",
+   "keluarga": "Kakek, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-18-hanafi",
+   "keluarga": "Kakek, 3 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 3
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-18-syafii",
+   "keluarga": "Kakek, 3 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 3
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/3",
+    "FB": "2/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-18-maliki",
+   "keluarga": "Kakek, 3 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 3
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/3",
+    "FB": "2/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-18-hanbali",
+   "keluarga": "Kakek, 3 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 3
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1/3",
+    "FB": "2/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-19-syafii",
+   "keluarga": "Suami, ibu, kakek",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/3",
+    "GF": "1/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-19-hanafi",
+   "keluarga": "Suami, ibu, kakek",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/3",
+    "GF": "1/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-19-maliki",
+   "keluarga": "Suami, ibu, kakek",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/3",
+    "GF": "1/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-19-hanbali",
+   "keluarga": "Suami, ibu, kakek",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/3",
+    "GF": "1/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-20-hanbali",
+   "keluarga": "Ayah, nenek dari ayah, 1 anak laki-laki",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "F": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/6",
+    "GMp": "1/6",
+    "S": "2/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-20-syafii",
+   "keluarga": "Ayah, nenek dari ayah, 1 anak laki-laki",
+   "profil": "syafii",
+   "ahli_waris": {
+    "F": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-20-hanafi",
+   "keluarga": "Ayah, nenek dari ayah, 1 anak laki-laki",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "F": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-20-maliki",
+   "keluarga": "Ayah, nenek dari ayah, 1 anak laki-laki",
+   "profil": "maliki",
+   "ahli_waris": {
+    "F": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-21-syafii",
+   "keluarga": "Istri, 1 paman kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "PB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "PB": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-21-hanafi",
+   "keluarga": "Istri, 1 paman kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "PB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "PB": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-21-maliki",
+   "keluarga": "Istri, 1 paman kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "PB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "PB": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-21-hanbali",
+   "keluarga": "Istri, 1 paman kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "PB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "PB": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-22-syafii",
+   "keluarga": "1 anak perempuan, 1 anak laki-laki saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 1,
+    "NB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "NB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-22-hanafi",
+   "keluarga": "1 anak perempuan, 1 anak laki-laki saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 1,
+    "NB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "NB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-22-maliki",
+   "keluarga": "1 anak perempuan, 1 anak laki-laki saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 1,
+    "NB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "NB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-22-hanbali",
+   "keluarga": "1 anak perempuan, 1 anak laki-laki saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 1,
+    "NB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "NB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-23-syafii",
+   "keluarga": "Ibu, nenek dari ibu, 1 anak laki-laki",
+   "profil": "syafii",
+   "ahli_waris": {
+    "M": 1,
+    "GMm": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-23-hanafi",
+   "keluarga": "Ibu, nenek dari ibu, 1 anak laki-laki",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "M": 1,
+    "GMm": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-23-maliki",
+   "keluarga": "Ibu, nenek dari ibu, 1 anak laki-laki",
+   "profil": "maliki",
+   "ahli_waris": {
+    "M": 1,
+    "GMm": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-23-hanbali",
+   "keluarga": "Ibu, nenek dari ibu, 1 anak laki-laki",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "M": 1,
+    "GMm": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/6",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-24-syafii",
+   "keluarga": "Dua nenek, 1 anak laki-laki",
+   "profil": "syafii",
+   "ahli_waris": {
+    "GMm": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GMm": "1/12",
+    "GMp": "1/12",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-24-hanafi",
+   "keluarga": "Dua nenek, 1 anak laki-laki",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "GMm": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GMm": "1/12",
+    "GMp": "1/12",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-24-maliki",
+   "keluarga": "Dua nenek, 1 anak laki-laki",
+   "profil": "maliki",
+   "ahli_waris": {
+    "GMm": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GMm": "1/12",
+    "GMp": "1/12",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-24-hanbali",
+   "keluarga": "Dua nenek, 1 anak laki-laki",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "GMm": 1,
+    "GMp": 1,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GMm": "1/12",
+    "GMp": "1/12",
+    "S": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-25-syafii",
+   "keluarga": "2 anak perempuan, 1 cucu laki-laki, 1 cucu perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 2,
+    "SS": 1,
+    "SD": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "SS": "2/9",
+    "SD": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-25-hanafi",
+   "keluarga": "2 anak perempuan, 1 cucu laki-laki, 1 cucu perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 2,
+    "SS": 1,
+    "SD": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "SS": "2/9",
+    "SD": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-25-maliki",
+   "keluarga": "2 anak perempuan, 1 cucu laki-laki, 1 cucu perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 2,
+    "SS": 1,
+    "SD": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "SS": "2/9",
+    "SD": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-25-hanbali",
+   "keluarga": "2 anak perempuan, 1 cucu laki-laki, 1 cucu perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 2,
+    "SS": 1,
+    "SD": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "SS": "2/9",
+    "SD": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-26-syafii",
+   "keluarga": "2 anak perempuan, 1 cucu perempuan, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 2,
+    "SD": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "FB": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-26-hanafi",
+   "keluarga": "2 anak perempuan, 1 cucu perempuan, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 2,
+    "SD": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "FB": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-26-maliki",
+   "keluarga": "2 anak perempuan, 1 cucu perempuan, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 2,
+    "SD": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "FB": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-26-hanbali",
+   "keluarga": "2 anak perempuan, 1 cucu perempuan, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 2,
+    "SD": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "2/3",
+    "FB": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-27-syafii",
+   "keluarga": "2 saudari kandung, 1 saudara dan 1 saudari seayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "FS": 2,
+    "CB": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "2/3",
+    "CB": "2/9",
+    "CS": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-27-hanafi",
+   "keluarga": "2 saudari kandung, 1 saudara dan 1 saudari seayah",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "FS": 2,
+    "CB": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "2/3",
+    "CB": "2/9",
+    "CS": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-27-maliki",
+   "keluarga": "2 saudari kandung, 1 saudara dan 1 saudari seayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "FS": 2,
+    "CB": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "2/3",
+    "CB": "2/9",
+    "CS": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-27-hanbali",
+   "keluarga": "2 saudari kandung, 1 saudara dan 1 saudari seayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "FS": 2,
+    "CB": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "FS": "2/3",
+    "CB": "2/9",
+    "CS": "1/9"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-28-syafii",
+   "keluarga": "Ibu, 1 saudari kandung, 1 saudari seayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "M": 1,
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/5",
+    "FS": "3/5",
+    "CS": "1/5"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-28-hanafi",
+   "keluarga": "Ibu, 1 saudari kandung, 1 saudari seayah",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "M": 1,
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/5",
+    "FS": "3/5",
+    "CS": "1/5"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-28-maliki",
+   "keluarga": "Ibu, 1 saudari kandung, 1 saudari seayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "M": 1,
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/5",
+    "FS": "3/5",
+    "CS": "1/5"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-28-hanbali",
+   "keluarga": "Ibu, 1 saudari kandung, 1 saudari seayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "M": 1,
+    "FS": 1,
+    "CS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "M": "1/5",
+    "FS": "3/5",
+    "CS": "1/5"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-29-khi",
+   "keluarga": "Suami, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/3",
+    "D": "2/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-29-syafii",
+   "keluarga": "Suami, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-29-hanafi",
+   "keluarga": "Suami, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-29-maliki",
+   "keluarga": "Suami, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-29-hanbali",
+   "keluarga": "Suami, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "D": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-30-khi",
+   "keluarga": "Istri, ibu",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "3/7",
+    "M": "4/7"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-30-syafii",
+   "keluarga": "Istri, ibu",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-30-hanafi",
+   "keluarga": "Istri, ibu",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-30-maliki",
+   "keluarga": "Istri, ibu",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-30-hanbali",
+   "keluarga": "Istri, ibu",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "M": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "M": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-31-khi",
+   "keluarga": "Suami, 1 saudara kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-31-syafii",
+   "keluarga": "Suami, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-31-hanafi",
+   "keluarga": "Suami, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-31-maliki",
+   "keluarga": "Suami, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-31-hanbali",
+   "keluarga": "Suami, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-32-khi",
+   "keluarga": "4 istri, 1 anak laki-laki",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 4,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-32-syafii",
+   "keluarga": "4 istri, 1 anak laki-laki",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 4,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-32-hanafi",
+   "keluarga": "4 istri, 1 anak laki-laki",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 4,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-32-maliki",
+   "keluarga": "4 istri, 1 anak laki-laki",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 4,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-32-hanbali",
+   "keluarga": "4 istri, 1 anak laki-laki",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 4,
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/8",
+    "S": "7/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-33-khi",
+   "keluarga": "Suami, ayah, ibu, 1 anak laki-laki, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "F": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "F": "1/6",
+    "M": "1/6",
+    "S": "5/18",
+    "D": "5/36"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-33-syafii",
+   "keluarga": "Suami, ayah, ibu, 1 anak laki-laki, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "F": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "F": "1/6",
+    "M": "1/6",
+    "S": "5/18",
+    "D": "5/36"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-33-hanafi",
+   "keluarga": "Suami, ayah, ibu, 1 anak laki-laki, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "F": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "F": "1/6",
+    "M": "1/6",
+    "S": "5/18",
+    "D": "5/36"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-33-maliki",
+   "keluarga": "Suami, ayah, ibu, 1 anak laki-laki, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "F": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "F": "1/6",
+    "M": "1/6",
+    "S": "5/18",
+    "D": "5/36"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-33-hanbali",
+   "keluarga": "Suami, ayah, ibu, 1 anak laki-laki, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "F": 1,
+    "M": 1,
+    "S": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/4",
+    "F": "1/6",
+    "M": "1/6",
+    "S": "5/18",
+    "D": "5/36"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-34-hanafi",
+   "keluarga": "Kakek, 1 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-34-syafii",
+   "keluarga": "Kakek, 1 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "2/3",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-34-maliki",
+   "keluarga": "Kakek, 1 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "2/3",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-34-hanbali",
+   "keluarga": "Kakek, 1 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "GF": "2/3",
+    "FS": "1/3"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-35-hanafi",
+   "keluarga": "Istri, kakek, 2 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1,
+    "GF": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "GF": "3/4"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-35-syafii",
+   "keluarga": "Istri, kakek, 2 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1,
+    "GF": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "GF": "1/4",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-35-maliki",
+   "keluarga": "Istri, kakek, 2 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1,
+    "GF": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "GF": "1/4",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-35-hanbali",
+   "keluarga": "Istri, kakek, 2 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1,
+    "GF": 1,
+    "FB": 2
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "W": "1/4",
+    "GF": "1/4",
+    "FB": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-36-khi",
+   "keluarga": "1 saudara seibu, 1 saudara kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "U": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "U": "1/6",
+    "FB": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-36-syafii",
+   "keluarga": "1 saudara seibu, 1 saudara kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "U": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "U": "1/6",
+    "FB": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-36-hanafi",
+   "keluarga": "1 saudara seibu, 1 saudara kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "U": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "U": "1/6",
+    "FB": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-36-maliki",
+   "keluarga": "1 saudara seibu, 1 saudara kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "U": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "U": "1/6",
+    "FB": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-36-hanbali",
+   "keluarga": "1 saudara seibu, 1 saudara kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "U": 1,
+    "FB": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "U": "1/6",
+    "FB": "5/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-37-khi",
+   "keluarga": "Suami, ibu, 1 saudara seibu, 1 saudari kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "U": "1/8",
+    "FS": "3/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-37-syafii",
+   "keluarga": "Suami, ibu, 1 saudara seibu, 1 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "U": "1/8",
+    "FS": "3/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-37-hanafi",
+   "keluarga": "Suami, ibu, 1 saudara seibu, 1 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "U": "1/8",
+    "FS": "3/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-37-maliki",
+   "keluarga": "Suami, ibu, 1 saudara seibu, 1 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "U": "1/8",
+    "FS": "3/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-37-hanbali",
+   "keluarga": "Suami, ibu, 1 saudara seibu, 1 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "U": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "3/8",
+    "M": "1/8",
+    "U": "1/8",
+    "FS": "3/8"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-38-khi",
+   "keluarga": "1 anak perempuan, 1 saudari kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "D": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-38-syafii",
+   "keluarga": "1 anak perempuan, 1 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "D": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-38-hanafi",
+   "keluarga": "1 anak perempuan, 1 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "D": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-38-maliki",
+   "keluarga": "1 anak perempuan, 1 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "D": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-38-hanbali",
+   "keluarga": "1 anak perempuan, 1 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "D": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "D": "1/2",
+    "FS": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-39-khi",
+   "keluarga": "1 anak laki-laki",
+   "profil": "khi",
+   "ahli_waris": {
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "S": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-39-syafii",
+   "keluarga": "1 anak laki-laki",
+   "profil": "syafii",
+   "ahli_waris": {
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "S": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-39-hanafi",
+   "keluarga": "1 anak laki-laki",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "S": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-39-maliki",
+   "keluarga": "1 anak laki-laki",
+   "profil": "maliki",
+   "ahli_waris": {
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "S": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-39-hanbali",
+   "keluarga": "1 anak laki-laki",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "S": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "S": "1"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-40-khi",
+   "keluarga": "Ayah, ibu, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "F": 1,
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/3",
+    "M": "1/6",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-40-syafii",
+   "keluarga": "Ayah, ibu, 1 anak perempuan",
+   "profil": "syafii",
+   "ahli_waris": {
+    "F": 1,
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/3",
+    "M": "1/6",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-40-hanafi",
+   "keluarga": "Ayah, ibu, 1 anak perempuan",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "F": 1,
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/3",
+    "M": "1/6",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-40-maliki",
+   "keluarga": "Ayah, ibu, 1 anak perempuan",
+   "profil": "maliki",
+   "ahli_waris": {
+    "F": 1,
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/3",
+    "M": "1/6",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-40-hanbali",
+   "keluarga": "Ayah, ibu, 1 anak perempuan",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "F": 1,
+    "M": 1,
+    "D": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "F": "1/3",
+    "M": "1/6",
+    "D": "1/2"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "U-41-hanafi",
+   "keluarga": "Suami, ibu, kakek, 1 saudari kandung",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "Final",
+   "bagian_kelompok": {
+    "H": "1/2",
+    "M": "1/3",
+    "GF": "1/6"
+   },
+   "review": "draf"
+  },
+  {
+   "id": "X-01-khi",
+   "keluarga": "Ibu, 1 cucu laki-laki",
+   "profil": "khi",
+   "ahli_waris": {
+    "M": 1,
+    "SS": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "KHI 185: ahli waris pengganti menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-02-khi",
+   "keluarga": "Kakek, 1 anak perempuan",
+   "profil": "khi",
+   "ahli_waris": {
+    "GF": 1,
+    "D": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "KHI tidak merinci bagian kakek",
+   "review": "draf"
+  },
+  {
+   "id": "X-03-khi",
+   "keluarga": "Nenek dari ibu, 1 anak laki-laki",
+   "profil": "khi",
+   "ahli_waris": {
+    "GMm": 1,
+    "S": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "KHI tidak merinci bagian nenek",
+   "review": "draf"
+  },
+  {
+   "id": "X-04-khi",
+   "keluarga": "Istri, 1 paman kandung",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1,
+    "PB": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "KHI: kerabat jauh menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-05-syafii",
+   "keluarga": "Kakek, saudara kandung, saudara seayah",
+   "profil": "syafii",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1,
+    "CB": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "mu'addah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-05-maliki",
+   "keluarga": "Kakek, saudara kandung, saudara seayah",
+   "profil": "maliki",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1,
+    "CB": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "mu'addah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-05-hanbali",
+   "keluarga": "Kakek, saudara kandung, saudara seayah",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "GF": 1,
+    "FB": 1,
+    "CB": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "mu'addah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-06-syafii",
+   "keluarga": "Suami, ibu, kakek, 1 saudari kandung",
+   "profil": "syafii",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "akdariyah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-06-maliki",
+   "keluarga": "Suami, ibu, kakek, 1 saudari kandung",
+   "profil": "maliki",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "akdariyah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-06-hanbali",
+   "keluarga": "Suami, ibu, kakek, 1 saudari kandung",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "H": 1,
+    "M": 1,
+    "GF": 1,
+    "FS": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "akdariyah menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "X-07-khi",
+   "keluarga": "Istri saja",
+   "profil": "khi",
+   "ahli_waris": {
+    "W": 1
+   },
+   "status": "TidakDidukung",
+   "alasan": "KHI: hanya pasangan menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "S-01-syafii",
+   "keluarga": "Istri saja",
+   "profil": "syafii",
+   "ahli_waris": {
+    "W": 1
+   },
+   "status": "Sementara",
+   "bagian_kelompok": {
+    "W": "1/4"
+   },
+   "sisa_belum_ditentukan": "3/4",
+   "alasan": "penerima sisa menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "S-01-hanafi",
+   "keluarga": "Istri saja",
+   "profil": "hanafi",
+   "ahli_waris": {
+    "W": 1
+   },
+   "status": "Sementara",
+   "bagian_kelompok": {
+    "W": "1/4"
+   },
+   "sisa_belum_ditentukan": "3/4",
+   "alasan": "penerima sisa menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "S-01-maliki",
+   "keluarga": "Istri saja",
+   "profil": "maliki",
+   "ahli_waris": {
+    "W": 1
+   },
+   "status": "Sementara",
+   "bagian_kelompok": {
+    "W": "1/4"
+   },
+   "sisa_belum_ditentukan": "3/4",
+   "alasan": "penerima sisa menunggu pakar",
+   "review": "draf"
+  },
+  {
+   "id": "S-01-hanbali",
+   "keluarga": "Istri saja",
+   "profil": "hanbali",
+   "ahli_waris": {
+    "W": 1
+   },
+   "status": "Sementara",
+   "bagian_kelompok": {
+    "W": "1/4"
+   },
+   "sisa_belum_ditentukan": "3/4",
+   "alasan": "penerima sisa menunggu pakar",
+   "review": "draf"
+  }
+ ],
+ "harta": [
+  {
+   "id": "H-01",
+   "uraian": "Lengkap, wasiat di bawah batas",
+   "input": {
+    "pribadi": 200000000,
+    "bersama": 800000000,
+    "biaya": 10000000,
+    "hutang": 90000000,
+    "wasiat": 100000000
+   },
+   "hasil": {
+    "status": "Siap",
+    "peninggalan": 600000000,
+    "setelah_kewajiban": 500000000,
+    "wasiat_dilaksanakan": 100000000,
+    "warisan_bersih": 400000000
+   }
+  },
+  {
+   "id": "H-02",
+   "uraian": "Wasiat melebihi 1/3, tidak disetujui",
+   "input": {
+    "pribadi": 500000000,
+    "wasiat": 300000000
+   },
+   "hasil": {
+    "status": "Siap",
+    "peninggalan": 500000000,
+    "setelah_kewajiban": 500000000,
+    "wasiat_dilaksanakan": 166666666,
+    "warisan_bersih": 333333334
+   }
+  },
+  {
+   "id": "H-03",
+   "uraian": "Wasiat melebihi 1/3, disetujui semua",
+   "input": {
+    "pribadi": 500000000,
+    "wasiat": 300000000,
+    "setuju": true
+   },
+   "hasil": {
+    "status": "Siap",
+    "peninggalan": 500000000,
+    "setelah_kewajiban": 500000000,
+    "wasiat_dilaksanakan": 300000000,
+    "warisan_bersih": 200000000
+   }
+  },
+  {
+   "id": "H-04",
+   "uraian": "Hutang melebihi harta",
+   "input": {
+    "pribadi": 100000000,
+    "biaya": 10000000,
+    "hutang": 120000000
+   },
+   "hasil": {
+    "status": "HartaTidakCukup",
+    "peninggalan": 100000000,
+    "kekurangan": 30000000
+   }
+  },
+  {
+   "id": "H-05",
+   "uraian": "Wasiat kepada ahli waris tanpa persetujuan",
+   "input": {
+    "pribadi": 300000000,
+    "wasiat": 50000000,
+    "ke_ahli": true
+   },
+   "hasil": {
+    "status": "Siap",
+    "peninggalan": 300000000,
+    "setelah_kewajiban": 300000000,
+    "wasiat_dilaksanakan": 0,
+    "warisan_bersih": 300000000
+   }
+  },
+  {
+   "id": "H-06",
+   "uraian": "Piutang tertagih masuk peninggalan",
+   "input": {
+    "pribadi": 100000000,
+    "piutang": 50000000,
+    "hutang": 30000000
+   },
+   "hasil": {
+    "status": "Siap",
+    "peninggalan": 150000000,
+    "setelah_kewajiban": 120000000,
+    "wasiat_dilaksanakan": 0,
+    "warisan_bersih": 120000000
+   }
+  }
+ ],
+ "pembulatan": [
+  {
+   "id": "R-01",
+   "profil": "khi",
+   "warisan_bersih": 100,
+   "ahli_waris": {
+    "S": 3
+   },
+   "per_orang": {
+    "S": 33
+   },
+   "sisa_pembulatan": 1
+  },
+  {
+   "id": "R-02",
+   "profil": "khi",
+   "warisan_bersih": 1000,
+   "ahli_waris": {
+    "H": 1,
+    "FS": 2
+   },
+   "per_orang": {
+    "H": 428,
+    "FS": 285
+   },
+   "sisa_pembulatan": 2
+  }
+ ]
+}

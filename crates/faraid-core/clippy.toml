@@ -1,0 +1,4 @@
+disallowed-types = [
+    { path = "f32", reason = "shares must be exact fractions" },
+    { path = "f64", reason = "shares must be exact fractions" },
+]

@@ -1,0 +1,42 @@
+# Keputusan yang diambil tanpa bertanya
+
+Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan pemilik untuk pertanyaan terbuka.
+
+## Aturan dan engine
+
+| ID | Keputusan | Alasan |
+|---|---|---|
+| KP-01 | **KHI: saudara kandung bersama saudara seayah ditolak** (`X-08`) | Dokumen aturan tidak membatasi T-12 per profil, tetapi lampiran kebutuhan menandai U-14 "KHI menunggu pakar" dan tidak ada kasus uji KHI. Menolak lebih aman |
+| KP-02 | **KHI: keadaan musytarakah ditolak** (`MS-03`) | Bab 7.2 hanya menyebut empat mazhab |
+| KP-03 | **B7 (keponakan, paman, sepupu) digabung ke B8 bila ada anak laki-laki, ayah, atau kakek** | Spesifikasi layar meminta B7 dilewati bila ada anak laki-laki. Namun X-04 membuat KHI menolak kasus bila kerabat itu ada, jadi jawabannya mengubah hasil. Satu centang ringkas di B8 memenuhi keduanya, dan dibuktikan dengan brute force |
+| KP-04 | Pembunuhan tidak sengaja dengan putusan hakim: ditolak juga di KHI | Bab 3 hanya menyebut empat mazhab. KHI 173 tidak tegas |
+| KP-05 | Penganiayaan, percobaan, atau fitnah: ditolak di empat mazhab, terhalang di KHI bila ada putusan | KHI 173 menyebutnya, mazhab tidak dibahas di dokumen aturan |
+| KP-06 | Anak di luar perkawinan: seluruh kasus ditolak | Tidak ada di dokumen aturan |
+| KP-07 | Kerabat jauh dan cucu dari anak perempuan dianggap pasti terhalang hanya bila ada penerima sisa. Di KHI selalu ditolak | Bab 1 meminta penolakan bila ragu |
+| KP-08 | Cicit hanya terhalang oleh anak atau cucu laki-laki. Buyut hanya bila ayah **dan** ibu hidup | Sama |
+| KP-09 | Tidak ada ahli waris sama sekali: ditolak (`L-02`) | Baitul mal belum diatur di dokumen aturan |
+| KP-10 | `HartaTidakCukup` menjadi status tersendiri | Diminta Bab 2, belum ada di kontrak `Hasil` |
+| KP-11 | "Belum tahu" menghasilkan `Sementara` dengan daftar yang ditunggu, bila jawabannya bisa mengubah hasil | Spesifikasi layar 1.6 |
+| KP-12 | Wasiat dan wasiat wajibah bersamaan: masing-masing dibatasi sepertiga, hasil `Sementara` | Bab 2 meminta `Sementara`, batas gabungan menunggu pakar |
+| KP-13 | Status persetujuan dicatat per aturan **per profil** | Tiap profil punya reviewer sendiri |
+| KP-14 | Penolakan tidak membawa angka apa pun, termasuk di langkah hitung | "Tanpa angka" berlaku untuk seluruh keluaran |
+| KP-15 | Hibah kepada anak didukung engine sebagai catatan, tetapi tidak ditanyakan di wizard | Spesifikasi layar tidak punya pertanyaannya |
+
+## Teknis
+
+| ID | Keputusan | Alasan |
+|---|---|---|
+| KP-20 | `frontend` tetap memakai npm seperti hasil generator. Paket lain memakai pnpm | Lockfile dan CI bawaan memakai npm |
+| KP-21 | Dokumen internal bawaan kerangka (`PRD_AUDIT.md`, `IDEA.md`) tidak ikut disalin | Bukan milik produk ini |
+| KP-22 | Android SDK dan NDK tidak dipasang | Pemasangannya mengharuskan persetujuan lisensi Google atas nama pemilik |
+| KP-23 | Penanda tahap wizard dibuat sendiri, bukan `Stepper` CAUI | Teks pembaca layar `Stepper` berbahasa Inggris dan CAUI tidak boleh diubah |
+| KP-24 | Batas kasus gratis hanya menahan kasus baru. Mengubah, menghapus, mencadangkan, dan memulihkan tetap bebas | Data milik pengguna tidak boleh tersandera |
+| KP-25 | Bahasa awal selalu Indonesia, apa pun bahasa Windows | `default_locale = "id"` di `app.toml`; bawaan kerangka mengikuti sistem operasi |
+| KP-26 | Semua tombol AI bawaan kerangka disembunyikan | Fitur AI (fase 7) belum ada |
+
+## Bawaan
+
+Batas 3 kasus gratis (dari konfigurasi), modul berbayar di repo yang sama, AI memakai penyedia tiruan bila tidak ada
+key, tombol beli Android disembunyikan, logo sementara dari CAFramework, tanpa analitik, tanpa integrasi CACash.
+
+Harga tidak ditulis di repo publik ini. Aplikasi membacanya dari konfigurasi build dan menandainya "harga usulan".

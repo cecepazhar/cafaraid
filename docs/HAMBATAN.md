@@ -1,0 +1,8 @@
+# Hambatan
+
+| ID | Hambatan | Akibat | Status |
+|---|---|---|---|
+| HB-01 | Docker tidak terpasang di komputer build | Gerbang 6 tidak bisa memakai kontainer PostgreSQL | Terbuka |
+| HB-02 | Android SDK, NDK, dan Java tidak terpasang, dan lisensinya harus disetujui pemilik | APK Android belum dibangun | Terbuka |
+| HB-03 | Komputer build dipakai beberapa proyek lain bersamaan, CPU 100% dan RAM hampir habis | Build dan tes jauh lebih lambat dari normal | Dipecah dan dibatasi |
+| HB-04 | Bug kerangka: migrasi memakai satu nomor versi tertinggi. Setelah migrasi produk 1000 terpasang, migrasi kerangka baru (misalnya 0005) akan gagal | Tidak berdampak sekarang. Perlu diperbaiki di CAFramework sebelum menambah migrasi kerangka | Terbuka |

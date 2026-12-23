@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-faraid-ringkasan-harta"
+description = "Enables the faraid_ringkasan_harta command without any pre-configured scope."
+commands.allow = ["faraid_ringkasan_harta"]
+
+[[permission]]
+identifier = "deny-faraid-ringkasan-harta"
+description = "Denies the faraid_ringkasan_harta command without any pre-configured scope."
+commands.deny = ["faraid_ringkasan_harta"]

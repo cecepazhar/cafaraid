@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-faraid-menampilkan-draf"
+description = "Enables the faraid_menampilkan_draf command without any pre-configured scope."
+commands.allow = ["faraid_menampilkan_draf"]
+
+[[permission]]
+identifier = "deny-faraid-menampilkan-draf"
+description = "Denies the faraid_menampilkan_draf command without any pre-configured scope."
+commands.deny = ["faraid_menampilkan_draf"]

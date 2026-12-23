@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-kasus-cadangkan"
+description = "Enables the kasus_cadangkan command without any pre-configured scope."
+commands.allow = ["kasus_cadangkan"]
+
+[[permission]]
+identifier = "deny-kasus-cadangkan"
+description = "Denies the kasus_cadangkan command without any pre-configured scope."
+commands.deny = ["kasus_cadangkan"]
