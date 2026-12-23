@@ -1,0 +1,8 @@
+   Compiling ring v0.17.14
+   Compiling rustls v0.23.49
+    Checking rustls-webpki v0.103.17
+    Checking ureq v3.4.2
+    Checking caf-core v0.1.1-dev (C:\Product\cafaraid\crates\caf-core)
+    Checking caf-cli v0.1.1-dev (C:\Product\cafaraid\crates\caf-cli)
+    Finished `dev` profile [unoptimized] target(s) in 51.91s
+clippy exit 0

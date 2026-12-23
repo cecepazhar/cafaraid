@@ -1,0 +1,21 @@
+$ cargo test --release -p faraid-core --features aturan-draf --test pertanyaan -- --nocapture
+    Blocking waiting for file lock on package cache
+    Finished `release` profile [optimized] target(s) in 1.60s
+     Running tests\pertanyaan.rs (target/faraid\release\deps\pertanyaan-38fe7eebb9dc7fb6.exe)
+
+running 5 tests
+test aturan_ux_4_2 ... ok
+test belum_tahu_menjadi_sementara_bukan_nol ... ok
+test b5_dilewati_hanya_bila_terbukti has been running for over 60 seconds
+test b6_dilewati_hanya_bila_terbukti has been running for over 60 seconds
+test b7_dilewati_hanya_bila_terbukti has been running for over 60 seconds
+B6: 2232 keluarga dengan kolom tersembunyi, 153648 jawaban x 5 profil identik
+test b6_dilewati_hanya_bila_terbukti ... ok
+B5: 3390 dari 3942 keluarga dilewati, 1098360 jawaban x 5 profil identik
+test b5_dilewati_hanya_bila_terbukti ... ok
+B7: 15713 keluarga dilewati, 989919 jawaban x 5 profil identik dengan jawaban ringkas di B8
+test b7_dilewati_hanya_bila_terbukti ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 428.41s
+
+exit 0

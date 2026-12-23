@@ -1,0 +1,42 @@
+$ cargo test --release -p faraid-core
+   Compiling faraid-core v0.2.0 (C:\Product\cafaraid\crates\faraid-core)
+    Finished `release` profile [optimized] target(s) in 1m 38s
+     Running unittests src\lib.rs (target/faraid\release\deps\faraid_core-1690620af5ca31ee.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\aturan.rs (target/faraid\release\deps\aturan-f9a1a97f7ba0b1b4.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\pertanyaan.rs (target/faraid\release\deps\pertanyaan-4cb919c222372595.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\properti.rs (target/faraid\release\deps\properti-41a400ed793f069d.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\vektor.rs (target/faraid\release\deps\vektor-fd711ba5308611f9.exe)
+
+running 2 tests
+test semua_harta ... ok
+test produksi_menyembunyikan_aturan_draf ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+   Doc-tests faraid_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit 0

@@ -1,0 +1,17 @@
+
+> caf-frontend@0.1.1-dev test
+> vitest run
+
+
+ RUN  v5.0.3 C:/Product/cafaraid/frontend
+
+
+ Test Files  12 passed (12)
+      Tests  49 passed (49)
+   Start at  01:46:19
+   Duration  24.54s (environment 61%, transform 23%, import 12%, tests 3%)
+
+Environment  jsdom was created 12 times · 25.46s total, 61% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

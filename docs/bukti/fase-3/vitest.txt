@@ -1,0 +1,199 @@
+01.02.31 [vite-plugin-svelte] no Svelte config found at C:/Product/cafaraid/packages/faraid-ui - using default configuration.
+
+ RUN  v5.1.2 C:/Product/cafaraid/packages/faraid-ui
+
+01.02.39 [vite-plugin-svelte] src/lib/Wizard.svelte:268:10 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.02.39 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Input.svelte:95:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:71:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:79:4 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 `<div>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SidebarItem.svelte:71:0 `<svelte:element>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Icon.svelte:165:0 `<svelte:component>` is deprecated — components are dynamic by default in runes mode
+https://svelte.dev/e/svelte_component_deprecated
+01.03.57 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/FramelessHeader.svelte:47:2 Redundant role 'banner'
+https://svelte.dev/e/a11y_no_redundant_roles
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:20:21 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/CommandPalette.svelte:100:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/CommandPalette.svelte:106:6 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Tooltip.svelte:60:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DropdownMenu.svelte:118:59 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DropdownMenu.svelte:137:4 Elements with the 'menu' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/ContextMenu.svelte:113:4 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Slider.svelte:52:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Drawer.svelte:50:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Drawer.svelte:57:4 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Accordion.svelte:33:34 This reference only captures the initial value of `items`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Accordion.svelte:88:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Popover.svelte:38:49 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Popover.svelte:60:6 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/HoverCard.svelte:36:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+01.03.58 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Toast.svelte:41:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/PinInput.svelte:30:38 This reference only captures the initial value of `length`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:160:2 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:161:2 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:163:4 Elements with the ARIA role "treeitem" must have the following attributes defined: "aria-selected"
+https://svelte.dev/e/a11y_role_has_required_aria_props
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:162:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:196:0 Elements with the 'tree' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/ColorPicker.svelte:47:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:45:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:313:12 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:314:12 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:315:12 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:316:12 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:317:12 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:42:21 This reference only captures the initial value of `itemsProp`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:193:0 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DatePicker.svelte:45:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DatePicker.svelte:118:24 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DatePicker.svelte:150:8 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:46:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:378:24 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:407:8 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:449:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:450:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:451:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:452:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:453:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:454:18 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:47:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:29 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:58 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:149:38 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.03.59 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:182:10 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/MentionInput.svelte:150:56 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/NumberInput.svelte:132:6 Redundant role 'spinbutton'
+https://svelte.dev/e/a11y_no_redundant_roles
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:30 This reference only captures the initial value of `clampedMin`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:51 This reference only captures the initial value of `clampedMax`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:63 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:112:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:113:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:116:22 This reference only captures the initial value of `direction`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:117:18 This reference only captures the initial value of `direction`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:118:20 This reference only captures the initial value of `direction`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Stepper.svelte:85:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Stepper.svelte:86:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Stepper.svelte:87:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/MobileBottomNav.svelte:167:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/MobileBottomNav.svelte:168:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/MobileBottomNav.svelte:169:6 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.00 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SearchInput.svelte:79:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+01.04.01 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/ProfileMenu.svelte:67:59 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.04.01 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/FloatingAiAssistant.svelte:54:4 Actions (`use:`) are deprecated. Use attachments (`{@attach ...}`) instead
+https://svelte.dev/e/action_deprecated
+01.04.01 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/LoadingState.svelte:31:4 Self-closing HTML tags for non-void elements are ambiguous — use `<div ...></div>` rather than `<div ... />`
+https://svelte.dev/e/element_invalid_self_closing_tag
+01.04.01 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TabGroupStrip.svelte:33:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.01 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/AiNavTabs.svelte:33:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.02 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/WorkspaceMenu.svelte:84:10 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.02 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/AmbientSettingsCard.svelte:74:6 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+01.04.03 [vite-plugin-svelte] src/lib/TabelBanding.svelte:23:18 `class:` directives are deprecated. Use a `class` attribute with an object or array instead
+https://svelte.dev/e/class_directive_deprecated
+01.04.03 [vite-plugin-svelte] src/lib/Layar.svelte:75:24 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.03 [vite-plugin-svelte] src/lib/Layar.svelte:75:57 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.03 [vite-plugin-svelte] src/lib/Layar.svelte:80:21 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a `$derived(...)` instead?
+https://svelte.dev/e/state_referenced_locally
+01.04.03 [vite-plugin-svelte] src/lib/InputRupiah.svelte:60:43 `class:` directives are deprecated. Use a `class` attribute with an object or array instead
+https://svelte.dev/e/class_directive_deprecated
+01.04.03 [vite-plugin-svelte] src/lib/PilihanTunggal.svelte:14:29 `class:` directives are deprecated. Use a `class` attribute with an object or array instead
+https://svelte.dev/e/class_directive_deprecated
+01.04.03 [vite-plugin-svelte] src/lib/PilihanTunggal.svelte:15:10 `class:` directives are deprecated. Use a `class` attribute with an object or array instead
+https://svelte.dev/e/class_directive_deprecated
+01.04.03 [vite-plugin-svelte] src/lib/Periksa.svelte:23:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+01.04.03 [vite-plugin-svelte] src/lib/AirTerjunHarta.svelte:11:4 `{@const ...}` is deprecated in runes mode. Use declaration tags with `$derived` instead. You can auto-migrate with `npx sv migrate const`
+https://svelte.dev/e/const_tag_deprecated
+
+ Test Files  4 passed (4)
+      Tests  39 passed (39)
+   Start at  01:02:31
+   Duration  98.11s (transform 84%, import 8%, environment 7%, tests 1%)
+
+exit 0

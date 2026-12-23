@@ -1,0 +1,17 @@
+$ cargo test --release -p faraid-core --features aturan-draf --test properti -- --nocapture
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on build directory
+    Finished `release` profile [optimized] target(s) in 1.75s
+     Running tests\properti.rs (target/faraid\release\deps\properti-6de98c69018d4ef3.exe)
+
+running 4 tests
+test angka_ekstrem_tidak_panik ... ok
+test kolom_asing_ditolak ... ok
+test kasus_bolak_balik_json ... ok
+test properti_acak has been running for over 60 seconds
+kasus acak 1000000 x 5 profil: Final 3228385, Sementara 11626, TidakDidukung 1076655, HartaTidakCukup 548564, InputSalah 134770
+test properti_acak ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 495.64s
+
+exit 0

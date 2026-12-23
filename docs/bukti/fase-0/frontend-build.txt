@@ -1,0 +1,1639 @@
+
+> caf-frontend@0.1.1-dev prebuild
+> node ./scripts/modules-exclusion.js stash
+
+
+> caf-frontend@0.1.1-dev build
+> vite build
+
+[36mvite v8.3.0 [32mbuilding ssr environment for production...[36m[39m
+transforming...
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:248:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+246:         <div class="grid grid-cols-2 gap-3">
+247:           <div>
+248:             <label class={LABEL}>Skill Name (Unique Identifier)</label>
+                                                                            ^
+249:             <input type="text" bind:value={formName} placeholder={"k8s-triage"} class={INPUT} />
+250:           </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:252:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+250:           </div>
+251:           <div>
+252:             <label class={LABEL}>Category</label>
+                                                      ^
+253:             <input type="text" bind:value={formCategory} placeholder={"devops, sre, security"} class={INPUT} />
+254:           </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:258:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+256: 
+257:         <div>
+258:           <label class={LABEL}>Skill Title</label>
+                                                       ^
+259:           <input type="text" bind:value={formTitle} placeholder={"Kubernetes Pod Crash Triage"} class={INPUT} />
+260:         </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:263:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+261: 
+262:         <div>
+263:           <label class={LABEL}>Description</label>
+                                                       ^
+264:           <input type="text" bind:value={formDescription} placeholder={"Ringkasan singkat fungsi skill"} class={INPUT} />
+265:         </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:268:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+266: 
+267:         <div>
+268:           <label class={LABEL}>Triggers (Koma pisah)</label>
+                                                                 ^
+269:           <input type="text" bind:value={formTriggers} placeholder={"@k8s-triage, k8s crash, pod error"} class={INPUT} />
+270:         </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:273:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+271: 
+272:         <div>
+273:           <label class={LABEL}>Allowed Tools (Koma pisah)</label>
+                                                                      ^
+274:           <input type="text" bind:value={formTools} placeholder={"terminal, file_reader, kubctl"} class={INPUT} />
+275:         </div>
+01.46.47 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:278:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+276: 
+277:         <div>
+278:           <label class={LABEL}>System Instructions (SOP Prompt)</label>
+                                                                            ^
+279:           <textarea rows="6" bind:value={formInstructions} class={TEXTAREA} placeholder={"Instruksi spesifik SOP saat skill ini aktif..."}></textarea>
+280:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/+layout.svelte:181:4 `<header>` with a mousedown or dblclick handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+179:     
+180:     <!-- Title Bar: Frameless top header across the window -->
+181:     <header
+                ^
+182:       class="min-h-[3rem] h-[calc(3rem+env(safe-area-inset-top,0px))] pt-[env(safe-area-inset-top,0px)] flex items-center gap-1 md:gap-2 pl-2 pr-1 md:pl-3 shrink-0 select-none cursor-default"
+183:       data-tauri-drag-region
+01.46.48 [vite-plugin-svelte] src/routes/+layout.svelte:389:6 Non-interactive element `<aside>` cannot have interactive role 'dialog'
+https://svelte.dev/e/a11y_no_noninteractive_element_to_interactive_role
+387:       ></div>
+388: 
+389:       <aside
+                 ^
+390:         class="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] bg-[var(--ca-surface)] border-r border-[var(--ca-border)] shadow-2xl flex flex-col md:hidden select-none"
+391:         role="dialog"
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:332:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+330:                 <div class="font-semibold text-[var(--ca-brand)] uppercase tracking-wide text-[10px]">Primary Execution</div>
+331:                 <div>
+332:                   <label class={LABEL}>Provider</label>
+                                                            ^
+333:                   <select bind:value={rule.primary_provider_id} class={INPUT}>
+334:                     {#each providers as prov}
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:340:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+338:                 </div>
+339:                 <div>
+340:                   <label class={LABEL}>Model</label>
+                                                         ^
+341:                   <input type="text" bind:value={rule.primary_model} class={INPUT} placeholder="e.g. claude-3-7-sonnet" />
+342:                 </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:349:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+347:                 <div class="font-semibold text-[var(--ca-warning)] uppercase tracking-wide text-[10px]">Fallback Failover (15s Timeout)</div>
+348:                 <div>
+349:                   <label class={LABEL}>Provider</label>
+                                                            ^
+350:                   <select bind:value={rule.fallback_provider_id} class={INPUT}>
+351:                     <option value={null}>None (Fail Fast)</option>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:358:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+356:                 </div>
+357:                 <div>
+358:                   <label class={LABEL}>Model</label>
+                                                         ^
+359:                   <input type="text" bind:value={rule.fallback_model} class={INPUT} placeholder="e.g. llama3.2 or gpt-4o" />
+360:                 </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:367:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+365:                 <div class="font-semibold text-[var(--ca-brand)] uppercase tracking-wide text-[10px]">System Persona Context</div>
+366:                 <div>
+367:                   <label class={LABEL}>Active Persona</label>
+                                                                  ^
+368:                   <select bind:value={rule.system_persona_id} class={INPUT}>
+369:                     <option value={null}>Global Default Persona</option>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:381:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+379:                 <div class="font-semibold text-[var(--ca-success)] uppercase tracking-wide text-[10px]">Generation Parameters</div>
+380:                 <div class="flex items-center justify-between gap-2">
+381:                   <label class={LABEL}>Temp ({rule.temperature.toFixed(2)})</label>
+                                                                                        ^
+382:                   <input
+383:                     type="range"
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:392:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+390:                 </div>
+391:                 <div>
+392:                   <label class={LABEL}>Max Tokens</label>
+                                                              ^
+393:                   <input
+394:                     type="number"
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:429:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+427:       <div class="space-y-3 text-xs">
+428:         <div>
+429:           <label class={LABEL}>Provider Name</label>
+                                                         ^
+430:           <input type="text" bind:value={formName} placeholder="e.g. Personal Anthropic" class={INPUT} />
+431:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:434:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+432: 
+433:         <div>
+434:           <label class={LABEL}>Provider Protocol / Type</label>
+                                                                    ^
+435:           <select bind:value={formType} onchange={handleTypeChange} class={INPUT}>
+436:             <option value="hosted">Hosted AI (Pro)</option>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:444:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+442: 
+443:         <div>
+444:           <label class={LABEL}>Base URL</label>
+                                                    ^
+445:           <input type="text" bind:value={formBaseUrl} class={INPUT} />
+446:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:449:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+447: 
+448:         <div>
+449:           <label class={LABEL}>Default Model</label>
+                                                         ^
+450:           <input type="text" bind:value={formModel} class={INPUT} />
+451:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:455:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+453:         {#if formType !== 'ollama' && formType !== 'hosted'}
+454:           <div>
+455:             <label class={LABEL}>
+                         ^
+456:               API Key {editingProviderId ? '(Leave blank to keep current key)' : ''}
+457:             </label>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:283:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+281:       <div class="space-y-4 text-xs">
+282:         <div>
+283:           <label class={LABEL}>Persona Title</label>
+                                                         ^
+284:           <input type="text" bind:value={formTitle} placeholder="e.g. SRE Incident Commander" class={INPUT} />
+285:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:288:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+286: 
+287:         <div>
+288:           <label class={LABEL}>Description (Optional)</label>
+                                                                  ^
+289:           <input type="text" bind:value={formDesc} placeholder="Short summary of this persona" class={INPUT} />
+290:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:293:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+291: 
+292:         <div>
+293:           <label class={LABEL}>System Instruction Prompt</label>
+                                                                     ^
+294:           <textarea rows="4" bind:value={formPrompt} class={TEXTAREA} placeholder="Instruction given to the model..."></textarea>
+295:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:298:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+296: 
+297:         <div>
+298:           <label class={LABEL}>Custom Guardrail Rules</label>
+                                                                  ^
+299:           <div class="space-y-2 mb-2">
+300:             {#each formRules as rule, i}
+01.46.48 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:332:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+330: 
+331:         <div>
+332:           <label class={LABEL}>Default Environment Constraints</label>
+                                                                           ^
+333:           <textarea rows="2" bind:value={formEnvConstraints} class={TEXTAREA} placeholder="Host OS, Shell syntax constraints..."></textarea>
+334:         </div>
+01.46.48 [vite-plugin-svelte] src/routes/settings/+page.svelte:3215:6 `<svelte:component>` is deprecated in runes mode — components are dynamic by default
+https://svelte.dev/e/svelte_component_deprecated
+3213:   {:else if activeCustomSection?.component}
+3214:     <div class={CARD}>
+3215:       <svelte:component this={activeCustomSection.component} />
+                                                                     ^
+3216:     </div>
+3217:   {/if}
+01.46.49 [vite-plugin-svelte] src/lib/components/LockScreen.svelte:365:2 `<div>` with a mousedown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+363: 
+364:   <!-- Left Panel: Brand Quote (2 Columns: w-2/3) -->
+365:   <div
+           ^
+366:     data-tauri-drag-region
+367:     class="hidden lg:flex w-2/3 flex-col justify-between p-12 lg:p-16 xl:p-20 bg-[var(--ca-surface)] border-r border-[var(--ca-border)] relative overflow-hidden shrink-0"
+01.46.49 [vite-plugin-svelte] src/lib/components/LockScreen.svelte:408:2 `<div>` with a mousedown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+406: 
+407:   <!-- Right Panel: Master Password Input Form (1 Column: w-1/3) -->
+408:   <div
+           ^
+409:     data-tauri-drag-region
+410:     class="w-full lg:w-1/3 flex flex-col justify-center items-center p-6 sm:p-10 xl:p-12 bg-[var(--ca-surface-elevated)] relative z-10 shrink-0"
+01.46.49 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:48:6 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+46:         {ambient.config.enabled && pro.isPro ? 'Aktif' : 'Nonaktif'}
+47:       </span>
+48:       <button
+                 ^
+49:         type="button"
+50:         role="switch"
+01.46.49 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:77:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+75:       <!-- 1. Color Mode Selection -->
+76:       <div class="space-y-2.5">
+77:         <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                    ^
+78:           Mode Warna (Color Mode)
+79:         </label>
+01.46.49 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:134:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+132:       {#if ambient.config.mode === 'solid'}
+133:         <div class="p-4 rounded-xl border border-[var(--ca-border)] bg-[var(--ca-surface-elevated)] space-y-3">
+134:           <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                       ^
+135:             Palet Warna Kustom
+136:           </label>
+01.46.49 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:172:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+170:       <!-- 2. Animation Effect Selection -->
+171:       <div class="space-y-2.5">
+172:         <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                     ^
+173:           Efek Animasi (Animation Effect)
+174:         </label>
+01.46.50 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:75:24 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+73:   let bukaAgama = $state(punya('bukan_muslim'));
+74:   let bukaPidana = $state(punya('perbuatan'));
+75:   let tidakAda = $state(kasus.dijawab.includes('B8') && !kasus.belum_tahu.includes('B8') && !adaKeadaan());
+                                 ^
+76:   function adaKeadaan() {
+77:     const { cucu_dari_anak_perempuan: _, ...lain } = kasus.kerabat_lain;
+01.46.50 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:75:57 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+73:   let bukaAgama = $state(punya('bukan_muslim'));
+74:   let bukaPidana = $state(punya('perbuatan'));
+75:   let tidakAda = $state(kasus.dijawab.includes('B8') && !kasus.belum_tahu.includes('B8') && !adaKeadaan());
+                                                                  ^
+76:   function adaKeadaan() {
+77:     const { cucu_dari_anak_perempuan: _, ...lain } = kasus.kerabat_lain;
+01.46.50 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:80:21 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+78:     return Object.values(kasus.keadaan).some(Boolean) || Object.values(lain).some(Boolean) || punya('bukan_muslim') || punya('perbuatan');
+79:   }
+80:   const awalPidana = kasus.dikeluarkan.find((d) => d.sebab.jenis === 'perbuatan')?.sebab;
+                              ^
+81:   let perbuatan = $state<JenisPerbuatan | null>(awalPidana?.jenis === 'perbuatan' ? awalPidana.perbuatan : null);
+82:   let putusan = $state<boolean | null>(awalPidana?.jenis === 'perbuatan' ? awalPidana.putusan_tetap : null);
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:71:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+69: 
+70: {#if open}
+71:   <div
+           ^
+72:     class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs transition-opacity duration-200"
+73:     onclick={handleBackdropClick}
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+79:     use:focusTrap={{ onEscape: handleEscape, returnFocus: true }}
+80:   >
+81:     <div
+             ^
+82:       class="w-full bg-[var(--ca-surface-elevated)] border border-[var(--ca-border)] rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] text-[var(--ca-text-primary)] font-sans animate-in fade-in zoom-in-95 duration-150 {sizeClasses[size]} {customClass}"
+83:       onclick={(e) => e.stopPropagation()}
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 `<div>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+79:     use:focusTrap={{ onEscape: handleEscape, returnFocus: true }}
+80:   >
+81:     <div
+             ^
+82:       class="w-full bg-[var(--ca-surface-elevated)] border border-[var(--ca-border)] rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] text-[var(--ca-text-primary)] font-sans animate-in fade-in zoom-in-95 duration-150 {sizeClasses[size]} {customClass}"
+83:       onclick={(e) => e.stopPropagation()}
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Input.svelte:95:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+93:       {readonly}
+94:       {required}
+95:       {autofocus}
+                     ^
+96:       bind:value
+97:       {oninput}
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SidebarItem.svelte:71:0 `<svelte:element>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+69: </script>
+70: 
+71: <svelte:element
+                    ^
+72:   this={href ? 'a' : 'button'}
+73:   {href}
+01.46.50 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Icon.svelte:165:0 `<svelte:component>` is deprecated in runes mode — components are dynamic by default
+https://svelte.dev/e/svelte_component_deprecated
+163: </script>
+164: 
+165: <svelte:component
+       ^
+166:   this={ICON_MAP[name]}
+167:   {size}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:20:21 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+18:   }: Props = $props();
+19: 
+20:   let split = $state(initialSplit);
+                                     ^
+21:   let isDragging = $state(false);
+22: 
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+83: 
+84:   <!-- Draggable Divider Line -->
+85:   <div
+           ^
+86:     role="separator"
+87:     tabindex="0"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+83: 
+84:   <!-- Draggable Divider Line -->
+85:   <div
+           ^
+86:     role="separator"
+87:     tabindex="0"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/FramelessHeader.svelte:47:2 Redundant role 'banner'
+https://svelte.dev/e/a11y_no_redundant_roles
+45: 
+46: <header
+47:   role="banner"
+                   ^
+48:   data-tauri-drag-region
+49:   class="w-full border-b flex items-center justify-between select-none z-40 font-sans {variantClasses[variant]} {sizeClasses[size]}"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/CommandPalette.svelte:100:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+ 98:     class="fixed inset-0 z-50 flex items-start justify-center pt-24 p-4 bg-black/70 backdrop-blur-xs"
+ 99:   >
+100:     <div
+              ^
+101:       role="dialog"
+102:       tabindex="-1"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Tooltip.svelte:60:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+58: </script>
+59: 
+60: <div
+         ^
+61:   class="relative inline-flex {customClass}"
+62:   onmouseenter={show}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DropdownMenu.svelte:137:4 Elements with the 'menu' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+135: 
+136:   {#if open}
+137:     <div
+              ^
+138:       id={menuId}
+139:       role="menu"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Accordion.svelte:33:34 This reference only captures the initial value of `items`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+31:   }: Props = $props();
+32: 
+33:   let openIds = $state<string[]>([items[0]?.id || '']);
+                                           ^
+34: 
+35:   const panelIds = $derived(items.map(() => uid('accordion-panel')));
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Slider.svelte:52:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+50: <div class="relative w-full flex items-center {customClass}">
+51:   {#if label}
+52:     <label class="text-xs text-[var(--ca-text-secondary)] mr-2">{label}</label>
+                                                                                   ^
+53:   {/if}
+54:   <input
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/HoverCard.svelte:36:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+34: </script>
+35: 
+36: <div
+         ^
+37:   class="relative inline-block {customClass}"
+38:   onmouseenter={() => (open = true)}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Drawer.svelte:50:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+48: 
+49: {#if open}
+50:   <div
+           ^
+51:     class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex transition-opacity"
+52:     onclick={handleBackdrop}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/PinInput.svelte:30:38 This reference only captures the initial value of `length`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+28: 
+29:   let inputs: HTMLInputElement[] = [];
+30:   let digits = $state<string[]>(Array(length).fill(''));
+                                                ^
+31: 
+32:   function handleInput(index: number, e: Event) {
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:163:4 Elements with the ARIA role "treeitem" must have the following attributes defined: "aria-selected"
+https://svelte.dev/e/a11y_role_has_required_aria_props
+161:   {@const isExpanded = isFolder && expanded[node.id]}
+162:   <div
+163:     role="treeitem"
+                        ^
+164:     aria-expanded={isFolder ? isExpanded : undefined}
+165:     tabindex={focusedId === node.id ? 0 : -1}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:162:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+160:   {@const isFolder = !!node.isFolder}
+161:   {@const isExpanded = isFolder && expanded[node.id]}
+162:   <div
+            ^
+163:     role="treeitem"
+164:     aria-expanded={isFolder ? isExpanded : undefined}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:196:0 Elements with the 'tree' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+194: {/snippet}
+195: 
+196: <div
+          ^
+197:   bind:this={containerEl}
+198:   role="tree"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/ColorPicker.svelte:47:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+45: <div class="flex flex-col text-left {sizeClasses[size]} {customClass}">
+46:   {#if label}
+47:     <label class="text-xs font-medium text-[var(--ca-text-secondary)]">{label}</label>
+                                                                                          ^
+48:   {/if}
+49:   <div class="flex items-center gap-3">
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:45:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+43:     'July', 'August', 'September', 'October', 'November', 'December',
+44:   ];
+45:   const names = monthNames ?? defaultMonthNames;
+                              ^
+46: 
+47:   const dayNames = $derived(
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:42:21 This reference only captures the initial value of `itemsProp`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+40: 
+41:   let current = $state(0);
+42:   let total = $state(itemsProp ?? 1);
+                                  ^
+43:   let isPaused = $state(false);
+44:   let containerEl = $state<HTMLDivElement | null>(null);
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:193:0 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+191: 
+192: 
+193: <div
+          ^
+194:   bind:this={containerEl}
+195:   id={carouselId}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DatePicker.svelte:45:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+43:   }: DatePickerProps = $props();
+44: 
+45:   const inputId = id ?? uid('dp-input');
+                        ^
+46:   const calendarId = uid('dp-calendar');
+47:   const errorId = uid('dp-error');
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:47:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+45:   }: DateTimePickerProps = $props();
+46: 
+47:   const inputId = id ?? uid('dtp-input');
+                        ^
+48:   const timeInputId = uid('dtp-time');
+49:   const calendarId = uid('dtp-calendar');
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:29 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+65:   let open = $state(false);
+66:   let triggerEl = $state<HTMLDivElement | null>(null);
+67:   let calendarMonth = $state(dateValue ? parseDateToMonth(dateValue) : new Date());
+                                          ^
+68: 
+69:   function parseDateToMonth(str: string): Date {
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:58 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+65:   let open = $state(false);
+66:   let triggerEl = $state<HTMLDivElement | null>(null);
+67:   let calendarMonth = $state(dateValue ? parseDateToMonth(dateValue) : new Date());
+                                                                       ^
+68: 
+69:   function parseDateToMonth(str: string): Date {
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:46:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+44:     'July', 'August', 'September', 'October', 'November', 'December',
+45:   ];
+46:   const names = monthNames ?? defaultMonthNames;
+                              ^
+47: 
+48:   const dayNames = $derived(
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/NumberInput.svelte:132:6 Redundant role 'spinbutton'
+https://svelte.dev/e/a11y_no_redundant_roles
+130:       {step}
+131:       {value}
+132:       role="spinbutton"
+                            ^
+133:       aria-valuenow={value}
+134:       aria-valuemin={min}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:30 This reference only captures the initial value of `clampedMin`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                            ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:51 This reference only captures the initial value of `clampedMax`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                                                 ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:63 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                                                               ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:112:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+110:   /* ── Size styles (handle thickness) ─────────────────────────── */
+111:   const handleSizeClasses: Record<ResizableSize, string> = {
+112:     sm: direction === 'horizontal' ? 'w-0.5' : 'h-0.5',
+                      ^
+113:     md: direction === 'horizontal' ? 'w-1' : 'h-1',
+114:   };
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:113:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+111:   const handleSizeClasses: Record<ResizableSize, string> = {
+112:     sm: direction === 'horizontal' ? 'w-0.5' : 'h-0.5',
+113:     md: direction === 'horizontal' ? 'w-1' : 'h-1',
+                      ^
+114:   };
+115: 
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:116:22 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+114:   };
+115: 
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+                                    ^
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:117:18 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+115: 
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+                                ^
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+119: </script>
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:118:20 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+                                  ^
+119: </script>
+120: 
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+133: 
+134:   <!-- Resize handle -->
+135:   <div
+            ^
+136:     id={separatorId}
+137:     role="separator"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+133: 
+134:   <!-- Resize handle -->
+135:   <div
+            ^
+136:     id={separatorId}
+137:     role="separator"
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SearchInput.svelte:79:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+77:       {placeholder}
+78:       {disabled}
+79:       {autofocus}
+                     ^
+80:       bind:value
+81:       oninput={oninput}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/LoadingState.svelte:31:4 Self-closing HTML tags for non-void elements are ambiguous — use `<div ...></div>` rather than `<div ... />`
+https://svelte.dev/e/element_invalid_self_closing_tag
+29: <div class="flex flex-col items-center justify-center py-10 px-4 text-center {customClass}" role="status" aria-live="polite" aria-label={ariaLabel}>
+30:   <div class="relative {sizeClasses[size]} mb-3">
+31:     <div class="w-full h-full rounded-full border-2 border-[var(--ca-brand)]/20 border-t-[var(--ca-brand)] animate-spin" />
+                                                                                                                               ^
+32:   </div>
+33:   {#if message}
+01.46.51 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/AmbientSettingsCard.svelte:74:6 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+72:         {enabled && isPro ? 'Active' : 'Disabled'}
+73:       </span>
+74:       <button
+                  ^
+75:         type="button"
+76:         role="switch"
+✓ 3703 modules transformed.
+rendering chunks...
+[36mvite v8.3.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+01.47.01 [vite-plugin-svelte] src/routes/settings/+page.svelte:3215:6 `<svelte:component>` is deprecated in runes mode — components are dynamic by default
+https://svelte.dev/e/svelte_component_deprecated
+3213:   {:else if activeCustomSection?.component}
+3214:     <div class={CARD}>
+3215:       <svelte:component this={activeCustomSection.component} />
+                                                                     ^
+3216:     </div>
+3217:   {/if}
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:248:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+246:         <div class="grid grid-cols-2 gap-3">
+247:           <div>
+248:             <label class={LABEL}>Skill Name (Unique Identifier)</label>
+                                                                            ^
+249:             <input type="text" bind:value={formName} placeholder={"k8s-triage"} class={INPUT} />
+250:           </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:252:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+250:           </div>
+251:           <div>
+252:             <label class={LABEL}>Category</label>
+                                                      ^
+253:             <input type="text" bind:value={formCategory} placeholder={"devops, sre, security"} class={INPUT} />
+254:           </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:258:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+256: 
+257:         <div>
+258:           <label class={LABEL}>Skill Title</label>
+                                                       ^
+259:           <input type="text" bind:value={formTitle} placeholder={"Kubernetes Pod Crash Triage"} class={INPUT} />
+260:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:263:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+261: 
+262:         <div>
+263:           <label class={LABEL}>Description</label>
+                                                       ^
+264:           <input type="text" bind:value={formDescription} placeholder={"Ringkasan singkat fungsi skill"} class={INPUT} />
+265:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:268:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+266: 
+267:         <div>
+268:           <label class={LABEL}>Triggers (Koma pisah)</label>
+                                                                 ^
+269:           <input type="text" bind:value={formTriggers} placeholder={"@k8s-triage, k8s crash, pod error"} class={INPUT} />
+270:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:273:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+271: 
+272:         <div>
+273:           <label class={LABEL}>Allowed Tools (Koma pisah)</label>
+                                                                      ^
+274:           <input type="text" bind:value={formTools} placeholder={"terminal, file_reader, kubctl"} class={INPUT} />
+275:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-skills/+page.svelte:278:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+276: 
+277:         <div>
+278:           <label class={LABEL}>System Instructions (SOP Prompt)</label>
+                                                                            ^
+279:           <textarea rows="6" bind:value={formInstructions} class={TEXTAREA} placeholder={"Instruksi spesifik SOP saat skill ini aktif..."}></textarea>
+280:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/+layout.svelte:181:4 `<header>` with a mousedown or dblclick handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+179:     
+180:     <!-- Title Bar: Frameless top header across the window -->
+181:     <header
+                ^
+182:       class="min-h-[3rem] h-[calc(3rem+env(safe-area-inset-top,0px))] pt-[env(safe-area-inset-top,0px)] flex items-center gap-1 md:gap-2 pl-2 pr-1 md:pl-3 shrink-0 select-none cursor-default"
+183:       data-tauri-drag-region
+01.47.01 [vite-plugin-svelte] src/routes/+layout.svelte:389:6 Non-interactive element `<aside>` cannot have interactive role 'dialog'
+https://svelte.dev/e/a11y_no_noninteractive_element_to_interactive_role
+387:       ></div>
+388: 
+389:       <aside
+                 ^
+390:         class="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] bg-[var(--ca-surface)] border-r border-[var(--ca-border)] shadow-2xl flex flex-col md:hidden select-none"
+391:         role="dialog"
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:283:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+281:       <div class="space-y-4 text-xs">
+282:         <div>
+283:           <label class={LABEL}>Persona Title</label>
+                                                         ^
+284:           <input type="text" bind:value={formTitle} placeholder="e.g. SRE Incident Commander" class={INPUT} />
+285:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:288:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+286: 
+287:         <div>
+288:           <label class={LABEL}>Description (Optional)</label>
+                                                                  ^
+289:           <input type="text" bind:value={formDesc} placeholder="Short summary of this persona" class={INPUT} />
+290:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:293:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+291: 
+292:         <div>
+293:           <label class={LABEL}>System Instruction Prompt</label>
+                                                                     ^
+294:           <textarea rows="4" bind:value={formPrompt} class={TEXTAREA} placeholder="Instruction given to the model..."></textarea>
+295:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:298:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+296: 
+297:         <div>
+298:           <label class={LABEL}>Custom Guardrail Rules</label>
+                                                                  ^
+299:           <div class="space-y-2 mb-2">
+300:             {#each formRules as rule, i}
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-personas/+page.svelte:332:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+330: 
+331:         <div>
+332:           <label class={LABEL}>Default Environment Constraints</label>
+                                                                           ^
+333:           <textarea rows="2" bind:value={formEnvConstraints} class={TEXTAREA} placeholder="Host OS, Shell syntax constraints..."></textarea>
+334:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:332:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+330:                 <div class="font-semibold text-[var(--ca-brand)] uppercase tracking-wide text-[10px]">Primary Execution</div>
+331:                 <div>
+332:                   <label class={LABEL}>Provider</label>
+                                                            ^
+333:                   <select bind:value={rule.primary_provider_id} class={INPUT}>
+334:                     {#each providers as prov}
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:340:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+338:                 </div>
+339:                 <div>
+340:                   <label class={LABEL}>Model</label>
+                                                         ^
+341:                   <input type="text" bind:value={rule.primary_model} class={INPUT} placeholder="e.g. claude-3-7-sonnet" />
+342:                 </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:349:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+347:                 <div class="font-semibold text-[var(--ca-warning)] uppercase tracking-wide text-[10px]">Fallback Failover (15s Timeout)</div>
+348:                 <div>
+349:                   <label class={LABEL}>Provider</label>
+                                                            ^
+350:                   <select bind:value={rule.fallback_provider_id} class={INPUT}>
+351:                     <option value={null}>None (Fail Fast)</option>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:358:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+356:                 </div>
+357:                 <div>
+358:                   <label class={LABEL}>Model</label>
+                                                         ^
+359:                   <input type="text" bind:value={rule.fallback_model} class={INPUT} placeholder="e.g. llama3.2 or gpt-4o" />
+360:                 </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:367:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+365:                 <div class="font-semibold text-[var(--ca-brand)] uppercase tracking-wide text-[10px]">System Persona Context</div>
+366:                 <div>
+367:                   <label class={LABEL}>Active Persona</label>
+                                                                  ^
+368:                   <select bind:value={rule.system_persona_id} class={INPUT}>
+369:                     <option value={null}>Global Default Persona</option>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:381:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+379:                 <div class="font-semibold text-[var(--ca-success)] uppercase tracking-wide text-[10px]">Generation Parameters</div>
+380:                 <div class="flex items-center justify-between gap-2">
+381:                   <label class={LABEL}>Temp ({rule.temperature.toFixed(2)})</label>
+                                                                                        ^
+382:                   <input
+383:                     type="range"
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:392:18 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+390:                 </div>
+391:                 <div>
+392:                   <label class={LABEL}>Max Tokens</label>
+                                                              ^
+393:                   <input
+394:                     type="number"
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:429:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+427:       <div class="space-y-3 text-xs">
+428:         <div>
+429:           <label class={LABEL}>Provider Name</label>
+                                                         ^
+430:           <input type="text" bind:value={formName} placeholder="e.g. Personal Anthropic" class={INPUT} />
+431:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:434:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+432: 
+433:         <div>
+434:           <label class={LABEL}>Provider Protocol / Type</label>
+                                                                    ^
+435:           <select bind:value={formType} onchange={handleTypeChange} class={INPUT}>
+436:             <option value="hosted">Hosted AI (Pro)</option>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:444:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+442: 
+443:         <div>
+444:           <label class={LABEL}>Base URL</label>
+                                                    ^
+445:           <input type="text" bind:value={formBaseUrl} class={INPUT} />
+446:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:449:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+447: 
+448:         <div>
+449:           <label class={LABEL}>Default Model</label>
+                                                         ^
+450:           <input type="text" bind:value={formModel} class={INPUT} />
+451:         </div>
+01.47.01 [vite-plugin-svelte] src/routes/settings/ai-routing/+page.svelte:455:12 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+453:         {#if formType !== 'ollama' && formType !== 'hosted'}
+454:           <div>
+455:             <label class={LABEL}>
+                         ^
+456:               API Key {editingProviderId ? '(Leave blank to keep current key)' : ''}
+457:             </label>
+01.47.02 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:48:6 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+46:         {ambient.config.enabled && pro.isPro ? 'Aktif' : 'Nonaktif'}
+47:       </span>
+48:       <button
+                 ^
+49:         type="button"
+50:         role="switch"
+01.47.02 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:77:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+75:       <!-- 1. Color Mode Selection -->
+76:       <div class="space-y-2.5">
+77:         <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                    ^
+78:           Mode Warna (Color Mode)
+79:         </label>
+01.47.02 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:134:10 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+132:       {#if ambient.config.mode === 'solid'}
+133:         <div class="p-4 rounded-xl border border-[var(--ca-border)] bg-[var(--ca-surface-elevated)] space-y-3">
+134:           <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                       ^
+135:             Palet Warna Kustom
+136:           </label>
+01.47.02 [vite-plugin-svelte] src/lib/components/AmbientSettingsCard.svelte:172:8 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+170:       <!-- 2. Animation Effect Selection -->
+171:       <div class="space-y-2.5">
+172:         <label class="block text-xs font-semibold uppercase tracking-wider text-[var(--ca-text-muted)]">
+                     ^
+173:           Efek Animasi (Animation Effect)
+174:         </label>
+01.47.02 [vite-plugin-svelte] src/lib/components/LockScreen.svelte:365:2 `<div>` with a mousedown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+363: 
+364:   <!-- Left Panel: Brand Quote (2 Columns: w-2/3) -->
+365:   <div
+           ^
+366:     data-tauri-drag-region
+367:     class="hidden lg:flex w-2/3 flex-col justify-between p-12 lg:p-16 xl:p-20 bg-[var(--ca-surface)] border-r border-[var(--ca-border)] relative overflow-hidden shrink-0"
+01.47.02 [vite-plugin-svelte] src/lib/components/LockScreen.svelte:408:2 `<div>` with a mousedown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+406: 
+407:   <!-- Right Panel: Master Password Input Form (1 Column: w-1/3) -->
+408:   <div
+           ^
+409:     data-tauri-drag-region
+410:     class="w-full lg:w-1/3 flex flex-col justify-center items-center p-6 sm:p-10 xl:p-12 bg-[var(--ca-surface-elevated)] relative z-10 shrink-0"
+01.47.03 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:75:24 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+73:   let bukaAgama = $state(punya('bukan_muslim'));
+74:   let bukaPidana = $state(punya('perbuatan'));
+75:   let tidakAda = $state(kasus.dijawab.includes('B8') && !kasus.belum_tahu.includes('B8') && !adaKeadaan());
+                                 ^
+76:   function adaKeadaan() {
+77:     const { cucu_dari_anak_perempuan: _, ...lain } = kasus.kerabat_lain;
+01.47.03 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:75:57 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+73:   let bukaAgama = $state(punya('bukan_muslim'));
+74:   let bukaPidana = $state(punya('perbuatan'));
+75:   let tidakAda = $state(kasus.dijawab.includes('B8') && !kasus.belum_tahu.includes('B8') && !adaKeadaan());
+                                                                  ^
+76:   function adaKeadaan() {
+77:     const { cucu_dari_anak_perempuan: _, ...lain } = kasus.kerabat_lain;
+01.47.03 [vite-plugin-svelte] C:/Product/cafaraid/packages/faraid-ui/src/lib/Layar.svelte:80:21 This reference only captures the initial value of `kasus`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+78:     return Object.values(kasus.keadaan).some(Boolean) || Object.values(lain).some(Boolean) || punya('bukan_muslim') || punya('perbuatan');
+79:   }
+80:   const awalPidana = kasus.dikeluarkan.find((d) => d.sebab.jenis === 'perbuatan')?.sebab;
+                              ^
+81:   let perbuatan = $state<JenisPerbuatan | null>(awalPidana?.jenis === 'perbuatan' ? awalPidana.perbuatan : null);
+82:   let putusan = $state<boolean | null>(awalPidana?.jenis === 'perbuatan' ? awalPidana.putusan_tetap : null);
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:71:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+69: 
+70: {#if open}
+71:   <div
+           ^
+72:     class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs transition-opacity duration-200"
+73:     onclick={handleBackdropClick}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+79:     use:focusTrap={{ onEscape: handleEscape, returnFocus: true }}
+80:   >
+81:     <div
+             ^
+82:       class="w-full bg-[var(--ca-surface-elevated)] border border-[var(--ca-border)] rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] text-[var(--ca-text-primary)] font-sans animate-in fade-in zoom-in-95 duration-150 {sizeClasses[size]} {customClass}"
+83:       onclick={(e) => e.stopPropagation()}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Modal.svelte:81:4 `<div>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+79:     use:focusTrap={{ onEscape: handleEscape, returnFocus: true }}
+80:   >
+81:     <div
+             ^
+82:       class="w-full bg-[var(--ca-surface-elevated)] border border-[var(--ca-border)] rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] text-[var(--ca-text-primary)] font-sans animate-in fade-in zoom-in-95 duration-150 {sizeClasses[size]} {customClass}"
+83:       onclick={(e) => e.stopPropagation()}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Input.svelte:95:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+93:       {readonly}
+94:       {required}
+95:       {autofocus}
+                     ^
+96:       bind:value
+97:       {oninput}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Icon.svelte:165:0 `<svelte:component>` is deprecated in runes mode — components are dynamic by default
+https://svelte.dev/e/svelte_component_deprecated
+163: </script>
+164: 
+165: <svelte:component
+       ^
+166:   this={ICON_MAP[name]}
+167:   {size}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SidebarItem.svelte:71:0 `<svelte:element>` with a click handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+69: </script>
+70: 
+71: <svelte:element
+                    ^
+72:   this={href ? 'a' : 'button'}
+73:   {href}
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:20:21 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+18:   }: Props = $props();
+19: 
+20:   let split = $state(initialSplit);
+                                     ^
+21:   let isDragging = $state(false);
+22: 
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+83: 
+84:   <!-- Draggable Divider Line -->
+85:   <div
+           ^
+86:     role="separator"
+87:     tabindex="0"
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SplitPane.svelte:85:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+83: 
+84:   <!-- Draggable Divider Line -->
+85:   <div
+           ^
+86:     role="separator"
+87:     tabindex="0"
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/FramelessHeader.svelte:47:2 Redundant role 'banner'
+https://svelte.dev/e/a11y_no_redundant_roles
+45: 
+46: <header
+47:   role="banner"
+                   ^
+48:   data-tauri-drag-region
+49:   class="w-full border-b flex items-center justify-between select-none z-40 font-sans {variantClasses[variant]} {sizeClasses[size]}"
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/CommandPalette.svelte:100:4 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+ 98:     class="fixed inset-0 z-50 flex items-start justify-center pt-24 p-4 bg-black/70 backdrop-blur-xs"
+ 99:   >
+100:     <div
+              ^
+101:       role="dialog"
+102:       tabindex="-1"
+01.47.03 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Tooltip.svelte:60:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+58: </script>
+59: 
+60: <div
+         ^
+61:   class="relative inline-flex {customClass}"
+62:   onmouseenter={show}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DropdownMenu.svelte:137:4 Elements with the 'menu' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+135: 
+136:   {#if open}
+137:     <div
+              ^
+138:       id={menuId}
+139:       role="menu"
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Slider.svelte:52:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+50: <div class="relative w-full flex items-center {customClass}">
+51:   {#if label}
+52:     <label class="text-xs text-[var(--ca-text-secondary)] mr-2">{label}</label>
+                                                                                   ^
+53:   {/if}
+54:   <input
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Accordion.svelte:33:34 This reference only captures the initial value of `items`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+31:   }: Props = $props();
+32: 
+33:   let openIds = $state<string[]>([items[0]?.id || '']);
+                                           ^
+34: 
+35:   const panelIds = $derived(items.map(() => uid('accordion-panel')));
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Drawer.svelte:50:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+48: 
+49: {#if open}
+50:   <div
+           ^
+51:     class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex transition-opacity"
+52:     onclick={handleBackdrop}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/HoverCard.svelte:36:0 `<div>` with a mouseenter, mouseleave or keydown handler must have an ARIA role
+https://svelte.dev/e/a11y_no_static_element_interactions
+34: </script>
+35: 
+36: <div
+         ^
+37:   class="relative inline-block {customClass}"
+38:   onmouseenter={() => (open = true)}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/PinInput.svelte:30:38 This reference only captures the initial value of `length`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+28: 
+29:   let inputs: HTMLInputElement[] = [];
+30:   let digits = $state<string[]>(Array(length).fill(''));
+                                                ^
+31: 
+32:   function handleInput(index: number, e: Event) {
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:163:4 Elements with the ARIA role "treeitem" must have the following attributes defined: "aria-selected"
+https://svelte.dev/e/a11y_role_has_required_aria_props
+161:   {@const isExpanded = isFolder && expanded[node.id]}
+162:   <div
+163:     role="treeitem"
+                        ^
+164:     aria-expanded={isFolder ? isExpanded : undefined}
+165:     tabindex={focusedId === node.id ? 0 : -1}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:162:2 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type="button">` or `<a>` might be more appropriate
+https://svelte.dev/e/a11y_click_events_have_key_events
+160:   {@const isFolder = !!node.isFolder}
+161:   {@const isExpanded = isFolder && expanded[node.id]}
+162:   <div
+            ^
+163:     role="treeitem"
+164:     aria-expanded={isFolder ? isExpanded : undefined}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/TreeView.svelte:196:0 Elements with the 'tree' interactive role must have a tabindex value
+https://svelte.dev/e/a11y_interactive_supports_focus
+194: {/snippet}
+195: 
+196: <div
+          ^
+197:   bind:this={containerEl}
+198:   role="tree"
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Calendar.svelte:45:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+43:     'July', 'August', 'September', 'October', 'November', 'December',
+44:   ];
+45:   const names = monthNames ?? defaultMonthNames;
+                              ^
+46: 
+47:   const dayNames = $derived(
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/ColorPicker.svelte:47:4 A form label must be associated with a control
+https://svelte.dev/e/a11y_label_has_associated_control
+45: <div class="flex flex-col text-left {sizeClasses[size]} {customClass}">
+46:   {#if label}
+47:     <label class="text-xs font-medium text-[var(--ca-text-secondary)]">{label}</label>
+                                                                                          ^
+48:   {/if}
+49:   <div class="flex items-center gap-3">
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateRangePicker.svelte:46:16 This reference only captures the initial value of `monthNames`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+44:     'July', 'August', 'September', 'October', 'November', 'December',
+45:   ];
+46:   const names = monthNames ?? defaultMonthNames;
+                              ^
+47: 
+48:   const dayNames = $derived(
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:47:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+45:   }: DateTimePickerProps = $props();
+46: 
+47:   const inputId = id ?? uid('dtp-input');
+                        ^
+48:   const timeInputId = uid('dtp-time');
+49:   const calendarId = uid('dtp-calendar');
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:29 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+65:   let open = $state(false);
+66:   let triggerEl = $state<HTMLDivElement | null>(null);
+67:   let calendarMonth = $state(dateValue ? parseDateToMonth(dateValue) : new Date());
+                                          ^
+68: 
+69:   function parseDateToMonth(str: string): Date {
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DateTimePicker.svelte:67:58 This reference only captures the initial value of `dateValue`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+65:   let open = $state(false);
+66:   let triggerEl = $state<HTMLDivElement | null>(null);
+67:   let calendarMonth = $state(dateValue ? parseDateToMonth(dateValue) : new Date());
+                                                                       ^
+68: 
+69:   function parseDateToMonth(str: string): Date {
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:42:21 This reference only captures the initial value of `itemsProp`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+40: 
+41:   let current = $state(0);
+42:   let total = $state(itemsProp ?? 1);
+                                  ^
+43:   let isPaused = $state(false);
+44:   let containerEl = $state<HTMLDivElement | null>(null);
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Carousel.svelte:193:0 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+191: 
+192: 
+193: <div
+          ^
+194:   bind:this={containerEl}
+195:   id={carouselId}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/DatePicker.svelte:45:18 This reference only captures the initial value of `id`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+43:   }: DatePickerProps = $props();
+44: 
+45:   const inputId = id ?? uid('dp-input');
+                        ^
+46:   const calendarId = uid('dp-calendar');
+47:   const errorId = uid('dp-error');
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/NumberInput.svelte:132:6 Redundant role 'spinbutton'
+https://svelte.dev/e/a11y_no_redundant_roles
+130:       {step}
+131:       {value}
+132:       role="spinbutton"
+                            ^
+133:       aria-valuenow={value}
+134:       aria-valuemin={min}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:30 This reference only captures the initial value of `clampedMin`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                            ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:51 This reference only captures the initial value of `clampedMax`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                                                 ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:38:63 This reference only captures the initial value of `initialSplit`. Did you mean to reference it inside a derived instead?
+https://svelte.dev/e/state_referenced_locally
+36:   const clampedMin = $derived(Math.max(0, minSize));
+37:   const clampedMax = $derived(Math.min(100, maxSize));
+38:   let split = $state(Math.max(clampedMin, Math.min(clampedMax, initialSplit)));
+                                                                               ^
+39: 
+40:   /* ── Pointer events (mouse + touch via PointerEvent) ──────── */
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:112:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+110:   /* ── Size styles (handle thickness) ─────────────────────────── */
+111:   const handleSizeClasses: Record<ResizableSize, string> = {
+112:     sm: direction === 'horizontal' ? 'w-0.5' : 'h-0.5',
+                      ^
+113:     md: direction === 'horizontal' ? 'w-1' : 'h-1',
+114:   };
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:113:8 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+111:   const handleSizeClasses: Record<ResizableSize, string> = {
+112:     sm: direction === 'horizontal' ? 'w-0.5' : 'h-0.5',
+113:     md: direction === 'horizontal' ? 'w-1' : 'h-1',
+                      ^
+114:   };
+115: 
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:116:22 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+114:   };
+115: 
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+                                    ^
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:117:18 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+115: 
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+                                ^
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+119: </script>
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:118:20 This reference only captures the initial value of `direction`. Did you mean to reference it inside a closure instead?
+https://svelte.dev/e/state_referenced_locally
+116:   const cursorClass = direction === 'horizontal' ? 'cursor-col-resize' : 'cursor-row-resize';
+117:   const flexDir = direction === 'horizontal' ? 'flex-row' : 'flex-col';
+118:   const splitProp = direction === 'horizontal' ? 'width' : 'height';
+                                  ^
+119: </script>
+120: 
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 noninteractive element cannot have nonnegative tabIndex value
+https://svelte.dev/e/a11y_no_noninteractive_tabindex
+133: 
+134:   <!-- Resize handle -->
+135:   <div
+            ^
+136:     id={separatorId}
+137:     role="separator"
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/Resizable.svelte:135:2 Non-interactive element `<div>` should not be assigned mouse or keyboard event listeners
+https://svelte.dev/e/a11y_no_noninteractive_element_interactions
+133: 
+134:   <!-- Resize handle -->
+135:   <div
+            ^
+136:     id={separatorId}
+137:     role="separator"
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/SearchInput.svelte:79:6 Avoid using autofocus
+https://svelte.dev/e/a11y_autofocus
+77:       {placeholder}
+78:       {disabled}
+79:       {autofocus}
+                     ^
+80:       bind:value
+81:       oninput={oninput}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/LoadingState.svelte:31:4 Self-closing HTML tags for non-void elements are ambiguous — use `<div ...></div>` rather than `<div ... />`
+https://svelte.dev/e/element_invalid_self_closing_tag
+29: <div class="flex flex-col items-center justify-center py-10 px-4 text-center {customClass}" role="status" aria-live="polite" aria-label={ariaLabel}>
+30:   <div class="relative {sizeClasses[size]} mb-3">
+31:     <div class="w-full h-full rounded-full border-2 border-[var(--ca-brand)]/20 border-t-[var(--ca-brand)] animate-spin" />
+                                                                                                                               ^
+32:   </div>
+33:   {#if message}
+01.47.04 [vite-plugin-svelte] C:/Product/caui/dist/components/ui/AmbientSettingsCard.svelte:74:6 Buttons and links should either contain text or have an `aria-label`, `aria-labelledby` or `title` attribute
+https://svelte.dev/e/a11y_consider_explicit_label
+72:         {enabled && isPro ? 'Active' : 'Disabled'}
+73:       </span>
+74:       <button
+                  ^
+75:         type="button"
+76:         role="switch"
+✓ 3739 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/client/_app/version.json                             0.02 kB │ gzip:  0.04 kB
+.svelte-kit/output/client/.vite/manifest.json                           7.05 kB │ gzip:  1.01 kB
+.svelte-kit/output/client/_app/immutable/assets/modules.fXSWue7C.css    5.19 kB │ gzip:  1.05 kB
+.svelte-kit/output/client/_app/immutable/assets/3.B4aEneFl.css          5.68 kB │ gzip:  1.60 kB
+.svelte-kit/output/client/_app/immutable/assets/0.CCtlYbRR.css        152.91 kB │ gzip: 20.73 kB
+.svelte-kit/output/client/_app/immutable/chunks/BuPdU_69.js             0.03 kB │ gzip:  0.05 kB
+.svelte-kit/output/client/_app/immutable/entry/start.DM5OMn94.js        0.08 kB │ gzip:  0.09 kB
+.svelte-kit/output/client/_app/immutable/chunks/CXnWGUKM.js             0.12 kB │ gzip:  0.11 kB
+.svelte-kit/output/client/_app/immutable/chunks/CZlw76XX.js             0.29 kB │ gzip:  0.16 kB
+.svelte-kit/output/client/_app/immutable/nodes/2.DcMpw4R4.js            0.32 kB │ gzip:  0.23 kB
+.svelte-kit/output/client/_app/immutable/nodes/1.Bk3YCx1F.js            0.37 kB │ gzip:  0.27 kB
+.svelte-kit/output/client/_app/immutable/chunks/D-CGacAA.js             0.44 kB │ gzip:  0.28 kB
+.svelte-kit/output/client/_app/immutable/chunks/CjGv9W67.js             1.28 kB │ gzip:  0.65 kB
+.svelte-kit/output/client/_app/immutable/chunks/Dsa9czos.js             1.30 kB │ gzip:  0.69 kB
+.svelte-kit/output/client/_app/immutable/chunks/Bjy-W4x2.js             1.36 kB │ gzip:  0.65 kB
+.svelte-kit/output/client/_app/immutable/chunks/CF7TWiaX.js             2.54 kB │ gzip:  1.02 kB
+.svelte-kit/output/client/_app/immutable/chunks/5BGAhC7F.js             2.80 kB │ gzip:  0.83 kB
+.svelte-kit/output/client/_app/immutable/entry/app.Dj-qD33w.js          5.34 kB │ gzip:  2.24 kB
+.svelte-kit/output/client/_app/immutable/chunks/Db7JGRGm.js             5.74 kB │ gzip:  1.81 kB
+.svelte-kit/output/client/_app/immutable/nodes/5.tye_xD7D.js            8.13 kB │ gzip:  3.35 kB
+.svelte-kit/output/client/_app/immutable/nodes/8.D_gMAy4t.js           10.31 kB │ gzip:  3.90 kB
+.svelte-kit/output/client/_app/immutable/nodes/6.BE8Ma8hx.js           11.31 kB │ gzip:  4.08 kB
+.svelte-kit/output/client/_app/immutable/nodes/7.DTp_WogX.js           17.25 kB │ gzip:  5.72 kB
+.svelte-kit/output/client/_app/immutable/chunks/DTKkURCa.js            28.77 kB │ gzip: 10.89 kB
+.svelte-kit/output/client/_app/immutable/chunks/IsuJSmy2.js            34.23 kB │ gzip: 11.38 kB
+.svelte-kit/output/client/_app/immutable/chunks/C5-8tWjt.js            62.97 kB │ gzip: 23.27 kB
+.svelte-kit/output/client/_app/immutable/nodes/3.-ADWoL_h.js           72.81 kB │ gzip: 23.40 kB
+.svelte-kit/output/client/_app/immutable/chunks/DzeIfI0l.js           124.38 kB │ gzip: 45.01 kB
+.svelte-kit/output/client/_app/immutable/nodes/0.Byps2wAq.js          125.98 kB │ gzip: 33.82 kB
+.svelte-kit/output/client/_app/immutable/nodes/4.BoOjaOr3.js          126.74 kB │ gzip: 28.62 kB
+
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:4:8 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m4 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mb[0m[38;5;249mu[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m           ──┬──  
+ [38;5;240m  │[0m             ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:5:6 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m5 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mr[0m[38;5;249mb[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m         ──┬──  
+ [38;5;240m  │[0m           ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:6:5 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m6 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mk[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m        ──┬──  
+ [38;5;240m  │[0m          ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:7:8 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m7 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mj[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m1000000n[38;5;249m,[0m
+ [38;5;240m  │[0m           ────┬───  
+ [38;5;240m  │[0m               ╰───── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:8:6 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m8 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mj[0m[38;5;249mt[0m[38;5;249m:[0m[38;5;249m [0m1000000n[38;5;249m,[0m
+ [38;5;240m  │[0m         ────┬───  
+ [38;5;240m  │[0m             ╰───── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:9:10 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m9 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249mi[0m[38;5;249ma[0m[38;5;249mr[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m  │[0m             ─────┬─────  
+ [38;5;240m  │[0m                  ╰─────── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:10:10 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m10 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249my[0m[38;5;249ma[0m[38;5;249mr[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m             ─────┬─────  
+ [38;5;240m   │[0m                  ╰─────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:11:5 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m11 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m        ─────┬─────  
+ [38;5;240m   │[0m             ╰─────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:12:11 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m12 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249mi[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249m:[0m[38;5;249m [0m1000000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m              ───────┬──────  
+ [38;5;240m   │[0m                     ╰──────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:13:5 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mt[0m[38;5;249m:[0m[38;5;249m [0m1000000000000n
+ [38;5;240m   │[0m        ───────┬──────  
+ [38;5;240m   │[0m               ╰──────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:31:14 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m31 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249ml[0m[38;5;249me[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249ms[0m[38;5;249mk[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249ma[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m1n[38;5;249m;[0m
+ [38;5;240m   │[0m                 ─┬  
+ [38;5;240m   │[0m                  ╰── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:46:49 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m46 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m}[0m[38;5;249m [0m[38;5;249me[0m[38;5;249ml[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mf[0m[38;5;249m [0m[38;5;249m([0m[38;5;249m/[0m[38;5;249m^[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m,[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m$[0m[38;5;249m/[0m[38;5;249m.[0m[38;5;249mt[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mm[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m|[0m[38;5;249m|[0m[38;5;249m [0m[38;5;249ms[0m[38;5;249mk[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249ma[0m[38;5;249m [0m[38;5;249m>[0m[38;5;249m [0m1n[38;5;249m [0m[38;5;249m&[0m[38;5;249m&[0m[38;5;249m [0m[38;5;249m/[0m[38;5;249m^[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m\[0m[38;5;249m.[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m$[0m[38;5;249m/[0m[38;5;249m.[0m[38;5;249mt[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mm[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m   │[0m                                                    ─┬  
+ [38;5;240m   │[0m                                                     ╰── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:51:18 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m51 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mm[0m[38;5;249mb[0m[38;5;249ma[0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m10n[38;5;249m [0m[38;5;249m*[0m[38;5;249m*[0m[38;5;249m [0m[38;5;249mB[0m[38;5;249mi[0m[38;5;249mg[0m[38;5;249mI[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249ma[0m[38;5;249mn[0m[38;5;249m.[0m[38;5;249ml[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                     ─┬─  
+ [38;5;240m   │[0m                      ╰─── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:53:26 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m53 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mf[0m[38;5;249m [0m[38;5;249m([0m[38;5;249mt[0m[38;5;249mo[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249m [0m[38;5;249m%[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mm[0m[38;5;249mb[0m[38;5;249ma[0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249m [0m[38;5;249m![0m[38;5;249m=[0m[38;5;249m=[0m[38;5;249m [0m0n[38;5;249m)[0m[38;5;249m [0m[38;5;249mr[0m[38;5;249me[0m[38;5;249mt[0m[38;5;249mu[0m[38;5;249mr[0m[38;5;249mn[0m[38;5;249m [0m[38;5;249mn[0m[38;5;249mu[0m[38;5;249ml[0m[38;5;249ml[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                             ─┬  
+ [38;5;240m   │[0m                              ╰── 
+[38;5;246m────╯[0m
+[39m
+[32m✓ built in 11.14s[39m
+[33m[33m[PLUGIN_TIMINGS] [0mPlugin hooks ran for 10.9s of this 11.1s build (98%).
+The slowest hooks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - vite-plugin-svelte:compile transform (56%, 6.2s, 1705 calls)
+Additional hook time came from the hooks below and from hooks under 1s.
+3 hooks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
+  - vite-plugin-sveltekit-guard resolveId (14800 calls)
+  - vite-plugin-svelte:preprocess transform (1705 calls)
+  - vite:css transform (8 calls)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+[39m
+computing gzip size...
+.svelte-kit/output/server/.vite/manifest.json                                   7.81 kB │ gzip:  1.01 kB
+.svelte-kit/output/server/_app/immutable/assets/modules.fXSWue7C.css            5.19 kB │ gzip:  1.05 kB
+.svelte-kit/output/server/_app/immutable/assets/_page.B4aEneFl.css              5.68 kB │ gzip:  1.60 kB
+.svelte-kit/output/server/_app/immutable/assets/_layout.CCtlYbRR.css          152.91 kB │ gzip: 20.73 kB
+.svelte-kit/output/server/entries/pages/_layout.ts.js                           0.07 kB │ gzip:  0.09 kB
+.svelte-kit/output/server/env.js                                                0.22 kB │ gzip:  0.14 kB
+.svelte-kit/output/server/entries/pages/_page.svelte.js                         0.23 kB │ gzip:  0.17 kB
+.svelte-kit/output/server/chunks/awaitAsyncGenerator.js                         0.26 kB │ gzip:  0.18 kB
+.svelte-kit/output/server/chunks/env.js                                         0.28 kB │ gzip:  0.17 kB
+.svelte-kit/output/server/internal.js                                           0.40 kB │ gzip:  0.19 kB
+.svelte-kit/output/server/entries/fallbacks/error.svelte.js                     0.51 kB │ gzip:  0.31 kB
+.svelte-kit/output/server/chunks/internal.js                                    0.87 kB │ gzip:  0.38 kB
+.svelte-kit/output/server/chunks/session.svelte.js                              1.18 kB │ gzip:  0.50 kB
+.svelte-kit/output/server/entries/pages/settings/ai-routing/_page.svelte.js     1.54 kB │ gzip:  0.80 kB
+.svelte-kit/output/server/entries/pages/settings/ai-personas/_page.svelte.js    1.57 kB │ gzip:  0.80 kB
+.svelte-kit/output/server/entries/pages/settings/ai-skills/_page.svelte.js      1.69 kB │ gzip:  0.82 kB
+.svelte-kit/output/server/chunks/navItems.js                                    2.21 kB │ gzip:  0.97 kB
+.svelte-kit/output/server/chunks/state.js                                       2.41 kB │ gzip:  1.03 kB
+.svelte-kit/output/server/entries/pages/settings/ai-habits/_page.svelte.js      2.71 kB │ gzip:  1.36 kB
+.svelte-kit/output/server/chunks/errors.js                                      2.77 kB │ gzip:  1.19 kB
+.svelte-kit/output/server/chunks/aiRouting.js                                   2.86 kB │ gzip:  0.74 kB
+.svelte-kit/output/server/chunks/PageHeader.js                                  2.95 kB │ gzip:  1.01 kB
+.svelte-kit/output/server/chunks/wrapAsyncGenerator.js                          3.05 kB │ gzip:  1.01 kB
+.svelte-kit/output/server/chunks/generated_bindings.js                          3.05 kB │ gzip:  0.76 kB
+.svelte-kit/output/server/chunks/client.js                                      3.49 kB │ gzip:  1.47 kB
+.svelte-kit/output/server/chunks/exports.js                                    11.53 kB │ gzip:  3.59 kB
+.svelte-kit/output/server/chunks/asyncIterator.js                              12.15 kB │ gzip:  3.86 kB
+.svelte-kit/output/server/entries/pages/_layout.svelte.js                      16.67 kB │ gzip:  4.72 kB
+.svelte-kit/output/server/chunks/modules.js                                    33.06 kB │ gzip:  9.34 kB
+.svelte-kit/output/server/chunks/utils.js                                      34.29 kB │ gzip:  9.84 kB
+.svelte-kit/output/server/chunks/internal2.js                                  46.28 kB │ gzip: 12.24 kB
+.svelte-kit/output/server/remote-entry.js                                      62.91 kB │ gzip: 13.52 kB
+.svelte-kit/output/server/entries/pages/kasus/_page.svelte.js                  96.60 kB │ gzip: 21.72 kB
+.svelte-kit/output/server/entries/pages/settings/_page.svelte.js              113.33 kB │ gzip: 19.49 kB
+.svelte-kit/output/server/chunks/index-server.js                              138.56 kB │ gzip: 34.66 kB
+.svelte-kit/output/server/chunks/index.svelte.js                              140.13 kB │ gzip: 47.21 kB
+.svelte-kit/output/server/index.js                                            142.72 kB │ gzip: 34.47 kB
+
+[33m[33m[TOLERATED_TRANSFORM] [0mTop-level await is not available in the configured target environment.
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@sveltejs/kit/src/runtime/server/utils.js:215:16 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m215 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249ma[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0mawait import('node:path')[38;5;249m;[0m
+ [38;5;240m    │[0m                     ────────────┬────────────  
+ [38;5;240m    │[0m                                 ╰────────────── 
+[38;5;246m─────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mTop-level await is not available in the configured target environment.
+     [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@sveltejs/kit/src/runtime/server/utils.js:216:19 [38;5;246m][0m
+     [38;5;246m│[0m
+ [38;5;246m216 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249mr[0m[38;5;249mo[0m[38;5;249mc[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249ms[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0mawait import('node:process')[38;5;249m;[0m
+ [38;5;240m    │[0m                        ──────────────┬─────────────  
+ [38;5;240m    │[0m                                      ╰─────────────── 
+[38;5;246m─────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:4:8 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m4 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249mb[0m[38;5;249mu[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m           ──┬──  
+ [38;5;240m  │[0m             ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:5:6 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m5 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mr[0m[38;5;249mb[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m         ──┬──  
+ [38;5;240m  │[0m           ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:6:5 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m6 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mk[0m[38;5;249m:[0m[38;5;249m [0m1000n[38;5;249m,[0m
+ [38;5;240m  │[0m        ──┬──  
+ [38;5;240m  │[0m          ╰──── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:7:8 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m7 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mj[0m[38;5;249mu[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249m:[0m[38;5;249m [0m1000000n[38;5;249m,[0m
+ [38;5;240m  │[0m           ────┬───  
+ [38;5;240m  │[0m               ╰───── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:8:6 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m8 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mj[0m[38;5;249mt[0m[38;5;249m:[0m[38;5;249m [0m1000000n[38;5;249m,[0m
+ [38;5;240m  │[0m         ────┬───  
+ [38;5;240m  │[0m             ╰───── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:9:10 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m9 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249mi[0m[38;5;249ma[0m[38;5;249mr[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m  │[0m             ─────┬─────  
+ [38;5;240m  │[0m                  ╰─────── 
+[38;5;246m───╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:10:10 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m10 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249my[0m[38;5;249ma[0m[38;5;249mr[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m             ─────┬─────  
+ [38;5;240m   │[0m                  ╰─────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:11:5 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m11 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mm[0m[38;5;249m:[0m[38;5;249m [0m1000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m        ─────┬─────  
+ [38;5;240m   │[0m             ╰─────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:12:11 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m12 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mt[0m[38;5;249mr[0m[38;5;249mi[0m[38;5;249ml[0m[38;5;249mi[0m[38;5;249mu[0m[38;5;249mn[0m[38;5;249m:[0m[38;5;249m [0m1000000000000n[38;5;249m,[0m
+ [38;5;240m   │[0m              ───────┬──────  
+ [38;5;240m   │[0m                     ╰──────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:13:5 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mt[0m[38;5;249m:[0m[38;5;249m [0m1000000000000n
+ [38;5;240m   │[0m        ───────┬──────  
+ [38;5;240m   │[0m               ╰──────── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:31:14 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m31 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249ml[0m[38;5;249me[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249ms[0m[38;5;249mk[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249ma[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m1n[38;5;249m;[0m
+ [38;5;240m   │[0m                 ─┬  
+ [38;5;240m   │[0m                  ╰── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:46:49 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m46 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m}[0m[38;5;249m [0m[38;5;249me[0m[38;5;249ml[0m[38;5;249ms[0m[38;5;249me[0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mf[0m[38;5;249m [0m[38;5;249m([0m[38;5;249m/[0m[38;5;249m^[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m,[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m$[0m[38;5;249m/[0m[38;5;249m.[0m[38;5;249mt[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mm[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m|[0m[38;5;249m|[0m[38;5;249m [0m[38;5;249ms[0m[38;5;249mk[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249ma[0m[38;5;249m [0m[38;5;249m>[0m[38;5;249m [0m1n[38;5;249m [0m[38;5;249m&[0m[38;5;249m&[0m[38;5;249m [0m[38;5;249m/[0m[38;5;249m^[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m\[0m[38;5;249m.[0m[38;5;249m\[0m[38;5;249md[0m[38;5;249m+[0m[38;5;249m$[0m[38;5;249m/[0m[38;5;249m.[0m[38;5;249mt[0m[38;5;249me[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mm[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m)[0m[38;5;249m [0m[38;5;249m{[0m
+ [38;5;240m   │[0m                                                    ─┬  
+ [38;5;240m   │[0m                                                     ╰── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:51:18 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m51 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mc[0m[38;5;249mo[0m[38;5;249mn[0m[38;5;249ms[0m[38;5;249mt[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mm[0m[38;5;249mb[0m[38;5;249ma[0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249m [0m[38;5;249m=[0m[38;5;249m [0m10n[38;5;249m [0m[38;5;249m*[0m[38;5;249m*[0m[38;5;249m [0m[38;5;249mB[0m[38;5;249mi[0m[38;5;249mg[0m[38;5;249mI[0m[38;5;249mn[0m[38;5;249mt[0m[38;5;249m([0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mc[0m[38;5;249ma[0m[38;5;249mh[0m[38;5;249ma[0m[38;5;249mn[0m[38;5;249m.[0m[38;5;249ml[0m[38;5;249me[0m[38;5;249mn[0m[38;5;249mg[0m[38;5;249mt[0m[38;5;249mh[0m[38;5;249m)[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                     ─┬─  
+ [38;5;240m   │[0m                      ╰─── 
+[38;5;246m────╯[0m
+[39m
+[33m[33m[TOLERATED_TRANSFORM] [0mBig integer literals are not available in the configured target environment.
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m ../packages/faraid-ui/src/lib/rupiah.ts:53:26 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m53 │[0m [38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249m [0m[38;5;249mi[0m[38;5;249mf[0m[38;5;249m [0m[38;5;249m([0m[38;5;249mt[0m[38;5;249mo[0m[38;5;249mt[0m[38;5;249ma[0m[38;5;249ml[0m[38;5;249m [0m[38;5;249m%[0m[38;5;249m [0m[38;5;249mp[0m[38;5;249me[0m[38;5;249mm[0m[38;5;249mb[0m[38;5;249ma[0m[38;5;249mg[0m[38;5;249mi[0m[38;5;249m [0m[38;5;249m![0m[38;5;249m=[0m[38;5;249m=[0m[38;5;249m [0m0n[38;5;249m)[0m[38;5;249m [0m[38;5;249mr[0m[38;5;249me[0m[38;5;249mt[0m[38;5;249mu[0m[38;5;249mr[0m[38;5;249mn[0m[38;5;249m [0m[38;5;249mn[0m[38;5;249mu[0m[38;5;249ml[0m[38;5;249ml[0m[38;5;249m;[0m
+ [38;5;240m   │[0m                             ─┬  
+ [38;5;240m   │[0m                              ╰── 
+[38;5;246m────╯[0m
+[39m
+[32m✓ built in 26.81s[39m
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-static
+  Wrote site to "build"
+  ✔ done
+[33m[33m[PLUGIN_TIMINGS] [0mPlugin hooks ran for 26.9s. The build took 26.8s. Hooks such as `closeBundle` run after the build ends, so hook time can be more than build time.
+The slowest hooks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - vite-plugin-sveltekit-compile writeBundle (58%, 15.5s, 1 call)
+  - vite-plugin-svelte:compile transform (24%, 6.4s, 1705 calls)
+Additional hook time came from the hooks below and from hooks under 1s.
+2 hooks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
+  - vite-plugin-sveltekit-guard resolveId (11411 calls)
+  - vite-plugin-svelte:preprocess transform (1705 calls)
+See https://rolldown.rs/reference/InputOptions.checks#plugintimings for more details.
+[39m
+
+> caf-frontend@0.1.1-dev postbuild
+> node ./scripts/modules-exclusion.js restore
+
