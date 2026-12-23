@@ -183,6 +183,18 @@ export const NAMA_PROFIL: Record<Profil, string> = {
 };
 export const PROFIL = Object.keys(NAMA_PROFIL) as Profil[];
 
+/** What the family agreed on, one row per person. */
+export interface BarisSepakat {
+  kode: Kode;
+  urut: number;
+  nama: string;
+  rupiah: number;
+}
+export interface Kesepakatan {
+  baris: BarisSepakat[];
+}
+export type Paket = 'gratis' | 'keluarga' | 'profesional';
+
 /** One stored case. `kursor` is a question ID, `periksa`, `proses`, or `hasil`. */
 export interface KasusTersimpan {
   id: string;
@@ -192,5 +204,5 @@ export interface KasusTersimpan {
   kursor: string;
   proses_dilihat: boolean;
   kasus: Kasus;
-  kesepakatan?: unknown;
+  kesepakatan?: Kesepakatan;
 }

@@ -8,9 +8,9 @@ Status produk: **Pra-rilis, menunggu reviewer.** Semua aturan masih `draf`.
 | 1 Engine | **Lulus** | `tools/gerbang-1.sh` mencetak `GERBANG 1 LULUS`: 207 kasus uji, 68 aturan, 1.000.000 kasus acak, 200.000 keluarga per profil lawan Python tanpa beda, B5/B6/B7 terbukti, clippy bersih. Bukti: `docs/bukti/fase-1/` |
 | 2 WASM dan cadangan | **Lulus** | `tools/gerbang-2.sh` mencetak `GERBANG 2 LULUS`: 10.207 kasus x 2 mode, 265.382 jawaban native dan WASM sama per byte, cadangan saling terbuka. Bukti: `docs/bukti/fase-2/` |
 | 3 Komponen antarmuka | **Lulus** | 39 tes, svelte-check 0 error, axe tanpa pelanggaran serius di 22 layar x 2 tema, selesai hanya dengan keyboard. Bukti: `docs/bukti/fase-3/`, `docs/bukti/fase-4/web-playwright.txt` |
-| 4 Web dan desktop | Web lulus, desktop sebagian | Web: UX-1 sampai UX-6, luring, rekaman jaringan tanpa data kasus, IndexedDB terenkripsi, cadangan web dan native saling terbuka, build produksi tanpa angka draf, 60 tangkapan layar diperiksa (`docs/bukti/fase-4/`). Desktop: versi debug berjalan. Installer Windows sedang dibangun. Android BELUM DIVERIFIKASI (HB-02) |
-| 5 Fitur berbayar | Belum | |
-| 6 AI Gateway | Belum | |
+| 4 Web dan desktop | Web lulus, desktop sebagian | Web: UX-1 sampai UX-6, luring, rekaman jaringan tanpa data kasus, IndexedDB terenkripsi, cadangan web dan native saling terbuka, build produksi tanpa angka draf, 60 tangkapan layar diperiksa (`docs/bukti/fase-4/`). Desktop: versi debug berjalan. Installer Windows jadi (4,7 MB, belum ditandatangani, belum dipasang). Android BELUM DIVERIFIKASI (HB-02) |
+| 5 Fitur berbayar | **Lulus** | `tools/gerbang-5.sh` mencetak `GERBANG 5 LULUS`: gratis, berbayar, kedaluwarsa, dan luring diuji lawan `gcc-mock`, halaman PDF diperiksa sebagai gambar. Pembelian belum ada (KP-36). Bukti: `docs/bukti/fase-5/` |
+| 6 AI Gateway | **Lulus dengan catatan** | GW-1 sampai GW-7 lulus lawan PostgreSQL asli, bukan kontainer (HB-01). Repo lokal `../ca-ai-gateway`, bukti di `bukti/tes.txt`. Gemini asli dan Docker BELUM DIVERIFIKASI |
 | 7 Fitur AI | Belum | |
 | 8 Audit akhir | Belum | |
 
@@ -20,9 +20,8 @@ Keputusan: [`docs/KEPUTUSAN.md`](docs/KEPUTUSAN.md). Hambatan: [`docs/HAMBATAN.m
 
 ## Langkah berikutnya
 
-1. Installer Windows: periksa hasil `tauri build`, pasang, dan coba satu kasus sampai hasil.
-2. Fase 5: fitur berbayar, laporan PDF, catatan musyawarah.
-3. Fase 6 sampai 8.
+1. Fase 7: fitur AI.
+2. Fase 8: audit akhir dari clone baru.
 
 ## Menjalankan aplikasi desktop
 

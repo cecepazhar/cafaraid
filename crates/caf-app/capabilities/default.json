@@ -112,6 +112,12 @@
     "allow-list-feature-flags",
     "allow-get-feature-flag",
     "allow-set-feature-flag",
+    "allow-paket-status",
+    "allow-paket-segarkan",
+    "allow-dokumen-laporan",
+    "allow-dokumen-catatan",
+    "allow-lembaga-baca",
+    "allow-lembaga-simpan",
     "dialog:default",
     "process:default",
     "fs:default"

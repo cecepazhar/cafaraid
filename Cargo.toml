@@ -8,6 +8,7 @@ members = [
     "crates/caf-template",
     "crates/faraid-core",
     "crates/faraid-berkas",
+    "crates/faraid-laporan",
     "crates/faraid-wasm",
 ]
 

@@ -1,25 +1,80 @@
-import type { KasusTersimpan, MesinFaraid, Penyimpanan } from '$faraid';
+import type { KasusTersimpan, Layanan, MesinFaraid, Paket, Penyimpanan } from '$faraid';
 import * as b from '$lib/api/generated_bindings';
+import { panggil } from './galat';
 
 const j = JSON.stringify;
+const urai = async (teks: Promise<string>) => JSON.parse(await panggil(teks));
 
 /** The native engine. Every answer is parsed as is, nothing is computed here. */
 export const mesinTauri: MesinFaraid = {
-  menampilkanDraf: () => b.invoke_faraidMenampilkanDraf(),
-  kasusBaru: async () => JSON.parse(await b.invoke_faraidKasusBaru()),
-  hitung: async (k, p) => JSON.parse(await b.invoke_faraidHitung(j(k), p)),
-  bandingkan: async (k) => JSON.parse(await b.invoke_faraidBandingkan(j(k))),
-  pertanyaanBerikutnya: async (k) => JSON.parse(await b.invoke_faraidPertanyaanBerikutnya(j(k))),
-  pertanyaan: async (k, id) => JSON.parse(await b.invoke_faraidPertanyaan(j(k), id)),
-  rencana: async (k) => JSON.parse(await b.invoke_faraidRencana(j(k))),
-  ringkasanHarta: async (k, p) => JSON.parse(await b.invoke_faraidRingkasanHarta(j(k), p))
+  menampilkanDraf: () => panggil(b.invoke_faraidMenampilkanDraf()),
+  kasusBaru: () => urai(b.invoke_faraidKasusBaru()),
+  hitung: (k, p) => urai(b.invoke_faraidHitung(j(k), p)),
+  bandingkan: (k) => urai(b.invoke_faraidBandingkan(j(k))),
+  pertanyaanBerikutnya: (k) => urai(b.invoke_faraidPertanyaanBerikutnya(j(k))),
+  pertanyaan: (k, id) => urai(b.invoke_faraidPertanyaan(j(k), id)),
+  rencana: (k) => urai(b.invoke_faraidRencana(j(k))),
+  ringkasanHarta: (k, p) => urai(b.invoke_faraidRingkasanHarta(j(k), p))
 };
 
 /** Cases in the encrypted SQLCipher database. */
 export const simpananTauri: Penyimpanan = {
-  daftar: () => b.invoke_kasusDaftar() as Promise<KasusTersimpan[]>,
-  simpan: (k) => b.invoke_kasusSimpan(k),
-  hapus: (id) => b.invoke_kasusHapus(id),
-  cadangkan: async (sandi) => new Uint8Array(await b.invoke_kasusCadangkan(sandi)),
-  pulihkan: (berkas, sandi) => b.invoke_kasusPulihkan([...berkas], sandi)
+  daftar: () => panggil(b.invoke_kasusDaftar()) as Promise<KasusTersimpan[]>,
+  simpan: (k) =>
+    panggil(b.invoke_kasusSimpan(k), {
+      'FRD-PRO-001': 'Batas kasus versi gratis sudah tercapai. Hapus satu kasus, atau pakai Paket Keluarga untuk menyimpan tanpa batas.'
+    }),
+  hapus: (id) => panggil(b.invoke_kasusHapus(id)),
+  cadangkan: async (sandi) => new Uint8Array(await panggil(b.invoke_kasusCadangkan(sandi))),
+  pulihkan: (berkas, sandi) => panggil(b.invoke_kasusPulihkan([...berkas], sandi))
 };
+
+export interface StatusPaket {
+  paket: Paket;
+  peringatan: 'masa_tenggang' | 'berakhir' | 'perlu_daring' | null;
+  berlakuSampai: string | null;
+  email: string | null;
+  layananAda: boolean;
+  batasKasusGratis: number;
+}
+export const statusPaket = (): Promise<StatusPaket> => panggil(b.invoke_paketStatus());
+export const segarkanPaket = (): Promise<StatusPaket> => panggil(b.invoke_paketSegarkan());
+
+/** Prices come from the build configuration and are never written in this repository. */
+export const HARGA = {
+  keluarga: (import.meta.env.VITE_HARGA_KELUARGA as string | undefined) ?? '',
+  profesional: (import.meta.env.VITE_HARGA_PROFESIONAL as string | undefined) ?? ''
+};
+
+export const layananDokumen = (bukaPaket: () => void): NonNullable<Layanan['dokumen']> => ({
+  paket: async () => (await statusPaket()).paket,
+  laporan: async (id) => new Uint8Array(await panggil(b.invoke_dokumenLaporan(id))),
+  catatan: async (id) => new Uint8Array(await panggil(b.invoke_dokumenCatatan(id))),
+  harga: HARGA.keluarga,
+  bukaPaket
+});
+
+export interface Lembaga {
+  nama: string;
+  logo: number[] | null;
+}
+export const bacaLembaga = (): Promise<Lembaga | null> => panggil(b.invoke_lembagaBaca());
+export const simpanLembaga = (l: Lembaga | null): Promise<void> => panggil(b.invoke_lembagaSimpan(l));
+
+/** Any picture becomes a small JPEG on white, the one format the report embeds. */
+export async function logoJpeg(berkas: File): Promise<number[]> {
+  const gambar = await createImageBitmap(berkas).catch(() => {
+    throw new Error('Gambar tidak bisa dibaca. Pakai berkas PNG atau JPG.');
+  });
+  const skala = Math.min(1, 800 / gambar.width, 400 / gambar.height);
+  const kanvas = document.createElement('canvas');
+  kanvas.width = Math.max(1, Math.round(gambar.width * skala));
+  kanvas.height = Math.max(1, Math.round(gambar.height * skala));
+  const c = kanvas.getContext('2d')!;
+  c.fillStyle = '#fff';
+  c.fillRect(0, 0, kanvas.width, kanvas.height);
+  c.drawImage(gambar, 0, 0, kanvas.width, kanvas.height);
+  const blob = await new Promise<Blob | null>((ok) => kanvas.toBlob(ok, 'image/jpeg', 0.9));
+  if (!blob) throw new Error('Gambar tidak bisa diolah di perangkat ini.');
+  return [...new Uint8Array(await blob.arrayBuffer())];
+}

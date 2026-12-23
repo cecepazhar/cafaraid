@@ -916,3 +916,41 @@ pub async fn kasus_cadangkan(sandi: String) -> Result<Vec<u8>, CafError> {
 pub async fn kasus_pulihkan(berkas: Vec<u8>, sandi: String) -> Result<usize, CafError> {
     run_guarded("kasus_pulihkan", move || kasus::pulihkan(&berkas, &sandi)).await
 }
+
+// Paid plans and documents. The plan is checked inside caf-core, next to the work it protects.
+#[tauri::command]
+pub async fn paket_status() -> Result<caf_core::faraid_pro::StatusPaket, CafError> {
+    run_guarded("paket_status", caf_core::faraid_pro::status).await
+}
+
+/// Asks the account server for a fresh licence, then reports the plan.
+#[cfg(feature = "mod-pro")]
+#[tauri::command]
+pub async fn paket_segarkan() -> Result<caf_core::faraid_pro::StatusPaket, CafError> {
+    guarded("paket_segarkan", || Ok(()))?;
+    caf_core::pro::refresh_licence_now().await?;
+    run_blocking(caf_core::faraid_pro::status).await
+}
+
+#[tauri::command]
+pub async fn dokumen_laporan(id: String) -> Result<Vec<u8>, CafError> {
+    run_guarded("dokumen_laporan", move || caf_core::dokumen::laporan(&id)).await
+}
+
+#[tauri::command]
+pub async fn dokumen_catatan(id: String) -> Result<Vec<u8>, CafError> {
+    run_guarded("dokumen_catatan", move || caf_core::dokumen::catatan(&id)).await
+}
+
+#[tauri::command]
+pub async fn lembaga_baca() -> Result<Option<faraid_laporan::Lembaga>, CafError> {
+    run_guarded("lembaga_baca", caf_core::dokumen::lembaga).await
+}
+
+#[tauri::command]
+pub async fn lembaga_simpan(lembaga: Option<faraid_laporan::Lembaga>) -> Result<(), CafError> {
+    run_guarded("lembaga_simpan", move || {
+        caf_core::dokumen::simpan_lembaga(lembaga.as_ref())
+    })
+    .await
+}

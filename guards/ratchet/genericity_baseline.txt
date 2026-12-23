@@ -22,3 +22,13 @@ packages/faraid-ui/src/lib/TabelBanding.svelte
 packages/faraid-ui/src/lib/Wizard.svelte
 packages/faraid-ui/src/lib/jenis.ts
 web/tes/wizard.spec.ts
+crates/caf-core/src/faraid_pro.rs
+crates/caf-core/src/dokumen.rs
+crates/caf-core/tests/paket_tests.rs
+crates/faraid-laporan/src/isi.rs
+crates/faraid-laporan/src/kesepakatan.rs
+crates/faraid-laporan/tests/laporan.rs
+frontend/src/lib/faraid/mesin-tauri.ts
+frontend/src/lib/components/PaketSaya.svelte
+packages/faraid-ui/src/lib/Dokumen.svelte
+packages/faraid-ui/tes/wizard.test.ts

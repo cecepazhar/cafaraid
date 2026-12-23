@@ -37,6 +37,7 @@ pub mod billing;
 pub mod crash;
 pub mod data_io;
 pub mod db;
+pub mod dokumen;
 pub mod dual_split;
 pub mod error;
 pub mod faraid_pro;

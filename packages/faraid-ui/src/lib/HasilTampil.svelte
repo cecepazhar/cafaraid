@@ -1,18 +1,21 @@
 <script lang="ts">
   import { Alert, Button } from '@cecepazhar/caui';
+  import Dokumen from './Dokumen.svelte';
   import KartuBagian from './KartuBagian.svelte';
   import PesanTanpaHasil from './PesanTanpaHasil.svelte';
   import TabelBanding from './TabelBanding.svelte';
   import { NAMA_PROFIL, type Hasil, type KasusTersimpan, type Pembagian, type Perbandingan, type Profil } from './jenis';
   import type { Layanan } from './mesin';
   import { rupiah } from './rupiah';
-  let { hasil, banding, lain, sebelumnya, tersimpan, layanan, ondaftar, onubah, onganti }: {
+  let { hasil, banding, lain, sebelumnya, tersimpan, layanan, onsimpan, ondaftar, onubah, onganti }: {
     hasil: Hasil;
     banding: Perbandingan | null;
     lain: Profil[];
     sebelumnya: Pembagian | null;
     tersimpan: KasusTersimpan;
     layanan: Layanan;
+    /** Resolves once the case, with any agreement in it, is stored. */
+    onsimpan: () => Promise<void>;
     ondaftar: () => void;
     onubah: () => void;
     onganti: (p: Profil) => void;
@@ -92,11 +95,12 @@
     </details>
   </div>
 {/if}
+{#if p && layanan.dokumen}
+  <Dokumen {tersimpan} pembagian={p} final={hasil.status === 'Final'} dokumen={layanan.dokumen} {onsimpan} />
+{/if}
 <p class="fr-samar" style="margin-top:1rem">Hasil ini alat bantu, bukan putusan hukum.</p>
 <div class="fr-aksi">
   <Button size="lg" class="fr-tombol fr-utama" onclick={ondaftar}>Simpan</Button>
   <Button size="lg" variant="outline" class="fr-tombol" onclick={onubah}>Ubah data</Button>
-  {#if p && layanan.laporanPdf}<Button size="lg" variant="outline" class="fr-tombol" onclick={() => layanan.laporanPdf?.(tersimpan)}>Laporan PDF</Button>{/if}
-  {#if p && layanan.catatan}<Button size="lg" variant="outline" class="fr-tombol" onclick={() => layanan.catatan?.(tersimpan)}>Catatan musyawarah</Button>{/if}
   {#if p && layanan.jelaskan}<Button size="lg" variant="outline" class="fr-tombol" onclick={() => layanan.jelaskan?.(tersimpan)}>Jelaskan dengan AI</Button>{/if}
 </div>

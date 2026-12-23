@@ -865,7 +865,7 @@ const en = {
       updates: 'Updates',
       features: 'Features',
       ai: 'AI Assistant',
-      subscription: 'Subscription',
+      subscription: 'Plan',
       security: 'Vault Security',
       backup: 'Backup & Restore',
       schedules: 'Schedules',

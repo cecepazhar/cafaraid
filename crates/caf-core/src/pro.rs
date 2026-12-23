@@ -131,6 +131,8 @@ pub fn get_pro_public_keys() -> Vec<(String, String)> {
     {
         return vec![("gcc-2026-10".to_string(), env_key.trim().to_string())];
     }
+    // Debug builds only: in a release this file would let anyone sign their own licence.
+    #[cfg(debug_assertions)]
     if let Ok(data_dir) = crate::paths::data_dir()
         && let Ok(file_key) = std::fs::read_to_string(data_dir.join("pro_pubkey.txt"))
         && !file_key.trim().is_empty()
@@ -288,12 +290,22 @@ pub fn pro_status() -> Result<ProStatus, CafError> {
     get_pro_status()
 }
 
-/// Checks whether the GCC Hub backend is reachable.
-pub async fn pro_server_available() -> Result<bool, CafError> {
-    let base_url = crate::paths::data_dir()
+/// The account server: `gcc_url.txt` in the data folder (tests), else `[endpoints]` in `app.toml`.
+/// `None` when neither is set, so the app never contacts an address nobody configured.
+pub fn gcc_base_url() -> Option<String> {
+    crate::paths::data_dir()
         .ok()
         .and_then(|d| std::fs::read_to_string(d.join("gcc_url.txt")).ok())
-        .unwrap_or_else(|| "https://gcc.fathforce.com".into());
+        .map(|s| s.trim().to_string())
+        .or_else(|| Some(crate::generated::endpoints::GCC_BASE_URL.to_string()))
+        .filter(|s| !s.is_empty())
+}
+
+/// Checks whether the GCC Hub backend is reachable.
+pub async fn pro_server_available() -> Result<bool, CafError> {
+    let Some(base_url) = gcc_base_url() else {
+        return Ok(false);
+    };
 
     let client = crate::http::HttpClient::default_client();
     let url = format!(
@@ -395,9 +407,9 @@ pub async fn pro_account() -> Result<AccountDetails, CafError> {
         account: status.account,
         license: status.license,
         access: Some(ProAccess {
-            entitled: true,
-            tier: Some("pro".into()),
-            features: vec!["ai_assistant".into(), "data_export_xlsx".into()],
+            entitled: status.is_pro,
+            tier: status.is_pro.then(|| "pro".into()),
+            features: Vec::new(),
             device_limit: 3,
         }),
         membership: None,
@@ -435,6 +447,14 @@ pub async fn refresh_licence_now() -> Result<ProStatus, CafError> {
 
     let adapter = get_gcc_adapter()?;
     if let Ok(token_str) = adapter.get_entitlement(&device_token).await {
+        // A token that does not verify must not replace the good one already stored.
+        let device_id = crate::billing::store::get_device_id()?.unwrap_or_default();
+        crate::billing::token::verify_and_parse_token(
+            &token_str,
+            &get_pro_public_keys(),
+            "CAFARAID",
+            &device_id,
+        )?;
         let now = now_unix_secs();
         crate::billing::store::save_cached_token(&token_str, now)?;
     }
@@ -443,10 +463,8 @@ pub async fn refresh_licence_now() -> Result<ProStatus, CafError> {
 }
 
 fn get_gcc_adapter() -> Result<crate::integrations::gcc::GccAdapter, CafError> {
-    let base_url = crate::paths::data_dir()
-        .ok()
-        .and_then(|d| std::fs::read_to_string(d.join("gcc_url.txt")).ok())
-        .unwrap_or_else(|| "https://gcc.fathforce.com".into());
+    let base_url = gcc_base_url()
+        .ok_or_else(|| CafError::Pro(ProError::Generic("Layanan akun belum tersedia.".into())))?;
 
     let device_id = crate::paths::device_id().unwrap_or_else(|_| "device-local".into());
     let host = crate::http::HttpClient::extract_host(&base_url)

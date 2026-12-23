@@ -37,11 +37,12 @@ mod-support-page = []
 mod-background = []
 builder = []
 # Shows numbers from rules no reviewer has approved. Test builds only.
-aturan-draf = ["faraid-core/aturan-draf"]
+aturan-draf = ["faraid-core/aturan-draf", "faraid-laporan/aturan-draf"]
 
 [dependencies]
 faraid-core = { path = "../faraid-core" }
 faraid-berkas = { path = "../faraid-berkas" }
+faraid-laporan = { path = "../faraid-laporan" }
 thiserror.workspace = true
 serde.workspace = true
 serde_json.workspace = true

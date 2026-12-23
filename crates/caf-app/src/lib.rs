@@ -169,6 +169,13 @@ pub fn run_with_start(start: std::time::Instant) {
             commands::kasus_hapus,
             commands::kasus_cadangkan,
             commands::kasus_pulihkan,
+            commands::paket_status,
+            #[cfg(feature = "mod-pro")]
+            commands::paket_segarkan,
+            commands::dokumen_laporan,
+            commands::dokumen_catatan,
+            commands::lembaga_baca,
+            commands::lembaga_simpan,
             commands::list_notes,
             commands::save_note,
             commands::delete_note,

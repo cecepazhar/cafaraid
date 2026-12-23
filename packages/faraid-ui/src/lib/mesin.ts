@@ -1,5 +1,5 @@
 import type {
-  ButirRencana, Hasil, IdTanya, Kasus, KasusTersimpan, Perbandingan, Profil, RingkasanHarta, Tanya
+  ButirRencana, Hasil, IdTanya, Kasus, KasusTersimpan, Paket, Perbandingan, Profil, RingkasanHarta, Tanya
 } from './jenis';
 
 /** The engine. Both adapters return exactly what the Rust engine produced. */
@@ -27,10 +27,29 @@ export interface Penyimpanan {
 
 /** Optional features of the host. A missing entry hides its button. */
 export interface Layanan {
-  laporanPdf?: (kasus: KasusTersimpan) => Promise<void> | void;
-  catatan?: (kasus: KasusTersimpan) => Promise<void> | void;
+  /** Paid documents, made on this device. The host checks the plan again before making one. */
+  dokumen?: {
+    paket(): Promise<Paket>;
+    /** Reads the case from storage, so it is always saved first. */
+    laporan(id: string): Promise<Uint8Array>;
+    catatan(id: string): Promise<Uint8Array>;
+    /** Price text such as "Rp1". Empty when no price was configured. */
+    harga: string;
+    /** Opens the plan screen. */
+    bukaPaket(): void;
+  };
   jelaskan?: (kasus: KasusTersimpan) => Promise<void> | void;
   ceritakan?: () => Promise<void> | void;
+}
+
+/** Hands a file made on this device to the user. */
+export function unduh(isi: Uint8Array, nama: string, jenis: string) {
+  const url = URL.createObjectURL(new Blob([isi as BlobPart], { type: jenis }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = nama;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
 }
 
 /** Turns any thrown value into a sentence for the user. */

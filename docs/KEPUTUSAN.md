@@ -38,6 +38,13 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-29 | Hitungan UX-2 memuat semua layar sebelum Output, termasuk Periksa dan Proses: tepat 18 | Tafsiran paling ketat dari "sampai ke Output" |
 | KP-30 | Bukti di `docs/bukti/` disimpan di komputer build dan tidak dilacak Git | Guard `repository_hygiene` dan `AGENTS.md` melarang catatan internal di repo publik. Bukti bisa dibuat ulang dengan `tools/gerbang-*.sh` |
 | KP-31 | Berkas khusus waris didaftarkan satu per satu di `guards/ratchet/genericity_baseline.txt` | Guard itu menjaga kerangka tetap generik. Repo ini adalah produknya, dan kata "keluarga" adalah istilah intinya. Berkas kerangka tetap dijaga |
+| KP-32 | PDF ditulis dengan `pdf-writer` (MIT atau Apache-2.0) dan huruf bawaan Helvetica | Kecil, murni Rust, tanpa jaringan. Akibatnya nama dengan huruf di luar Latin ditolak dengan pesan, bukan dihilangkan diam-diam |
+| KP-33 | Lisensi sekali beli menjadi Keluarga, langganan bertanggal menjadi Profesional | Kontrak billing kerangka hanya punya satu tingkat "Pro". Bila GCC nanti mengirim nama paket, cukup ubah `faraid_pro.rs` |
+| KP-34 | Catatan musyawarah hanya dari hasil Final, dan hanya memuat ahli waris yang menerima bagian | Kesepakatan sebelum bagian diketahui tidak sesuai KHI 183 |
+| KP-35 | Halaman paket bawaan kerangka diganti `PaketSaya.svelte` | Halaman lama menawarkan sinkron awan, uji coba, dan harga dolar yang tidak ada di produk ini |
+| KP-36 | Belum ada tombol beli. Harga tampil hanya bila diisi lewat `VITE_HARGA_KELUARGA` dan `VITE_HARGA_PROFESIONAL` | Alur pembayaran belum tersedia. Tombol tanpa fungsi dilarang |
+| KP-37 | Versi web tidak menampilkan fitur berbayar | Masuk akun dan pemeriksaan lisensi baru ada di desktop |
+| KP-38 | Alamat GCC bawaan dikosongkan. Dibaca dari konfigurasi build | Alamat lama adalah milik kerangka dan tidak pernah diuji untuk produk ini |
 
 ## Bawaan
 

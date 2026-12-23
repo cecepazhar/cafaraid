@@ -260,6 +260,44 @@ pub const COMMAND_POLICIES: &[CommandPolicy] = &[
         returns_list: false,
         module: None,
     },
+    // Paid plans and documents
+    CommandPolicy {
+        name: "paket_status",
+        policy: Policy::Session,
+        returns_list: false,
+        module: None,
+    },
+    #[cfg(feature = "mod-pro")]
+    CommandPolicy {
+        name: "paket_segarkan",
+        policy: Policy::Session,
+        returns_list: false,
+        module: None,
+    },
+    CommandPolicy {
+        name: "dokumen_laporan",
+        policy: Policy::Requires("kasus:view"),
+        returns_list: false,
+        module: None,
+    },
+    CommandPolicy {
+        name: "dokumen_catatan",
+        policy: Policy::Requires("kasus:view"),
+        returns_list: false,
+        module: None,
+    },
+    CommandPolicy {
+        name: "lembaga_baca",
+        policy: Policy::Session,
+        returns_list: false,
+        module: None,
+    },
+    CommandPolicy {
+        name: "lembaga_simpan",
+        policy: Policy::Requires("kasus:update"),
+        returns_list: false,
+        module: None,
+    },
     // Notes
     CommandPolicy {
         name: "list_notes",

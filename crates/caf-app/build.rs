@@ -55,6 +55,13 @@ const COMMANDS: &[&str] = &[
     "kasus_hapus",
     "kasus_cadangkan",
     "kasus_pulihkan",
+    "paket_status",
+    #[cfg(feature = "mod-pro")]
+    "paket_segarkan",
+    "dokumen_laporan",
+    "dokumen_catatan",
+    "lembaga_baca",
+    "lembaga_simpan",
     "list_notes",
     "save_note",
     "delete_note",

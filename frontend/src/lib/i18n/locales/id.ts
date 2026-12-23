@@ -866,7 +866,7 @@ const id: Dictionary = {
       updates: 'Pembaruan',
       features: 'Fitur',
       ai: 'Asisten AI',
-      subscription: 'Langganan',
+      subscription: 'Paket',
       security: 'Keamanan Vault',
       backup: 'Cadangkan & Pulihkan',
       schedules: 'Jadwal',

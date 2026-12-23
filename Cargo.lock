@@ -579,6 +579,7 @@ dependencies = [
  "caf-core",
  "faraid-berkas",
  "faraid-core",
+ "faraid-laporan",
  "mimalloc",
  "parking_lot",
  "serde",
@@ -625,6 +626,7 @@ dependencies = [
  "ed25519-dalek 2.2.0",
  "faraid-berkas",
  "faraid-core",
+ "faraid-laporan",
  "hex",
  "hkdf",
  "hmac 0.12.1",
@@ -1689,6 +1691,17 @@ dependencies = [
 name = "faraid-core"
 version = "0.2.0"
 dependencies = [
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "faraid-laporan"
+version = "0.1.0"
+dependencies = [
+ "faraid-berkas",
+ "faraid-core",
+ "pdf-writer",
  "serde",
  "serde_json",
 ]
@@ -3585,6 +3598,18 @@ checksum = "f8ed6a7761f76e3b9f92dfb0a60a6a6477c61024b775147ff0973a02653abaf2"
 dependencies = [
  "digest 0.10.7",
  "hmac 0.12.1",
+]
+
+[[package]]
+name = "pdf-writer"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4ebae694e2aa3805ba367e04697e9b41ebe8954ef86ae32b69534f4829899f3d"
+dependencies = [
+ "bitflags 2.13.2",
+ "itoa",
+ "memchr",
+ "ryu",
 ]
 
 [[package]]

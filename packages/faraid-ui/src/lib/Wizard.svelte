@@ -61,6 +61,15 @@
     return antrean;
   }
 
+  /** Like `simpan`, but a failure reaches the caller. */
+  async function simpanPasti(): Promise<void> {
+    if (!aktif) return;
+    aktif.diubah = new Date().toISOString();
+    const salinan = $state.snapshot(aktif) as KasusTersimpan;
+    await antrean;
+    await simpanan.simpan(salinan);
+  }
+
   let urutan = 0;
   async function segarkan() {
     if (!aktif) return;
@@ -312,7 +321,7 @@
       <h1 tabindex="-1" style="margin-bottom:1rem">Hasil pembagian</h1>
       {#if hasil}
         <div data-layar="hasil">
-          <HasilTampil {hasil} {banding} {lain} {sebelumnya} tersimpan={aktif} {layanan} ondaftar={keluar} onubah={() => ke('periksa')} onganti={gantiProfil} />
+          <HasilTampil {hasil} {banding} {lain} {sebelumnya} tersimpan={aktif} {layanan} onsimpan={simpanPasti} ondaftar={keluar} onubah={() => ke('periksa')} onganti={gantiProfil} />
         </div>
       {/if}
     {:else if tanya && tanya.id === kursor}

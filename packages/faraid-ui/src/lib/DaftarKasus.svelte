@@ -2,7 +2,7 @@
   import { Button } from '@cecepazhar/caui';
   import Dialog from './Dialog.svelte';
   import type { KasusTersimpan } from './jenis';
-  import { pesanGalat, type Penyimpanan } from './mesin';
+  import { pesanGalat, unduh, type Penyimpanan } from './mesin';
   let { daftar, simpanan, onbaru, onbuka, onberubah, onceritakan }: {
     daftar: KasusTersimpan[];
     simpanan: Penyimpanan;
@@ -22,6 +22,10 @@
   let pesan = $state('');
   let galat = $state('');
   let sibuk = $state(false);
+  let cari = $state('');
+  // Searching only helps once the list is longer than a screen.
+  const BANYAK = 8;
+  const tampil = $derived(daftar.filter((k) => k.nama.toLocaleLowerCase('id').includes(cari.trim().toLocaleLowerCase('id'))));
 
   async function jalankan(kerja: () => Promise<string>) {
     if (sibuk) return;
@@ -56,12 +60,7 @@
     jalankan(async () => {
       if (sandi !== ulang) throw new Error('Kedua kata sandi belum sama.');
       const isi = await simpanan.cadangkan(sandi);
-      const url = URL.createObjectURL(new Blob([isi as BlobPart], { type: 'application/octet-stream' }));
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `cadangan-${new Date().toISOString().slice(0, 10)}.cafaraid`;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 10_000);
+      unduh(isi, `cadangan-${new Date().toISOString().slice(0, 10)}.cafaraid`, 'application/octet-stream');
       return 'Cadangan dibuat. Simpan kata sandinya, karena tidak bisa dipulihkan.';
     });
   const pulihkan = () =>
@@ -81,8 +80,12 @@
   </div>
   <p role="status">{pesan}</p>
   {#if galat && !hapus && !ganti && !cadangan}<p class="fr-galat" role="alert">{galat}</p>{/if}
+  {#if daftar.length > BANYAK}
+    <div class="fr-isian"><label for="fr-cari">Cari kasus</label><input id="fr-cari" type="search" autocomplete="off" bind:value={cari} /></div>
+    <p class="fr-samar" role="status">{tampil.length} dari {daftar.length} kasus</p>
+  {/if}
   <ul class="fr-tumpuk">
-    {#each daftar as k (k.id)}
+    {#each tampil as k (k.id)}
       <li class="fr-panel fr-tumpuk" style="gap:.5rem">
         <h2 style="margin:0">{k.nama}</h2>
         <p class="fr-samar fr-kecil">Diubah {waktu(k.diubah)} · {k.kursor === 'hasil' ? 'Sudah dihitung' : 'Belum selesai'}</p>

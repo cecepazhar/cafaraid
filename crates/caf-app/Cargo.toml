@@ -44,6 +44,7 @@ tauri-build = { version = "2", features = [] }
 [dependencies]
 faraid-core = { path = "../faraid-core" }
 faraid-berkas = { path = "../faraid-berkas" }
+faraid-laporan = { path = "../faraid-laporan" }
 caf-core = { path = "../caf-core", version = "=0.1.1-dev" }
 tauri = { version = "2", features = [] }
 serde.workspace = true

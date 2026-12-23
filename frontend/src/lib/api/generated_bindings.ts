@@ -430,46 +430,79 @@ export async function invoke_setFeatureFlag(key: string, enabled: boolean): Prom
   return invoke('set_feature_flag', { key: key, enabled: enabled });
 }
 
-
-// Inheritance engine: JSON text in, JSON text out
 export async function invoke_faraidMenampilkanDraf(): Promise<boolean> {
   return invoke('faraid_menampilkan_draf');
 }
+
 export async function invoke_faraidKasusBaru(): Promise<string> {
   return invoke('faraid_kasus_baru');
 }
+
 export async function invoke_faraidHitung(kasus: string, profil: string): Promise<string> {
-  return invoke('faraid_hitung', { kasus, profil });
-}
-export async function invoke_faraidBandingkan(kasus: string): Promise<string> {
-  return invoke('faraid_bandingkan', { kasus });
-}
-export async function invoke_faraidPertanyaan(kasus: string, id: string): Promise<string> {
-  return invoke('faraid_pertanyaan', { kasus, id });
-}
-export async function invoke_faraidPertanyaanBerikutnya(kasus: string): Promise<string> {
-  return invoke('faraid_pertanyaan_berikutnya', { kasus });
-}
-export async function invoke_faraidRencana(kasus: string): Promise<string> {
-  return invoke('faraid_rencana', { kasus });
-}
-export async function invoke_faraidRingkasanHarta(kasus: string, profil: string): Promise<string> {
-  return invoke('faraid_ringkasan_harta', { kasus, profil });
+  return invoke('faraid_hitung', { kasus: kasus, profil: profil });
 }
 
-// Saved cases
+export async function invoke_faraidBandingkan(kasus: string): Promise<string> {
+  return invoke('faraid_bandingkan', { kasus: kasus });
+}
+
+export async function invoke_faraidPertanyaan(kasus: string, id: string): Promise<string> {
+  return invoke('faraid_pertanyaan', { kasus: kasus, id: id });
+}
+
+export async function invoke_faraidPertanyaanBerikutnya(kasus: string): Promise<string> {
+  return invoke('faraid_pertanyaan_berikutnya', { kasus: kasus });
+}
+
+export async function invoke_faraidRencana(kasus: string): Promise<string> {
+  return invoke('faraid_rencana', { kasus: kasus });
+}
+
+export async function invoke_faraidRingkasanHarta(kasus: string, profil: string): Promise<string> {
+  return invoke('faraid_ringkasan_harta', { kasus: kasus, profil: profil });
+}
+
 export async function invoke_kasusDaftar(): Promise<any[]> {
   return invoke('kasus_daftar');
 }
-export async function invoke_kasusSimpan(kasus: unknown): Promise<void> {
-  return invoke('kasus_simpan', { kasus });
+
+export async function invoke_kasusSimpan(kasus: any): Promise<any> {
+  return invoke('kasus_simpan', { kasus: kasus });
 }
-export async function invoke_kasusHapus(id: string): Promise<void> {
-  return invoke('kasus_hapus', { id });
+
+export async function invoke_kasusHapus(id: string): Promise<any> {
+  return invoke('kasus_hapus', { id: id });
 }
+
 export async function invoke_kasusCadangkan(sandi: string): Promise<number[]> {
-  return invoke('kasus_cadangkan', { sandi });
+  return invoke('kasus_cadangkan', { sandi: sandi });
 }
+
 export async function invoke_kasusPulihkan(berkas: number[], sandi: string): Promise<number> {
-  return invoke('kasus_pulihkan', { berkas, sandi });
+  return invoke('kasus_pulihkan', { berkas: berkas, sandi: sandi });
 }
+
+export async function invoke_paketStatus(): Promise<any> {
+  return invoke('paket_status');
+}
+
+export async function invoke_paketSegarkan(): Promise<any> {
+  return invoke('paket_segarkan');
+}
+
+export async function invoke_dokumenLaporan(id: string): Promise<number[]> {
+  return invoke('dokumen_laporan', { id: id });
+}
+
+export async function invoke_dokumenCatatan(id: string): Promise<number[]> {
+  return invoke('dokumen_catatan', { id: id });
+}
+
+export async function invoke_lembagaBaca(): Promise<any | null> {
+  return invoke('lembaga_baca');
+}
+
+export async function invoke_lembagaSimpan(lembaga: any | null): Promise<any> {
+  return invoke('lembaga_simpan', { lembaga: lembaga });
+}
+
