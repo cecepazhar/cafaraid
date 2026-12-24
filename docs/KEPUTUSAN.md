@@ -32,7 +32,7 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-23 | Penanda tahap wizard dibuat sendiri, bukan `Stepper` CAUI | Teks pembaca layar `Stepper` berbahasa Inggris dan CAUI tidak boleh diubah |
 | KP-24 | Batas kasus gratis hanya menahan kasus baru. Mengubah, menghapus, mencadangkan, dan memulihkan tetap bebas | Data milik pengguna tidak boleh tersandera |
 | KP-25 | Bahasa awal selalu Indonesia, apa pun bahasa Windows | `default_locale = "id"` di `app.toml`; bawaan kerangka mengikuti sistem operasi |
-| KP-26 | Semua tombol AI bawaan kerangka disembunyikan | Fitur AI (fase 7) belum ada |
+| KP-26 | Semua tombol AI bawaan kerangka disembunyikan | Obrolan AI kerangka tidak memeriksa jawabannya terhadap mesin hitung. Fitur AI produk ini dibuat sendiri (KP-39 sampai KP-46) |
 | KP-27 | Kunci enkripsi web dibuat di browser dan tidak bisa diekspor. Tidak ada kata sandi | Kata sandi menambah layar sebelum pertanyaan pertama (UX-1). Akibatnya, siapa pun yang memakai browser yang sama bisa membuka kasus |
 | KP-28 | Build web tanpa `FARAID_ATURAN=draf` selalu menyembunyikan angka draf | Bila pengaturan terlupa, hasilnya aman |
 | KP-29 | Hitungan UX-2 memuat semua layar sebelum Output, termasuk Periksa dan Proses: tepat 18 | Tafsiran paling ketat dari "sampai ke Output" |
@@ -53,6 +53,7 @@ Setiap butir bisa dibalik. "Bawaan" berarti nilai bawaan yang sudah ditetapkan p
 | KP-44 | Kunci AI milik pengguna disimpan di database SQLCipher, bukan keyring sistem | Kerangka tidak punya akses keyring. Kunci terhapus sendiri bila alamat penyedia diganti |
 | KP-45 | Versi web belum punya fitur AI | Gateway butuh token akun, dan masuk akun baru ada di desktop |
 | KP-46 | Biaya AI ditanyakan ke gateway dengan teks pengganti yang sama panjang | Tidak ada isi yang keluar sebelum pengguna setuju |
+| KP-47 | Percobaan aplikasi desktop dijalankan lewat port debug lokal WebView2 dengan folder data terpisah | Tombol pilihan tidak bisa ditekan lewat kontrol layar di latar, dan mengambil alih layar pemilik tidak perlu |
 
 ## Bawaan
 

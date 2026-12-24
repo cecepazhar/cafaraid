@@ -42,10 +42,10 @@ aturan-draf = ["caf-core/aturan-draf"]
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
-faraid-core = { path = "../faraid-core" }
-faraid-berkas = { path = "../faraid-berkas" }
-faraid-laporan = { path = "../faraid-laporan" }
-faraid-ai = { path = "../faraid-ai" }
+faraid-core = { path = "../faraid-core", version = "=0.2.0" }
+faraid-berkas = { path = "../faraid-berkas", version = "=0.1.0" }
+faraid-laporan = { path = "../faraid-laporan", version = "=0.1.0" }
+faraid-ai = { path = "../faraid-ai", version = "=0.1.0" }
 caf-core = { path = "../caf-core", version = "=0.1.1-dev" }
 tauri = { version = "2", features = [] }
 serde.workspace = true

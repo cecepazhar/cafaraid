@@ -40,10 +40,10 @@ builder = []
 aturan-draf = ["faraid-core/aturan-draf", "faraid-laporan/aturan-draf", "faraid-ai/aturan-draf"]
 
 [dependencies]
-faraid-core = { path = "../faraid-core" }
-faraid-berkas = { path = "../faraid-berkas" }
-faraid-laporan = { path = "../faraid-laporan" }
-faraid-ai = { path = "../faraid-ai" }
+faraid-core = { path = "../faraid-core", version = "=0.2.0" }
+faraid-berkas = { path = "../faraid-berkas", version = "=0.1.0" }
+faraid-laporan = { path = "../faraid-laporan", version = "=0.1.0" }
+faraid-ai = { path = "../faraid-ai", version = "=0.1.0" }
 thiserror.workspace = true
 serde.workspace = true
 serde_json.workspace = true

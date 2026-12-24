@@ -12,5 +12,5 @@ argon2 = { version = "0.5", default-features = false, features = ["alloc"] }
 chacha20poly1305 = { version = "0.10", default-features = false, features = ["alloc"] }
 serde.workspace = true
 serde_json.workspace = true
-faraid-core = { path = "../faraid-core" }
+faraid-core = { path = "../faraid-core", version = "=0.2.0" }
 zeroize = "1"

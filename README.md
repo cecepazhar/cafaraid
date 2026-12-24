@@ -23,6 +23,8 @@ Hanafi, Maliki, dan Hanbali. Setiap angka disertai alasannya, dan data tetap di 
 | `crates/faraid-core` | Engine hitung. Pecahan tepat, tanpa float, tanpa I/O |
 | `crates/faraid-berkas` | Format cadangan terenkripsi `.cafaraid` |
 | `crates/faraid-wasm` | Engine dan cadangan untuk browser |
+| `crates/faraid-laporan` | Laporan PDF dan catatan musyawarah |
+| `crates/faraid-ai` | Samaran nama, data yang dikirim ke AI, dan pemeriksa jawabannya |
 | `crates/caf-*` | Kerangka aplikasi dari CAFramework (Tauri 2, SQLCipher) |
 | `packages/faraid-ui` | Wizard dan tampilan hasil, dipakai aplikasi dan web |
 | `frontend`, `web` | Tampilan aplikasi desktop, dan situs statis |

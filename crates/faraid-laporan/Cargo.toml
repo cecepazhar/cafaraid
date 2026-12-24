@@ -11,8 +11,8 @@ repository.workspace = true
 aturan-draf = ["faraid-core/aturan-draf"]
 
 [dependencies]
-faraid-core = { path = "../faraid-core" }
-faraid-berkas = { path = "../faraid-berkas" }
+faraid-core = { path = "../faraid-core", version = "=0.2.0" }
+faraid-berkas = { path = "../faraid-berkas", version = "=0.1.0" }
 serde.workspace = true
 serde_json.workspace = true
 pdf-writer = "0.16"
