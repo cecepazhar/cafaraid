@@ -83,5 +83,5 @@ test('cadangan web dibuka mesin native, dan cadangan native dipulihkan di web', 
   await expect(page.locator('li h2')).toHaveCount(1);
   await pulihkan(SANDI);
   await expect(page.locator('li h2')).toHaveCount(21);
-  await expect(page.getByRole('status')).toContainText('20 kasus dipulihkan');
+  await expect(page.getByRole('status').filter({ hasText: 'dipulihkan' })).toHaveText('20 kasus dipulihkan.');
 });
