@@ -4,7 +4,7 @@
 
 use axum::{Json, Router, http::HeaderMap, http::StatusCode, routing::post};
 use caf_core::bantuan_ai::{self as ai, Pengaturan, Sumber, Tujuan};
-use caf_core::{billing, db, session, vault};
+use caf_core::{db, session, vault};
 use faraid_ai::{TUGAS_CERITA, TUGAS_JELASKAN, tiruan};
 use faraid_core::{Kasus, Kode};
 use serde_json::{Value, json};
@@ -292,7 +292,7 @@ async fn gateway_dan_penjelasan() {
             .unwrap()
             .contains("Masuk ke akun")
     );
-    billing::store::save_cached_token("a.b.c", 1).unwrap();
+    caf_core::billing::store::save_cached_token("a.b.c", 1).unwrap();
     assert!(ai::status().unwrap().kurang.is_none());
 
     let siap = luar(|| ai::siapkan_jelaskan(&kasus())).await.unwrap();

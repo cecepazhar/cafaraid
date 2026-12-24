@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bantuan-ai-atur"
+description = "Enables the bantuan_ai_atur command without any pre-configured scope."
+commands.allow = ["bantuan_ai_atur"]
+
+[[permission]]
+identifier = "deny-bantuan-ai-atur"
+description = "Denies the bantuan_ai_atur command without any pre-configured scope."
+commands.deny = ["bantuan_ai_atur"]

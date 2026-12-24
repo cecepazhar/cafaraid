@@ -14,6 +14,7 @@ GW="${GATEWAY:-../ca-ai-gateway}"
   catat isi-draf faraid cargo test -p faraid-ai --features aturan-draf
   catat isi faraid cargo test -p faraid-ai
   catat isi-clippy faraid cargo clippy -p faraid-ai --all-targets --features aturan-draf -- -D warnings
+  catat isi-clippy-produksi faraid cargo clippy -p faraid-ai --all-targets -- -D warnings
 } &
 { catat layar pnpm --dir packages/faraid-ui test; catat layar-check pnpm --dir packages/faraid-ui check; } &
 { catat frontend npm --prefix frontend run test; catat frontend-check npm --prefix frontend run check; } &
@@ -29,7 +30,7 @@ GW="${GATEWAY:-../ca-ai-gateway}"
 } &
 wait
 gagal=0
-for f in "$BUKTI"/{isi-draf,isi,isi-clippy,layar,layar-check,frontend,frontend-check,sumber-draf,penilaian,sumber}.txt "$BUKTI"/{gateway,sama}.txt; do
+for f in "$BUKTI"/{isi-draf,isi,isi-clippy,isi-clippy-produksi,layar,layar-check,frontend,frontend-check,sumber-draf,penilaian,sumber}.txt "$BUKTI"/{gateway,sama}.txt; do
   case "$f" in */gateway.txt | */sama.txt) [ -d "$GW" ] || { echo "BELUM DIVERIFIKASI: $f, repo gateway tidak ada"; continue; } ;; esac
   tail -n 1 "$f" | grep -q '^exit 0$' || { echo "GAGAL $f"; gagal=1; }
 done

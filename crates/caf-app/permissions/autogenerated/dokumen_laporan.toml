@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-dokumen-laporan"
+description = "Enables the dokumen_laporan command without any pre-configured scope."
+commands.allow = ["dokumen_laporan"]
+
+[[permission]]
+identifier = "deny-dokumen-laporan"
+description = "Denies the dokumen_laporan command without any pre-configured scope."
+commands.deny = ["dokumen_laporan"]

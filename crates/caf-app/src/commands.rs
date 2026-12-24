@@ -1,8 +1,8 @@
 //! Thin Tauri command bindings for CAFaraid.
 
+#[cfg(feature = "mod-ai")]
 use caf_core::ai;
 use caf_core::api::policy::guarded;
-#[cfg(feature = "mod-ai")]
 #[cfg(feature = "mod-pro")]
 use caf_core::bantuan_ai;
 #[cfg(feature = "mod-crash")]

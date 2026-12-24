@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-lembaga-simpan"
+description = "Enables the lembaga_simpan command without any pre-configured scope."
+commands.allow = ["lembaga_simpan"]
+
+[[permission]]
+identifier = "deny-lembaga-simpan"
+description = "Denies the lembaga_simpan command without any pre-configured scope."
+commands.deny = ["lembaga_simpan"]

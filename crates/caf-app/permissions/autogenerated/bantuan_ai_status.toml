@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-bantuan-ai-status"
+description = "Enables the bantuan_ai_status command without any pre-configured scope."
+commands.allow = ["bantuan_ai_status"]
+
+[[permission]]
+identifier = "deny-bantuan-ai-status"
+description = "Denies the bantuan_ai_status command without any pre-configured scope."
+commands.deny = ["bantuan_ai_status"]

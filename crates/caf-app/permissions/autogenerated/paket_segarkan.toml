@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-paket-segarkan"
+description = "Enables the paket_segarkan command without any pre-configured scope."
+commands.allow = ["paket_segarkan"]
+
+[[permission]]
+identifier = "deny-paket-segarkan"
+description = "Denies the paket_segarkan command without any pre-configured scope."
+commands.deny = ["paket_segarkan"]

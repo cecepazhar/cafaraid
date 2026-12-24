@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-lembaga-baca"
+description = "Enables the lembaga_baca command without any pre-configured scope."
+commands.allow = ["lembaga_baca"]
+
+[[permission]]
+identifier = "deny-lembaga-baca"
+description = "Denies the lembaga_baca command without any pre-configured scope."
+commands.deny = ["lembaga_baca"]

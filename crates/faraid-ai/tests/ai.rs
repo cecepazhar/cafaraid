@@ -1,4 +1,4 @@
-use faraid_ai::{Galat, TUGAS_CERITA, TUGAS_JELASKAN, cerita, jelaskan, samaran::samarkan, tiruan};
+use faraid_ai::{Galat, TUGAS_CERITA, cerita, jelaskan, samaran::samarkan, tiruan};
 use faraid_core::{Kasus, Kode};
 use serde_json::{Value, json};
 
@@ -192,7 +192,7 @@ mod dengan_angka {
                     && m.contains("Anak perempuan 2")
                     && m.contains(p.nama())
             );
-            let j = tiruan::jawab(TUGAS_JELASKAN, &m);
+            let j = tiruan::jawab(faraid_ai::TUGAS_JELASKAN, &m);
             assert_eq!(
                 jelaskan::periksa(&m, &j).unwrap().penerima.len(),
                 4,
