@@ -22,8 +22,10 @@
     sibuk = true;
     pesan = galat = '';
     try {
-      status = await kerja();
-      isi = structuredClone(status.pengaturan);
+      const baru = await kerja();
+      status = baru;
+      // From the plain answer: `status` is a proxy, which structuredClone refuses.
+      isi = structuredClone(baru.pengaturan);
       kunci = '';
       pesan = selesai;
     } catch (e) {

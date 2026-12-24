@@ -56,7 +56,11 @@ export default defineConfig(() => ({
   plugins: [cafModuleExclusionPlugin(), tailwindcss(), sveltekit()],
   define: defines,
   // The shared wizard lives outside this folder; one copy of Svelte and CAUI must serve both.
-  resolve: { dedupe: ["svelte", "@cecepazhar/caui"] },
+  // Component tests need the browser build of Svelte.
+  resolve: {
+    dedupe: ["svelte", "@cecepazhar/caui"],
+    ...(process.env.VITEST ? { conditions: ["browser"] } : {}),
+  },
   test: {
     environment: "jsdom",
     // CAUI pulls in a large icon set; persist its transforms between runs.
